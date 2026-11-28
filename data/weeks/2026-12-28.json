@@ -1,83 +1,46 @@
 {
  "id": "2026-12-28",
  "start": "2026-12-28",
- "end": "2027-01-03",
- "title": "28 декабря — 3 января",
- "header": "",
- "source": "",
+ "end": "2026-12-31",
+ "title": "28–31 декабря",
+ "header": "ПЛАН РАБОТЫ На ДЕКАБРЬ 2026 года",
+ "source": "  28 декабря по 31 декабря.pdf",
  "days": [
   "2026-12-28",
   "2026-12-29",
   "2026-12-30",
-  "2026-12-31",
-  "2027-01-01",
-  "2027-01-02",
-  "2027-01-03"
+  "2026-12-31"
  ],
  "events": [
   {
-   "id": "nmwxrqwq4w5hh3c",
-   "date": "2026-12-29",
-   "timeText": "11:00, 13:00",
-   "times": [
-    "11:00",
-    "13:00"
-   ],
+   "id": "e1",
+   "date": "2026-12-28",
+   "timeText": "",
+   "times": [],
    "range": null,
    "timeUncertain": false,
-   "title": "Интерактив «Серебряное копытце»",
-   "kind": "interlude",
+   "title": "ВЫХОДНОЙ",
+   "kind": "other",
    "place": "",
    "tech": "",
-   "lines": [
-    "Мартюшева; Дед Мороз — Безносиков; Снегурочка — Глазецкая"
-   ],
-   "people": [
-    {
-     "name": "Мартюшева",
-     "times": null,
-     "from": null,
-     "role": null,
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
-     "name": "Безносиков",
-     "times": null,
-     "from": null,
-     "role": "дед мороз",
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
-     "name": "Глазецкая",
-     "times": null,
-     "from": null,
-     "role": "снегурочка",
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    }
-   ],
-   "scope": "people",
+   "lines": [],
+   "people": [],
+   "scope": "note",
    "accounting": {
     "showWeight": 0,
     "baby": false,
     "halfFor": [],
     "away": false,
     "studio": false,
-    "interlude": true,
-    "interludeType": "interactive",
+    "interlude": false,
+    "interludeType": null,
     "intro": false
-   },
-   "manual": true
+   }
   },
   {
-   "id": "nmwyurf3i0cmrs6",
+   "id": "e2",
    "date": "2026-12-29",
-   "timeText": "11:00, 13:00",
+   "timeText": "11:00 13:00",
    "times": [
     "11:00",
     "13:00"
@@ -86,15 +49,78 @@
    "timeUncertain": false,
    "title": "Спектакль «Серебряное копытце»",
    "kind": "show",
-   "place": "",
-   "tech": "",
+   "place": "Старая сцена",
+   "tech": "Звук, свет",
    "lines": [
-    "Лоскутова"
+    "Кожев, Галустянц, Лоскутова, Миронова, Разуваева, Баранов"
    ],
    "people": [
     {
+     "name": "Кожев",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Галустянц",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
      "name": "Лоскутова",
-     "times": null,
+     "times": [
+      "11:00",
+      "13:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Миронова",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Разуваева",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Баранов",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
      "from": null,
      "role": null,
      "uncertain": false,
@@ -112,32 +138,70 @@
     "interlude": false,
     "interludeType": null,
     "intro": false
-   },
-   "manual": true
+   }
   },
   {
-   "id": "nmwyurflk5tn2mo",
+   "id": "e3",
    "date": "2026-12-29",
-   "timeText": "11:00, 17:00",
+   "timeText": "11:00 13:00",
    "times": [
     "11:00",
-    "17:00"
+    "13:00"
    ],
    "range": null,
    "timeUncertain": false,
-   "title": "Бэби-интермедия «Первый снег малыша»",
+   "title": "Интерактив «Серебряное копытце»",
    "kind": "interlude",
-   "place": "",
-   "tech": "",
+   "place": "Старая сцена",
+   "tech": "Звук, свет",
    "lines": [
-    "Дед Мороз — Лоскутов"
+    "11:00, 13:00 — Дед Мороз – Безносиков; Снегурочка – Глазецкая; Мартюшева, Чепель"
    ],
    "people": [
     {
-     "name": "Лоскутов",
-     "times": null,
+     "name": "Безносиков",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
      "from": null,
      "role": "дед мороз",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Глазецкая",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
+     "from": null,
+     "role": "снегурочка",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Мартюшева",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Чепель",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
+     "from": null,
+     "role": null,
      "uncertain": false,
      "alts": [],
      "note": null
@@ -151,15 +215,14 @@
     "away": false,
     "studio": false,
     "interlude": true,
-    "interludeType": "baby",
+    "interludeType": "interactive",
     "intro": false
-   },
-   "manual": true
+   }
   },
   {
-   "id": "nmx02bvpklq5t0g",
+   "id": "e4",
    "date": "2026-12-29",
-   "timeText": "11:00, 17:00",
+   "timeText": "11:00 17:00",
    "times": [
     "11:00",
     "17:00"
@@ -168,15 +231,42 @@
    "timeUncertain": false,
    "title": "Спектакль «Первый снег малыша»",
    "kind": "show",
-   "place": "",
-   "tech": "",
+   "place": "Новая сцена",
+   "tech": "Звук, свет",
    "lines": [
-    "Носов"
+    "Трунина, Шаймиев, Носов"
    ],
    "people": [
     {
+     "name": "Трунина",
+     "times": [
+      "11:00",
+      "17:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Шаймиев",
+     "times": [
+      "11:00",
+      "17:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
      "name": "Носов",
-     "times": null,
+     "times": [
+      "11:00",
+      "17:00"
+     ],
      "from": null,
      "role": null,
      "uncertain": false,
@@ -194,13 +284,170 @@
     "interlude": false,
     "interludeType": null,
     "intro": false
-   },
-   "manual": true
+   }
   },
   {
-   "id": "nmwxrqx8mbwc60k",
+   "id": "e5",
+   "date": "2026-12-29",
+   "timeText": "11:00 17:00",
+   "times": [
+    "11:00",
+    "17:00"
+   ],
+   "range": null,
+   "timeUncertain": false,
+   "title": "Бэби-интермедия «Первый снег малыша»",
+   "kind": "interlude",
+   "place": "Новая сцена",
+   "tech": "Звук, свет",
+   "lines": [
+    "11:00, 17:00 — Дед Мороз – Лоскутов; Снегурочка – Беканова; Сова - Трунина"
+   ],
+   "people": [
+    {
+     "name": "Лоскутов",
+     "times": [
+      "11:00",
+      "17:00"
+     ],
+     "from": null,
+     "role": "дед мороз",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Беканова",
+     "times": [
+      "11:00",
+      "17:00"
+     ],
+     "from": null,
+     "role": "снегурочка",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Трунина",
+     "times": [
+      "11:00",
+      "17:00"
+     ],
+     "from": null,
+     "role": "сова",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    }
+   ],
+   "scope": "people",
+   "accounting": {
+    "showWeight": 0,
+    "baby": false,
+    "halfFor": [],
+    "away": false,
+    "studio": false,
+    "interlude": true,
+    "interludeType": "baby",
+    "intro": false
+   }
+  },
+  {
+   "id": "e6",
    "date": "2026-12-30",
-   "timeText": "11:00, 13:00",
+   "timeText": "11:00 13:00",
+   "times": [
+    "11:00",
+    "13:00"
+   ],
+   "range": null,
+   "timeUncertain": false,
+   "title": "Спектакль «Приключения пингвинят»",
+   "kind": "show",
+   "place": "Старая сцена",
+   "tech": "Звук, свет",
+   "lines": [
+    "Шаймиев, Кожев, Носов, Заяшников, Сигитова"
+   ],
+   "people": [
+    {
+     "name": "Шаймиев",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Кожев",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Носов",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Заяшников",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Сигитова",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    }
+   ],
+   "scope": "people",
+   "accounting": {
+    "showWeight": 1,
+    "baby": false,
+    "halfFor": [],
+    "away": false,
+    "studio": false,
+    "interlude": false,
+    "interludeType": null,
+    "intro": false
+   }
+  },
+  {
+   "id": "e7",
+   "date": "2026-12-30",
+   "timeText": "11:00 13:00",
    "times": [
     "11:00",
     "13:00"
@@ -209,24 +456,18 @@
    "timeUncertain": false,
    "title": "Интерактив «Приключения пингвинят»",
    "kind": "interlude",
-   "place": "",
-   "tech": "",
+   "place": "Старая сцена",
+   "tech": "Звук, свет",
    "lines": [
-    "Мартюшева; Дед Мороз — Безносиков; Снегурочка — Глазецкая (11:00)"
+    "11:00, 13:00 — Дед Мороз – Безносиков; Снегурочка – Глазецкая (11:00); Беканова (13:00); Чепель, Мартюшева"
    ],
    "people": [
     {
-     "name": "Мартюшева",
-     "times": null,
-     "from": null,
-     "role": null,
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
      "name": "Безносиков",
-     "times": null,
+     "times": [
+      "11:00",
+      "13:00"
+     ],
      "from": null,
      "role": "дед мороз",
      "uncertain": false,
@@ -243,6 +484,41 @@
      "uncertain": false,
      "alts": [],
      "note": null
+    },
+    {
+     "name": "Беканова",
+     "times": [
+      "13:00"
+     ],
+     "from": null,
+     "role": "снегурочка",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Чепель",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Мартюшева",
+     "times": [
+      "11:00",
+      "13:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
     }
    ],
    "scope": "people",
@@ -255,13 +531,12 @@
     "interlude": true,
     "interludeType": "interactive",
     "intro": false
-   },
-   "manual": true
+   }
   },
   {
-   "id": "nmwyurkq80g9taa",
+   "id": "e8",
    "date": "2026-12-30",
-   "timeText": "11:00, 17:00",
+   "timeText": "11:00 17:00",
    "times": [
     "11:00",
     "17:00"
@@ -270,10 +545,11 @@
    "timeUncertain": false,
    "title": "Спектакль «Первый снег малыша»",
    "kind": "show",
-   "place": "",
-   "tech": "",
+   "place": "Новая сцена",
+   "tech": "Звук, свет",
    "lines": [
-    "Лоскутова (11:00), Лоскутов (11:00), Носов (17:00)"
+    "11:00 — Лоскутова, Баранов, Лоскутов",
+    "17:00 — Трунина, Баранов, Носов"
    ],
    "people": [
     {
@@ -288,9 +564,42 @@
      "note": null
     },
     {
+     "name": "Баранов",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
      "name": "Лоскутов",
      "times": [
       "11:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Трунина",
+     "times": [
+      "17:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Баранов",
+     "times": [
+      "17:00"
      ],
      "from": null,
      "role": null,
@@ -320,13 +629,12 @@
     "interlude": false,
     "interludeType": null,
     "intro": false
-   },
-   "manual": true
+   }
   },
   {
-   "id": "nmwyurl7tgcbx85",
+   "id": "e9",
    "date": "2026-12-30",
-   "timeText": "11:00, 17:00",
+   "timeText": "11:00 17:00",
    "times": [
     "11:00",
     "17:00"
@@ -335,12 +643,35 @@
    "timeUncertain": false,
    "title": "Бэби-интермедия «Первый снег малыша»",
    "kind": "interlude",
-   "place": "",
-   "tech": "",
+   "place": "Новая сцена",
+   "tech": "Звук, свет",
    "lines": [
-    "Сова — Лоскутова (11:00); Дед Мороз — Лоскутов (17:00)"
+    "11:00 — Дед Мороз – Радыгин; Снегурочка – Миронова; Сова – Лоскутова ",
+    "17:00 — Дед Мороз – Лоскутов; Снегурочка – Миронова; Сова – Трунина"
    ],
    "people": [
+    {
+     "name": "Радыгин",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": "дед мороз",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Миронова",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": "снегурочка",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
     {
      "name": "Лоскутова",
      "times": [
@@ -362,6 +693,28 @@
      "uncertain": false,
      "alts": [],
      "note": null
+    },
+    {
+     "name": "Миронова",
+     "times": [
+      "17:00"
+     ],
+     "from": null,
+     "role": "снегурочка",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Трунина",
+     "times": [
+      "17:00"
+     ],
+     "from": null,
+     "role": "сова",
+     "uncertain": false,
+     "alts": [],
+     "note": null
     }
    ],
    "scope": "people",
@@ -374,30 +727,63 @@
     "interlude": true,
     "interludeType": "baby",
     "intro": false
-   },
-   "manual": true
+   }
   },
   {
-   "id": "nmx02bwsxdq3njm",
-   "date": "2026-12-30",
-   "timeText": "11:00, 13:00",
+   "id": "e10",
+   "date": "2026-12-31",
+   "timeText": "11:00",
    "times": [
-    "11:00",
-    "13:00"
+    "11:00"
    ],
    "range": null,
    "timeUncertain": false,
-   "title": "Спектакль «Приключения пингвинят»",
+   "title": "Спектакль «Умка»",
    "kind": "show",
-   "place": "",
-   "tech": "",
+   "place": "Старая сцена",
+   "tech": "Звук, свет",
    "lines": [
-    "Носов"
+    "Сигитова, Разуваева, Самойлов, Галустянц"
    ],
    "people": [
     {
-     "name": "Носов",
-     "times": null,
+     "name": "Сигитова",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Разуваева",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Самойлов",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Галустянц",
+     "times": [
+      "11:00"
+     ],
      "from": null,
      "role": null,
      "uncertain": false,
@@ -415,91 +801,10 @@
     "interlude": false,
     "interludeType": null,
     "intro": false
-   },
-   "manual": true
+   }
   },
   {
-   "id": "nmwxrqxq8kbolmp",
-   "date": "2026-12-31",
-   "timeText": "11:00",
-   "times": [
-    "11:00"
-   ],
-   "range": null,
-   "timeUncertain": false,
-   "title": "Обычная интермедия «Морозко»",
-   "kind": "interlude",
-   "place": "",
-   "tech": "",
-   "lines": [
-    "Дед Мороз — Безносиков"
-   ],
-   "people": [
-    {
-     "name": "Безносиков",
-     "times": null,
-     "from": null,
-     "role": "дед мороз",
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    }
-   ],
-   "scope": "people",
-   "accounting": {
-    "showWeight": 0,
-    "baby": false,
-    "halfFor": [],
-    "away": false,
-    "studio": false,
-    "interlude": true,
-    "interludeType": "regular",
-    "intro": false
-   },
-   "manual": true
-  },
-  {
-   "id": "nmwyvo4x9tlbxry",
-   "date": "2026-12-31",
-   "timeText": "11:00",
-   "times": [
-    "11:00"
-   ],
-   "range": null,
-   "timeUncertain": false,
-   "title": "Спектакль «Морозко»",
-   "kind": "show",
-   "place": "",
-   "tech": "",
-   "lines": [
-    "Мартюшева"
-   ],
-   "people": [
-    {
-     "name": "Мартюшева",
-     "times": null,
-     "from": null,
-     "role": null,
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    }
-   ],
-   "scope": "people",
-   "accounting": {
-    "showWeight": 1,
-    "baby": false,
-    "halfFor": [],
-    "away": false,
-    "studio": false,
-    "interlude": false,
-    "interludeType": null,
-    "intro": false
-   },
-   "manual": true
-  },
-  {
-   "id": "nmx02bxvt6pi7fl",
+   "id": "e11",
    "date": "2026-12-31",
    "timeText": "11:00",
    "times": [
@@ -509,15 +814,50 @@
    "timeUncertain": false,
    "title": "Интерактив «Умка»",
    "kind": "interlude",
-   "place": "",
-   "tech": "",
+   "place": "Старая сцена",
+   "tech": "Звук, свет",
    "lines": [
-    "Носов"
+    "11:00 — Дед Мороз – Кожев; Снегурочка – Беканова; Носов, Чепель"
    ],
    "people": [
     {
+     "name": "Кожев",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": "дед мороз",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Беканова",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": "снегурочка",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
      "name": "Носов",
-     "times": null,
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Чепель",
+     "times": [
+      "11:00"
+     ],
      "from": null,
      "role": null,
      "uncertain": false,
@@ -535,16 +875,130 @@
     "interlude": true,
     "interludeType": "interactive",
     "intro": false
-   },
-   "manual": true
+   }
+  },
+  {
+   "id": "e12",
+   "date": "2026-12-31",
+   "timeText": "11:00",
+   "times": [
+    "11:00"
+   ],
+   "range": null,
+   "timeUncertain": false,
+   "title": "Спектакль «Морозко»",
+   "kind": "show",
+   "place": "Новая сцена",
+   "tech": "Звук, свет",
+   "lines": [
+    "Мартюшева, Чирочкина, Заяшников"
+   ],
+   "people": [
+    {
+     "name": "Мартюшева",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Чирочкина",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Заяшников",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    }
+   ],
+   "scope": "people",
+   "accounting": {
+    "showWeight": 1,
+    "baby": false,
+    "halfFor": [],
+    "away": false,
+    "studio": false,
+    "interlude": false,
+    "interludeType": null,
+    "intro": false
+   }
+  },
+  {
+   "id": "e13",
+   "date": "2026-12-31",
+   "timeText": "11:00",
+   "times": [
+    "11:00"
+   ],
+   "range": null,
+   "timeUncertain": false,
+   "title": "Обычная интермедия «Морозко»",
+   "kind": "interlude",
+   "place": "Новая сцена",
+   "tech": "Звук, свет",
+   "lines": [
+    "11:00 — Дед Мороз – Безносиков; Снегурочка – Миронова"
+   ],
+   "people": [
+    {
+     "name": "Безносиков",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": "дед мороз",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Миронова",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": "снегурочка",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    }
+   ],
+   "scope": "people",
+   "accounting": {
+    "showWeight": 0,
+    "baby": false,
+    "halfFor": [],
+    "away": false,
+    "studio": false,
+    "interlude": true,
+    "interludeType": "regular",
+    "intro": false
+   }
   }
  ],
- "pdf": null,
- "version": 4,
- "updatedAt": "2026-11-28T07:02:35.258Z",
+ "version": 5,
+ "updatedAt": "2026-11-28T14:22:01.029Z",
+ "pdf": "data/pdf/2026-12-28.pdf",
  "previous": {
-  "version": 3,
-  "updatedAt": "2026-11-27T11:08:16.314Z",
+  "version": 4,
+  "updatedAt": "2026-11-28T07:02:35.258Z",
   "events": [
    {
     "id": "nmwxrqwq4w5hh3c",
@@ -688,6 +1142,47 @@
     "manual": true
    },
    {
+    "id": "nmx02bvpklq5t0g",
+    "date": "2026-12-29",
+    "timeText": "11:00, 17:00",
+    "times": [
+     "11:00",
+     "17:00"
+    ],
+    "range": null,
+    "timeUncertain": false,
+    "title": "Спектакль «Первый снег малыша»",
+    "kind": "show",
+    "place": "",
+    "tech": "",
+    "lines": [
+     "Носов"
+    ],
+    "people": [
+     {
+      "name": "Носов",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     }
+    ],
+    "scope": "people",
+    "accounting": {
+     "showWeight": 1,
+     "baby": true,
+     "halfFor": [],
+     "away": false,
+     "studio": false,
+     "interlude": false,
+     "interludeType": null,
+     "intro": false
+    },
+    "manual": true
+   },
+   {
     "id": "nmwxrqx8mbwc60k",
     "date": "2026-12-30",
     "timeText": "11:00, 13:00",
@@ -751,9 +1246,10 @@
    {
     "id": "nmwyurkq80g9taa",
     "date": "2026-12-30",
-    "timeText": "11:00",
+    "timeText": "11:00, 17:00",
     "times": [
-     "11:00"
+     "11:00",
+     "17:00"
     ],
     "range": null,
     "timeUncertain": false,
@@ -762,12 +1258,14 @@
     "place": "",
     "tech": "",
     "lines": [
-     "Лоскутова, Лоскутов"
+     "Лоскутова (11:00), Лоскутов (11:00), Носов (17:00)"
     ],
     "people": [
      {
       "name": "Лоскутова",
-      "times": null,
+      "times": [
+       "11:00"
+      ],
       "from": null,
       "role": null,
       "uncertain": false,
@@ -776,7 +1274,20 @@
      },
      {
       "name": "Лоскутов",
-      "times": null,
+      "times": [
+       "11:00"
+      ],
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Носов",
+      "times": [
+       "17:00"
+      ],
       "from": null,
       "role": null,
       "uncertain": false,
@@ -847,6 +1358,47 @@
      "studio": false,
      "interlude": true,
      "interludeType": "baby",
+     "intro": false
+    },
+    "manual": true
+   },
+   {
+    "id": "nmx02bwsxdq3njm",
+    "date": "2026-12-30",
+    "timeText": "11:00, 13:00",
+    "times": [
+     "11:00",
+     "13:00"
+    ],
+    "range": null,
+    "timeUncertain": false,
+    "title": "Спектакль «Приключения пингвинят»",
+    "kind": "show",
+    "place": "",
+    "tech": "",
+    "lines": [
+     "Носов"
+    ],
+    "people": [
+     {
+      "name": "Носов",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     }
+    ],
+    "scope": "people",
+    "accounting": {
+     "showWeight": 1,
+     "baby": false,
+     "halfFor": [],
+     "away": false,
+     "studio": false,
+     "interlude": false,
+     "interludeType": null,
      "intro": false
     },
     "manual": true
@@ -927,6 +1479,46 @@
      "studio": false,
      "interlude": false,
      "interludeType": null,
+     "intro": false
+    },
+    "manual": true
+   },
+   {
+    "id": "nmx02bxvt6pi7fl",
+    "date": "2026-12-31",
+    "timeText": "11:00",
+    "times": [
+     "11:00"
+    ],
+    "range": null,
+    "timeUncertain": false,
+    "title": "Интерактив «Умка»",
+    "kind": "interlude",
+    "place": "",
+    "tech": "",
+    "lines": [
+     "Носов"
+    ],
+    "people": [
+     {
+      "name": "Носов",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     }
+    ],
+    "scope": "people",
+    "accounting": {
+     "showWeight": 0,
+     "baby": false,
+     "halfFor": [],
+     "away": false,
+     "studio": false,
+     "interlude": true,
+     "interludeType": "interactive",
      "intro": false
     },
     "manual": true
