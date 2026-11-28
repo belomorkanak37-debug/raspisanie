@@ -1,5 +1,6 @@
 import { addDays, buildEvent, eventSortKey, fmtDate, fmtDateTime, fromISO, normName, peopleOfWeek, todayISO, weekdayName, weekTitle } from './core.js';
 import { GitHub, INDEX_PATH, buildCalendars, buildIndex, finalizeWeek, indexEntry, pdfPath, weekPath } from './publish.js';
+import { preparePdfImport } from './pdf-import.js';
 
 const $ = (sel, root = document) => root.querySelector(sel);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -167,6 +168,7 @@ let busy = false;
 function setBusy(value) {
   busy = value;
   for (const id of ['file', 'manualAddBtn', 'publishBtn', 'discardBtn']) $(`#${id}`).disabled = value;
+  if ($('#pdfManualPolicy')) $('#pdfManualPolicy').disabled = value;
 }
 
 function daysBetween(start, end) {
@@ -260,25 +262,9 @@ async function handleFile(file) {
       throw new Error('Не удалось загрузить опубликованную неделю. Попробуйте ещё раз.');
     }
     const existing = replaced.find((w) => w.id === week.id) || replaced[0] || null;
-    // Добавленные вручную события сохраняем и при исправлении PDF.
-    const manualEvents = replaced.flatMap((w) => w.events.filter((e) => e.manual));
-    const signatures = new Map(week.events.map((ev, i) => [evSig(ev), i]));
-    for (const ev of manualEvents) {
-      if (signatures.has(evSig(ev))) {
-        const i = signatures.get(evSig(ev));
-        week.events[i] = { ...week.events[i], id: ev.id, manual: true };
-      } else {
-        signatures.set(evSig(ev), week.events.length);
-        week.events.push(ev);
-      }
-    }
-    if (manualEvents.length) {
-      week.days = [...new Set([...week.days, ...manualEvents.map((e) => e.date).filter(Boolean)])].sort();
-      week.start = week.days[0];
-      week.end = week.days[week.days.length - 1];
-      week.title = weekTitle(week.start, week.end);
-    }
-    draft = { week, pdf, fileName: file.name, existing, overlaps, replaced, mode: 'pdf' };
+    const prepared = preparePdfImport(week, replaced);
+    draft = { week: prepared.week, pdfWeek: week, importReport: prepared.report,
+      replaceManual: false, pdf, fileName: file.name, existing, overlaps, replaced, mode: 'pdf' };
     revealPreview();
   } catch (ex) {
     console.error(ex);
@@ -351,6 +337,8 @@ function renderPreview() {
   }
   const days = [...new Set([...week.days, ...week.events.map((e) => e.date).filter(Boolean)])].sort();
   const warnings = [...(week.warnings || [])];
+  if (draft.importReport?.conflicts.length) warnings.push('В PDF есть события, совпадающие с ручными записями. При сохранении обоих вариантов возможны дубли и повторные доплаты. Выберите замену данными PDF или исправьте записи ниже.');
+  for (const ev of draft.importReport?.partial || []) warnings.push(`Частичное совпадение: ${fmtDate(ev.date)}, ${ev.timeText}, ${ev.title}. Ручная запись сохранена; проверьте её время и состав, чтобы избежать дублей.`);
   overlaps.forEach((o) => warnings.push(`Даты пересекаются с опубликованной неделей «${o.title}» — она будет заменена этой.`));
   if (fresh.length) warnings.push(`Новые фамилии (проверьте, что это не ошибка распознавания): ${fresh.join(', ')}.`);
 
@@ -359,6 +347,15 @@ function renderPreview() {
     <h2>${esc(week.title)}</h2>
     <div class="summary">${status}<span class="chip">${week.events.filter((e) => e.scope !== 'note').length} событий</span><span class="chip">${people.length} человек</span><span class="chip">${esc(draft.fileName)}</span></div>
     ${diff}
+    ${draft.mode === 'pdf' && draft.replaced.some(w => w.events.some(e => e.manual)) ? `
+      <div class="form"><label>Ранее добавленные вручную события
+        <select id="pdfManualPolicy" ${busy ? 'disabled' : ''}>
+          <option value="preserve" ${draft.replaceManual ? '' : 'selected'}>Сохранить ручные события</option>
+          <option value="replace" ${draft.replaceManual ? 'selected' : ''}>Заменить совпадающие данными PDF</option>
+        </select>
+      </label></div>
+      <p class="muted">Замена использует состав из PDF, даже если в ручной записи были другие фамилии. Отдельные события, которых в PDF нет, сохраняются. Изменения вступят в силу после публикации.</p>
+      <p>Ручных записей заменено: ${draft.importReport.replaced}; сохранено: ${draft.importReport.preserved}.</p>` : ''}
     ${warnings.length ? `<div class="warnings"><b>Проверьте:</b><ul>${warnings.map((w) => `<li>${esc(w)}</li>`).join('')}</ul></div>` : ''}
     <p class="muted" style="font-size:14px">Нажмите на событие, чтобы исправить. Фамилии ниже — так их увидит приложение.</p>
     ${days.map((d) => `
@@ -378,6 +375,17 @@ $('#preview').addEventListener('click', (e) => {
 });
 $('#preview').addEventListener('keydown', (e) => {
   if (e.key === 'Enter' && e.target.matches('[data-ev]')) e.target.click();
+});
+$('#preview').addEventListener('change', (e) => {
+  if (e.target.id !== 'pdfManualPolicy' || busy) return;
+  const replaceManual = e.target.value === 'replace';
+  if (draft.previewEdited && !confirm('Смена режима заново соберёт предпросмотр из PDF и опубликованных ручных записей. Изменения в текущем предпросмотре будут сброшены. Продолжить?')) {
+    e.target.value = draft.replaceManual ? 'replace' : 'preserve';
+    return;
+  }
+  const prepared = preparePdfImport(draft.pdfWeek, draft.replaced, replaceManual);
+  Object.assign(draft, { week: prepared.week, importReport: prepared.report, replaceManual, previewEdited: false });
+  renderPreview();
 });
 $('#discardBtn').addEventListener('click', () => {
   if (busy || !confirm('Отменить неопубликованные изменения?')) return;
@@ -468,6 +476,7 @@ dlg.addEventListener('close', () => {
     }
     return;
   }
+  draft.previewEdited = true;
   renderPreview();
 });
 

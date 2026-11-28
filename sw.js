@@ -1,5 +1,5 @@
 // Работа без интернета: оболочка приложения из кэша, данные — сначала из сети.
-const VERSION = 'v26';
+const VERSION = 'v27';
 const SHELL = `shell-${VERSION}`;
 const DATA = 'data';
 async function fetchTimed(request, options = {}, ms = 6000) {
@@ -48,7 +48,7 @@ self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== 'GET' || url.origin !== location.origin) return;
   const path = url.pathname;
-  if (/\/admin\.html$|\/js\/(admin|parser|publish)\.js$/.test(path)) return;
+  if (/\/admin\.html$|\/js\/(admin|parser|publish|pdf-import)\.js$/.test(path)) return;
 
   if (/\/data\/.+\.json$/.test(path)) {
     const key = url.origin + path;

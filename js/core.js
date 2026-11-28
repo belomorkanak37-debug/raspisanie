@@ -350,7 +350,7 @@ export function interludeType(text) {
 function parseInterludeParticipants(text) {
   // Склейка переносов сохраняет «Сова - / Лоскутова» и время в скобках.
   // Именованные замены через «;» наследуют роль: «Дед Мороз — А (11:00); Б (17:00)».
-  const matches = [...text.matchAll(/(дед\s+мороз|снегурочка|сова|коза)\s*[–—−-]\s*/gi)];
+  const matches = [...text.matchAll(/(дед\s+мороз|снегурочка|сова|коза|лошадка)\s*[–—−-]\s*/gi)];
   if (!matches.length) return parseParticipants([text]);
   const people = parseParticipants([text.slice(0, matches[0].index)]);
   matches.forEach((m, i) => {
@@ -405,7 +405,7 @@ export function expandInterludes(ev) {
   const make = (people, interlude) => {
     const times = [...new Set(people.flatMap((p) => p.times || ev.times))].sort();
     const title = interlude ? `${type === 'interactive' ? 'Интерактив' : INTERLUDE_LABELS[type]} «${heading}»`
-      : ev.title.replace(/\s*\+\s*(?:НГ\s+)?(?:Б[эе]би[-\s]*)?(?:интермедия|интерактив)\s*$/i, '');
+      : ev.title.replace(/\s*\+\s*(?:(?:нг|детская|обычная|школьная|школьный|бэби|беби)[\s-]+)*(?:интермедия|интерактив)(?:\s*\([^)]*\))?\s*[.!]?\s*$/i, '');
     const out = { ...ev, id: interlude ? `${ev.id || 'event'}-interlude` : ev.id, title,
       kind: interlude ? 'interlude' : 'show', people, times, timeText: times.join(' '), range: null,
       lines: interlude ? interLines : showLines };
