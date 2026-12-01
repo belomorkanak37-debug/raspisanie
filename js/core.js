@@ -575,7 +575,7 @@ export function monthlyTotals(weeks, name, month) {
           const id = [ev.date, time, accountingText(prettyTitle(ev.title).heading), accountingText(ev.place)].join('|');
           const fixedFee = num === 12 && !p.role && ['regular', 'interactive'].includes(flags.interludeType)
             && /старая\s+сцена/i.test(ev.place || '') ? 1500 : 0;
-          const rate = fixedFee ? null : (num === 12 && normName(p.role) === 'лошадка' && key === 'мартюшева' ? 5 : interludeRate(flags.interludeType, p.role));
+          const rate = fixedFee ? null : interludeRate(flags.interludeType, p.role);
           const old = interludes.get(id);
           if (!old || (old.possible && !possible) || (old.possible === possible && (rate || 0) > (old.rate || 0))) {
             interludes.set(id, { ev, week: w, time, possible, subtype: flags.interludeType, role: p.role || 'участник', rate, fixedFee });
