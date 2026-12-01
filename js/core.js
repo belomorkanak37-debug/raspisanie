@@ -573,10 +573,12 @@ export function monthlyTotals(weeks, name, month) {
         }
         if (flags.interlude) for (const time of accountingTimes(ev, p)) {
           const id = [ev.date, time, accountingText(prettyTitle(ev.title).heading), accountingText(ev.place)].join('|');
-          const rate = interludeRate(flags.interludeType, p.role);
+          const fixedFee = num === 12 && !p.role && ['regular', 'interactive'].includes(flags.interludeType)
+            && /старая\s+сцена/i.test(ev.place || '') ? 1500 : 0;
+          const rate = fixedFee ? null : (num === 12 && normName(p.role) === 'лошадка' && key === 'мартюшева' ? 5 : interludeRate(flags.interludeType, p.role));
           const old = interludes.get(id);
           if (!old || (old.possible && !possible) || (old.possible === possible && (rate || 0) > (old.rate || 0))) {
-            interludes.set(id, { ev, week: w, time, possible, subtype: flags.interludeType, role: p.role || 'участник', rate });
+            interludes.set(id, { ev, week: w, time, possible, subtype: flags.interludeType, role: p.role || 'участник', rate, fixedFee });
           }
         }
         if (flags.intro) {
@@ -668,9 +670,11 @@ export function calculateSalary(totals, salary, advance = '') {
       lines.push({ key, count, rate, percent, amount: Math.round(baseKopecks * percent / 100) / 100 });
     }
   }
+  const interludeFixedCount = interludeCharges.filter(s => s.fixedFee).length;
+  const interludeFixedPay = interludeFixedCount * 1500;
   const studioLessons = t.studioItems.length;
   const studioKopecks = studioLessons * STUDIO_LESSON_FEE * 100;
-  const bonusKopecks = lines.reduce((sum, line) => sum + Math.round(line.amount * 100), studioKopecks);
+  const bonusKopecks = lines.reduce((sum, line) => sum + Math.round(line.amount * 100), studioKopecks + interludeFixedPay * 100);
   const grossKopecks = baseKopecks + bonusKopecks;
   if (!Number.isSafeInteger(grossKopecks)) throw new Error('Оклад слишком большой для расчёта.');
   const taxKopecks = Math.round(grossKopecks * SALARY_RATES.tax / 100);
@@ -687,7 +691,8 @@ export function calculateSalary(totals, salary, advance = '') {
     bonus: bonusKopecks / 100, gross: grossKopecks / 100, tax: taxKopecks / 100,
     net: (grossKopecks - taxKopecks) / 100, taxRate: SALARY_RATES.tax, showCharges, awayCharges,
     advance: advanceKopecks / 100, netAfterAdvance: (grossKopecks - taxKopecks - advanceKopecks) / 100,
-    interludeCharges, interludePending: interludeCharges.filter((s) => s.rate == null).length,
+    interludeCharges, interludePending: interludeCharges.filter((s) => s.rate == null && !s.fixedFee).length,
+    interludeFixedCount, interludeFixedPay,
     studioLessons, studioFee: STUDIO_LESSON_FEE, studioPay: studioKopecks / 100, quarterlyBonus,
   };
 }

@@ -593,7 +593,7 @@ const salaryLabels = {
 function interludeDetails(items) {
   return `<ul>${items.map((s) => `<li><div class="totals-date">${fmtDate(s.ev.date)} · ${esc(s.time || 'время не указано')}</div>
     <div>${esc(s.ev.title)} · ${esc(s.role)}</div>
-    <div class="muted">${s.rate == null ? 'Тариф требует уточнения — доплата пока не включена' : `+${s.rate}% от оклада`}</div></li>`).join('')}</ul>`;
+    <div class="muted">${s.fixedFee ? `+${money(s.fixedFee)} до налога` : s.rate == null ? 'Тариф требует уточнения — доплата пока не включена' : `+${s.rate}% от оклада`}</div></li>`).join('')}</ul>`;
 }
 
 function salaryDetails(calc, totals) {
@@ -641,8 +641,9 @@ function updateSalaryResult() {
       <dl class="calc-ledger">
         <div><dt>Оклад</dt><dd>${money(calc.base)}</dd></div>
         ${calc.lines.map((line) => `<div><dt>${salaryLabels[line.key]}<small>${fmtCount(line.count)} × ${line.rate}% = ${fmtCount(line.percent)}%</small></dt><dd>${money(line.amount)}</dd></div>`).join('')}
+        <div><dt>Участники интерактивов на Старой сцене<small>${calc.interludeFixedCount} × ${money(1500)}</small></dt><dd>${money(calc.interludeFixedPay)}</dd></div>
         <div><dt>Театральная студия<small>${calc.studioLessons} × ${money(calc.studioFee)}</small></dt><dd>${money(calc.studioPay)}</dd></div>
-        <div class="calc-total"><dt>Всего доплат <small>${fmtCount(calc.bonusPercent)}% от оклада${calc.studioPay ? ` + ${money(calc.studioPay)} за студию` : ''}</small></dt><dd>${money(calc.bonus)}</dd></div>
+        <div class="calc-total"><dt>Всего доплат <small>${fmtCount(calc.bonusPercent)}% от оклада${calc.studioPay ? ` + ${money(calc.studioPay)} за студию` : ''}${calc.interludeFixedPay ? ` + ${money(calc.interludeFixedPay)} за интерактивы` : ''}</small></dt><dd>${money(calc.bonus)}</dd></div>
         <div class="calc-total"><dt>Начислено до налога</dt><dd>${money(calc.gross)}</dd></div>
         <div><dt>Налог ${calc.taxRate}%</dt><dd>−${money(calc.tax)}</dd></div>
         ${calc.advance ? `<div><dt>После налога, до вычета аванса</dt><dd>${money(calc.net)}</dd></div>
@@ -720,7 +721,7 @@ async function renderTotals(feed, calculator = false) {
         «Теремок» у Баранова и Носова учитывается по 0,5; часть сверх нормы оплачивается пропорционально.
         Выезды, гастроли и фестивали считаются отдельно: первый показ каждого дня +6%, каждый следующий +5%.
         День ввода: вводящийся +6%, вводящий +3%, актёр на вводе +4%.
-        ${confirmed.interludeSeason || confirmed.interludeItems.length ? 'Интермедии не входят в норму спектаклей и оплачиваются за каждый личный показ: обычная (детская) и интерактив — +5%, бэби — +3%, школьная ёлка — +7%. Тариф одинаков для всех участников, независимо от роли.' : ''}
+        ${confirmed.interludeSeason || confirmed.interludeItems.length ? 'Интермедии не входят в норму спектаклей и оплачиваются за каждый личный показ: обычная (детская) и интерактив — +5%, бэби — +3%, школьная ёлка — +7%. В декабре участники без указанной роли на Старой сцене получают 1 500 ₽ за участие до налога.' : ''}
         Театральная студия — 2 500 ₽ за занятие, независимо от оклада и нормы спектаклей. Налог 13% удерживается с оклада и всех доплат.</p>`;
     updateSalaryResult();
     return;
