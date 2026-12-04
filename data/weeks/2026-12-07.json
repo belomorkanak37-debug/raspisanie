@@ -4,7 +4,7 @@
  "end": "2026-12-13",
  "title": "7–13 декабря",
  "header": "ПЛАН РАБОТЫ На ДЕКАБРЬ 2026 года",
- "source": "  07 декабря по 13 декабря.pdf",
+ "source": "07 декабря по 13 декабря.pdf",
  "days": [
   "2026-12-07",
   "2026-12-08",
@@ -137,22 +137,23 @@
   {
    "id": "e3",
    "date": "2026-12-08",
-   "timeText": "12:00",
+   "timeText": "17:00",
    "times": [
-    "12:00"
+    "17:00"
    ],
    "range": null,
    "timeUncertain": false,
-   "title": "Репетиция спектакля «Морозко»",
+   "title": "Репетиция спектакля «Оксюморон»",
    "kind": "rehearsal",
    "place": "Новая сцена",
    "tech": "Звук",
    "lines": [
-    "Мартюшева; Галустянц, Андреев, Баранов"
+    "Сигитова, Баранов, Безносиков, Беканова, Заяшников, Миронова, Андреев, Мартюшева,",
+    "Носов, Разуваева, Трунина, Шаймиев"
    ],
    "people": [
     {
-     "name": "Мартюшева",
+     "name": "Сигитова",
      "times": null,
      "from": null,
      "role": null,
@@ -161,7 +162,43 @@
      "note": null
     },
     {
-     "name": "Галустянц",
+     "name": "Баранов",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Безносиков",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Беканова",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Заяшников",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Миронова",
      "times": null,
      "from": null,
      "role": null,
@@ -179,7 +216,43 @@
      "note": null
     },
     {
-     "name": "Баранов",
+     "name": "Мартюшева",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Носов",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Разуваева",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Трунина",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Шаймиев",
      "times": null,
      "from": null,
      "role": null,
@@ -1482,12 +1555,12 @@
    }
   }
  ],
- "version": 6,
- "updatedAt": "2026-11-27T13:59:11.151Z",
+ "version": 7,
+ "updatedAt": "2026-12-04T19:44:54.935Z",
  "pdf": "data/pdf/2026-12-07.pdf",
  "previous": {
-  "version": 5,
-  "updatedAt": "2026-11-26T13:33:02.255Z",
+  "version": 6,
+  "updatedAt": "2026-11-27T13:59:11.151Z",
   "events": [
    {
     "id": "e1",
@@ -2843,7 +2916,7 @@
     "place": "Старая сцена",
     "tech": "Звук, свет",
     "lines": [
-     "15:00 — Дед Мороз – Лоскутов; Снегурочка - Беканова"
+     "15:00 — Дед Мороз – Лоскутов; Снегурочка – Беканова; Трунина, Чепель"
     ],
     "people": [
      {
@@ -2864,6 +2937,28 @@
       ],
       "from": null,
       "role": "снегурочка",
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Трунина",
+      "times": [
+       "15:00"
+      ],
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Чепель",
+      "times": [
+       "15:00"
+      ],
+      "from": null,
+      "role": null,
       "uncertain": false,
       "alts": [],
       "note": null
@@ -2895,7 +2990,7 @@
     "place": "Новая сцена",
     "tech": "Звук, свет",
     "lines": [
-     "15:00 — Дед Мороз – Безносиков; Снегурочка – Глазецкая; Трунина, Чепель"
+     "15:00 — Дед Мороз – Безносиков; Снегурочка – Глазецкая;"
     ],
     "people": [
      {
@@ -2916,28 +3011,6 @@
       ],
       "from": null,
       "role": "снегурочка",
-      "uncertain": false,
-      "alts": [],
-      "note": null
-     },
-     {
-      "name": "Трунина",
-      "times": [
-       "15:00"
-      ],
-      "from": null,
-      "role": null,
-      "uncertain": false,
-      "alts": [],
-      "note": null
-     },
-     {
-      "name": "Чепель",
-      "times": [
-       "15:00"
-      ],
-      "from": null,
-      "role": null,
       "uncertain": false,
       "alts": [],
       "note": null

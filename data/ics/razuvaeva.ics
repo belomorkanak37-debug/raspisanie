@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-10-07-1100-1wcv2ii@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261007T110000
 DTEND;TZID=Europe/Moscow:20261007T120000
 SUMMARY:Спектакль «Аленький цветочек»
@@ -30,7 +30,7 @@ DESCRIPTION:Спектакль «Аленький цветочек»\nГ
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-08-1500-1b7fnh4@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261008T150000
 DTEND;TZID=Europe/Moscow:20261008T160000
 SUMMARY:Репетиция «Оксюморон» · Прогон
@@ -43,7 +43,7 @@ DESCRIPTION:Репетиция спектакля «Оксюморон»
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-16-1200-q79fq@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261016T120000
 DTEND;TZID=Europe/Moscow:20261016T150000
 SUMMARY:Репетиция «Оксюморон»
@@ -56,7 +56,7 @@ DESCRIPTION:Репетиция спектакля «Оксюморон»
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-17-1100-1ug20ag@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261017T110000
 DTEND;TZID=Europe/Moscow:20261017T120000
 SUMMARY:Спектакль «Чудо-репка»
@@ -68,7 +68,7 @@ DESCRIPTION:Спектакль «Чудо-репка»\nРазуваев
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-17-1300-1ug20ag@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261017T130000
 DTEND;TZID=Europe/Moscow:20261017T140000
 SUMMARY:Спектакль «Чудо-репка»
@@ -80,7 +80,7 @@ DESCRIPTION:Спектакль «Чудо-репка»\nРазуваев
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-17-1500-1ug20ag@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261017T150000
 DTEND;TZID=Europe/Moscow:20261017T160000
 SUMMARY:Спектакль «Чудо-репка»
@@ -92,7 +92,7 @@ DESCRIPTION:Спектакль «Чудо-репка»\nРазуваев
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-22-1600-q79fq@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261022T160000
 DTEND;TZID=Europe/Moscow:20261022T170000
 SUMMARY:Репетиция «Оксюморон»
@@ -105,7 +105,7 @@ DESCRIPTION:Репетиция спектакля «Оксюморон»
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-23-1100-1hjcxld@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261023T110000
 DTEND;TZID=Europe/Moscow:20261023T120000
 SUMMARY:Спектакль «Оксюморон»
@@ -118,7 +118,7 @@ DESCRIPTION:Спектакль «Оксюморон»\nТрунина\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-23-1900-1hjcxld@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261023T190000
 DTEND;TZID=Europe/Moscow:20261023T200000
 SUMMARY:Спектакль «Оксюморон»
@@ -131,7 +131,7 @@ DESCRIPTION:Спектакль «Оксюморон»\nТрунина\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-24-1100-1xfad3x@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261024T110000
 DTEND;TZID=Europe/Moscow:20261024T120000
 SUMMARY:Спектакль «Три поросенка»
@@ -142,7 +142,7 @@ DESCRIPTION:Спектакль «Три поросенка»\nАндре
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-24-1300-1xfad3x@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261024T130000
 DTEND;TZID=Europe/Moscow:20261024T140000
 SUMMARY:Спектакль «Три поросенка»
@@ -153,7 +153,7 @@ DESCRIPTION:Спектакль «Три поросенка»\nАндре
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-24-1500-1xfad3x@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261024T150000
 DTEND;TZID=Europe/Moscow:20261024T160000
 SUMMARY:Спектакль «Три поросенка»
@@ -164,7 +164,7 @@ DESCRIPTION:Спектакль «Три поросенка»\nАндре
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-27-1500-dwxnhp@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261027T150000
 DTEND;TZID=Europe/Moscow:20261027T160000
 SUMMARY:Репетиция «Аленький цветочек»
@@ -176,7 +176,7 @@ DESCRIPTION:Репетиция спектакля «Аленький цв
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-27-1700-1wcv2ii@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261027T170000
 DTEND;TZID=Europe/Moscow:20261027T180000
 SUMMARY:Спектакль «Аленький цветочек»
@@ -188,7 +188,7 @@ DESCRIPTION:Спектакль «Аленький цветочек»\nБ
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-29-1600-kd5stx@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261029T160000
 DTEND;TZID=Europe/Moscow:20261029T170000
 SUMMARY:Репетиция «Гусёнок»
@@ -199,7 +199,7 @@ DESCRIPTION:Репетиция спектакля «Гусёнок»\nШ
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-30-1300-kd5stx@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261030T130000
 DTEND;TZID=Europe/Moscow:20261030T140000
 SUMMARY:Репетиция «Гусёнок»
@@ -210,7 +210,7 @@ DESCRIPTION:Репетиция спектакля «Гусёнок»\nШ
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-30-1800-bd4gp5@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261030T180000
 DTEND;TZID=Europe/Moscow:20261030T190000
 SUMMARY:Спектакль ««Гусёнок»
@@ -221,7 +221,7 @@ DESCRIPTION:Спектакль ««Гусёнок»\nШаймиев\, Р
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-31-1100-152hmft@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261031T110000
 DTEND;TZID=Europe/Moscow:20261031T120000
 SUMMARY:Спектакль «Кот в сапогах»
@@ -232,7 +232,7 @@ DESCRIPTION:Спектакль «Кот в сапогах»\nАндрее
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-31-1300-152hmft@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261031T130000
 DTEND;TZID=Europe/Moscow:20261031T140000
 SUMMARY:Спектакль «Кот в сапогах»
@@ -243,7 +243,7 @@ DESCRIPTION:Спектакль «Кот в сапогах»\nАндрее
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-31-1500-152hmft@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261031T150000
 DTEND;TZID=Europe/Moscow:20261031T160000
 SUMMARY:Спектакль «Кот в сапогах»
@@ -254,7 +254,7 @@ DESCRIPTION:Спектакль «Кот в сапогах»\nАндрее
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-01-1100-ezemun@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261101T110000
 DTEND;TZID=Europe/Moscow:20261101T120000
 SUMMARY:Спектакль «Колобок»
@@ -265,7 +265,7 @@ DESCRIPTION:Спектакль «Колобок»\nГалустянц\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-01-1300-ezemun@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261101T130000
 DTEND;TZID=Europe/Moscow:20261101T140000
 SUMMARY:Спектакль «Колобок»
@@ -276,7 +276,7 @@ DESCRIPTION:Спектакль «Колобок»\nГалустянц\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-01-1500-ezemun@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261101T150000
 DTEND;TZID=Europe/Moscow:20261101T160000
 SUMMARY:Спектакль «Колобок»
@@ -287,7 +287,7 @@ DESCRIPTION:Спектакль «Колобок»\nГалустянц\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-06-1700-1fugs7c@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261106T170000
 DTEND;TZID=Europe/Moscow:20261106T180000
 SUMMARY:Спектакль «Собачка»
@@ -298,7 +298,7 @@ DESCRIPTION:Спектакль «Собачка»\n11:00 – Трунин
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-10-1200-19f6xpo@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261110T120000
 DTEND;TZID=Europe/Moscow:20261110T130000
 SUMMARY:Ввод «Солнышко и снежные человечки
@@ -311,7 +311,7 @@ DESCRIPTION:Ввод в спектакль «Солнышко и снеж
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-12-1100-ezemun@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261112T110000
 DTEND;TZID=Europe/Moscow:20261112T120000
 SUMMARY:Спектакль «Колобок»
@@ -322,7 +322,7 @@ DESCRIPTION:Спектакль «Колобок»\nЗаяшников\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-17-1200-19f6xpo@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261117T120000
 DTEND;TZID=Europe/Moscow:20261117T130000
 SUMMARY:Ввод «Солнышко и снежные человечки
@@ -335,7 +335,7 @@ DESCRIPTION:Ввод в спектакль «Солнышко и снеж
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-18-1200-1hand4g@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261118T120000
 DTEND;TZID=Europe/Moscow:20261118T130000
 SUMMARY:Ввод «Золушка» (вводящиеся)
@@ -347,7 +347,7 @@ DESCRIPTION:Ввод в спектакль «Золушка»\nВводя
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-19-1200-1hand4g@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261119T120000
 DTEND;TZID=Europe/Moscow:20261119T130000
 SUMMARY:Ввод «Золушка» (вводящиеся)
@@ -359,7 +359,7 @@ DESCRIPTION:Ввод в спектакль «Золушка»\nВводя
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-20-1300-1hand4g@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261120T130000
 DTEND;TZID=Europe/Moscow:20261120T140000
 SUMMARY:Ввод «Золушка» (вводящиеся)
@@ -371,7 +371,7 @@ DESCRIPTION:Ввод в спектакль «Золушка»\nВводя
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-20-1800-1sg4ijc@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261120T180000
 DTEND;TZID=Europe/Moscow:20261120T190000
 SUMMARY:Спектакль ««Золушка» (?)
@@ -382,7 +382,7 @@ DESCRIPTION:Спектакль ««Золушка»»\nРазуваева
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-21-1100-1q1ts0p@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261121T110000
 DTEND;TZID=Europe/Moscow:20261121T120000
 SUMMARY:Спектакль «Муха Цокотуха»
@@ -394,7 +394,7 @@ DESCRIPTION:Спектакль «Муха Цокотуха»\nМирон
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-21-1300-1q1ts0p@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261121T130000
 DTEND;TZID=Europe/Moscow:20261121T140000
 SUMMARY:Спектакль «Муха Цокотуха»
@@ -406,7 +406,7 @@ DESCRIPTION:Спектакль «Муха Цокотуха»\nМирон
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-22-1100-h0lmu4@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261122T110000
 DTEND;TZID=Europe/Moscow:20261122T120000
 SUMMARY:Спектакль «Маша\, медведи и невероя
@@ -419,7 +419,7 @@ DESCRIPTION:Спектакль «Маша\, медведи и невер
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-22-1300-h0lmu4@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261122T130000
 DTEND;TZID=Europe/Moscow:20261122T140000
 SUMMARY:Спектакль «Маша\, медведи и невероя
@@ -432,7 +432,7 @@ DESCRIPTION:Спектакль «Маша\, медведи и невер
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-22-1500-h0lmu4@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261122T150000
 DTEND;TZID=Europe/Moscow:20261122T160000
 SUMMARY:Спектакль «Маша\, медведи и невероя
@@ -445,7 +445,7 @@ DESCRIPTION:Спектакль «Маша\, медведи и невер
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-1100-1fugs7c@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261124T110000
 DTEND;TZID=Europe/Moscow:20261124T120000
 SUMMARY:Спектакль «Собачка»
@@ -455,7 +455,7 @@ DESCRIPTION:Спектакль «Собачка»\nРазуваева\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-1300-1cb31bf@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261124T130000
 DTEND;TZID=Europe/Moscow:20261124T140000
 SUMMARY:Собрание
@@ -464,7 +464,7 @@ DESCRIPTION:Собрание
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-1400-1dhrt7v@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261124T140000
 DTEND;TZID=Europe/Moscow:20261124T150000
 SUMMARY:Ввод «Серебряное копытце»
@@ -477,7 +477,7 @@ DESCRIPTION:Ввод в спектакль «Серебряное коп
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-1400-1dhrt7v@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261125T140000
 DTEND;TZID=Europe/Moscow:20261125T150000
 SUMMARY:Ввод «Серебряное копытце»
@@ -490,7 +490,7 @@ DESCRIPTION:Ввод в спектакль «Серебряное коп
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-1130-1wcv2ii@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261126T113000
 DTEND;TZID=Europe/Moscow:20261126T123000
 SUMMARY:Спектакль «Аленький цветочек»
@@ -502,7 +502,7 @@ DESCRIPTION:Спектакль «Аленький цветочек»\nБ
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-1800-qe90wa@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261127T180000
 DTEND;TZID=Europe/Moscow:20261127T190000
 SUMMARY:Спектакль ««Аленький цветочек»
@@ -514,7 +514,7 @@ DESCRIPTION:Спектакль ««Аленький цветочек»»
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-1100-152hmft@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261128T110000
 DTEND;TZID=Europe/Moscow:20261128T120000
 SUMMARY:Спектакль «Кот в сапогах»
@@ -525,7 +525,7 @@ DESCRIPTION:Спектакль «Кот в сапогах»\nБезнос
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-1300-152hmft@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261128T130000
 DTEND;TZID=Europe/Moscow:20261128T140000
 SUMMARY:Спектакль «Кот в сапогах»
@@ -536,7 +536,7 @@ DESCRIPTION:Спектакль «Кот в сапогах»\nБезнос
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-1500-152hmft@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261128T150000
 DTEND;TZID=Europe/Moscow:20261128T160000
 SUMMARY:Спектакль «Кот в сапогах»
@@ -547,7 +547,7 @@ DESCRIPTION:Спектакль «Кот в сапогах»\nБезнос
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-1600-k5jmqb@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261128T160000
 DTEND;TZID=Europe/Moscow:20261128T170000
 SUMMARY:Репетиция кот в сапогах
@@ -557,7 +557,7 @@ DESCRIPTION:Репетиция кот в сапогах\nБезносик
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-1100-1wvchkp@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261129T110000
 DTEND;TZID=Europe/Moscow:20261129T120000
 SUMMARY:Спектакль «Три поросёнка»
@@ -568,7 +568,7 @@ DESCRIPTION:Спектакль «Три поросёнка»\nЛоску
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-1300-1wvchkp@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261129T130000
 DTEND;TZID=Europe/Moscow:20261129T140000
 SUMMARY:Спектакль «Три поросёнка»
@@ -579,7 +579,7 @@ DESCRIPTION:Спектакль «Три поросёнка»\nЛоску
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-1500-1wvchkp@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261129T150000
 DTEND;TZID=Europe/Moscow:20261129T160000
 SUMMARY:Спектакль «Три поросёнка»
@@ -590,7 +590,7 @@ DESCRIPTION:Спектакль «Три поросёнка»\nЛоску
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-1200-l330xn@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261201T120000
 DTEND;TZID=Europe/Moscow:20261201T130000
 SUMMARY:Ввод «Как Снеговик за ёлкой ходил» (
@@ -604,7 +604,7 @@ DESCRIPTION:Ввод в спектакль «Как Снеговик за
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-1400-pxrpkm@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261202T140000
 DTEND;TZID=Europe/Moscow:20261202T150000
 SUMMARY:Репетиция «Солнышко и снежные чело
@@ -617,7 +617,7 @@ DESCRIPTION:Репетиция спектакля «Солнышко и
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-1100-9rwos5@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261203T110000
 DTEND;TZID=Europe/Moscow:20261203T120000
 SUMMARY:Спектакль «Кто оставил здесь следы?
@@ -630,7 +630,7 @@ DESCRIPTION:Спектакль «Кто оставил здесь сле
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-1300-1sorv9r@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261204T130000
 DTEND;TZID=Europe/Moscow:20261204T140000
 SUMMARY:Репетиция мастер-класса на выезде в
@@ -643,7 +643,7 @@ DESCRIPTION:Репетиция мастер-класса на выезд
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-1140-1epnuei@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261205T114000
 DTEND;TZID=Europe/Moscow:20261205T124000
 SUMMARY:Выезд «КОТ В САПОГАХ» · Выезд спект
@@ -656,248 +656,8 @@ DESCRIPTION:ВЫЕЗД СПЕКТАКЛЯ «КОТ В САПОГАХ» В
  Звук – Бабанов Свет – Халтурин
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-11-1100-1fugs7c@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261211T110000
-DTEND;TZID=Europe/Moscow:20261211T120000
-SUMMARY:Спектакль «Собачка»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Собачка»\n11:00 Разуваев
- а\, Шаймиев\, Лоскутова\n17:00 Лоскутов\, Тр
- унина\, Носов\nЗвук/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-1100-tz0nxv@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261212T110000
-DTEND;TZID=Europe/Moscow:20261212T120000
-SUMMARY:Спектакль «Серебряное копытце»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Серебряное копытце»\n
- Кожев\, Галустянц\, Трунина\, Миронова\, Р
- азуваева\, Баранов\nЗвук/свет: Звук\, све
- т
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-1300-tz0nxv@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261212T130000
-DTEND;TZID=Europe/Moscow:20261212T140000
-SUMMARY:Спектакль «Серебряное копытце»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Серебряное копытце»\n
- Кожев\, Галустянц\, Трунина\, Миронова\, Р
- азуваева\, Баранов\nЗвук/свет: Звук\, све
- т
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-12-1500-tz0nxv@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261212T150000
-DTEND;TZID=Europe/Moscow:20261212T160000
-SUMMARY:Спектакль «Серебряное копытце»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Серебряное копытце»\n
- Кожев\, Галустянц\, Трунина\, Миронова\, Р
- азуваева\, Баранов\nЗвук/свет: Звук\, све
- т
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-1100-45s737@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261213T110000
-DTEND;TZID=Europe/Moscow:20261213T120000
-SUMMARY:Спектакль «Как Снеговик за ёлкой хо
- дил»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
- ходил»\nАндреев\, Лоскутова\, Безносиков
- \, Шаймиев\, Мартюшева\, Разуваева\nЗвук/с
- вет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-1300-45s737@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261213T130000
-DTEND;TZID=Europe/Moscow:20261213T140000
-SUMMARY:Спектакль «Как Снеговик за ёлкой хо
- дил»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
- ходил»\nАндреев\, Лоскутова\, Безносиков
- \, Шаймиев\, Мартюшева\, Разуваева\nЗвук/с
- вет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-13-1500-45s737@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261213T150000
-DTEND;TZID=Europe/Moscow:20261213T160000
-SUMMARY:Спектакль «Как Снеговик за ёлкой хо
- дил»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
- ходил»\nАндреев\, Лоскутова\, Безносиков
- \, Шаймиев\, Мартюшева\, Разуваева\nЗвук/с
- вет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-22-1130-tz0nxv@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261222T113000
-DTEND;TZID=Europe/Moscow:20261222T123000
-SUMMARY:Спектакль «Серебряное копытце»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Серебряное копытце»\n
- Шаймиев\, Галустянц\, Лоскутова\, Мироно
- ва\, Разуваева\, Баранов\nЗвук/свет: Звук
- \, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-24-1700-1v77fce@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261224T170000
-DTEND;TZID=Europe/Moscow:20261224T180000
-SUMMARY:Спектакль «Умка»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Умка»\nТрунина\, Разув
- аева\, Самойлов\, Галустянц\nЗвук/свет: З
- вук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-1100-11ezir8@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261226T110000
-DTEND;TZID=Europe/Moscow:20261226T120000
-SUMMARY:Спектакль «Солнышко и снежные чело
- вечки»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Солнышко и снежные че
- ловечки»\nНосов\, Разуваева\, Кожев\, Лос
- кутова\nЗвук/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-1300-11ezir8@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261226T130000
-DTEND;TZID=Europe/Moscow:20261226T140000
-SUMMARY:Спектакль «Солнышко и снежные чело
- вечки»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Солнышко и снежные че
- ловечки»\nНосов\, Разуваева\, Кожев\, Лос
- кутова\nЗвук/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-1500-11ezir8@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261226T150000
-DTEND;TZID=Europe/Moscow:20261226T160000
-SUMMARY:Спектакль «Солнышко и снежные чело
- вечки»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Солнышко и снежные че
- ловечки»\nНосов\, Разуваева\, Кожев\, Лос
- кутова\nЗвук/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-1700-11ezir8@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261226T170000
-DTEND;TZID=Europe/Moscow:20261226T180000
-SUMMARY:Спектакль «Солнышко и снежные чело
- вечки»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Солнышко и снежные че
- ловечки»\nНосов\, Разуваева\, Кожев\, Лос
- кутова\nЗвук/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-1100-tz0nxv@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261227T110000
-DTEND;TZID=Europe/Moscow:20261227T120000
-SUMMARY:Спектакль «Серебряное копытце»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Серебряное копытце»\n
- Кожев\, Галустянц\, Трунина\, Миронова\, Р
- азуваева\, Баранов\nЗвук/свет: Звук\, све
- т
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-1300-tz0nxv@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261227T130000
-DTEND;TZID=Europe/Moscow:20261227T140000
-SUMMARY:Спектакль «Серебряное копытце»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Серебряное копытце»\n
- Кожев\, Галустянц\, Трунина\, Миронова\, Р
- азуваева\, Баранов\nЗвук/свет: Звук\, све
- т
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-1500-tz0nxv@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261227T150000
-DTEND;TZID=Europe/Moscow:20261227T160000
-SUMMARY:Спектакль «Серебряное копытце»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Серебряное копытце»\n
- Кожев\, Галустянц\, Трунина\, Миронова\, Р
- азуваева\, Баранов\nЗвук/свет: Звук\, све
- т
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-1700-tz0nxv@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261227T170000
-DTEND;TZID=Europe/Moscow:20261227T180000
-SUMMARY:Спектакль «Серебряное копытце»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Серебряное копытце»\n
- Кожев\, Галустянц\, Трунина\, Миронова\, Р
- азуваева\, Баранов\nЗвук/свет: Звук\, све
- т
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-29-1100-tz0nxv@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261229T110000
-DTEND;TZID=Europe/Moscow:20261229T120000
-SUMMARY:Спектакль «Серебряное копытце»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Серебряное копытце»\n
- Кожев\, Галустянц\, Лоскутова\, Миронова
- \, Разуваева\, Баранов\nЗвук/свет: Звук\, с
- вет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-29-1300-tz0nxv@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261229T130000
-DTEND;TZID=Europe/Moscow:20261229T140000
-SUMMARY:Спектакль «Серебряное копытце»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Серебряное копытце»\n
- Кожев\, Галустянц\, Лоскутова\, Миронова
- \, Разуваева\, Баранов\nЗвук/свет: Звук\, с
- вет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-1100-1v77fce@raspisanie
-DTSTAMP:20261204T100500Z
-DTSTART;TZID=Europe/Moscow:20261231T110000
-DTEND;TZID=Europe/Moscow:20261231T120000
-SUMMARY:Спектакль «Умка»
-LOCATION:Старая сцена
-DESCRIPTION:Спектакль «Умка»\nСигитова\, Разу
- ваева\, Самойлов\, Галустянц\nЗвук/свет: 
- Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-15-1200-1akhcza@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261215T120000
 DTEND;TZID=Europe/Moscow:20261215T130000
 SUMMARY:Ввод «Умка» (вводящиеся)
@@ -909,7 +669,7 @@ DESCRIPTION:Ввод в спектакль «Умка»\nВводящие
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-1100-45s737@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261216T110000
 DTEND;TZID=Europe/Moscow:20261216T120000
 SUMMARY:Спектакль «Как Снеговик за ёлкой хо
@@ -922,7 +682,7 @@ DESCRIPTION:Спектакль «Как Снеговик за ёлкой
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-1300-1akhcza@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261216T130000
 DTEND;TZID=Europe/Moscow:20261216T140000
 SUMMARY:Ввод «Умка» (вводящиеся)
@@ -934,7 +694,7 @@ DESCRIPTION:Ввод в спектакль «Умка»\nВводящие
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-17-1200-k6y0c7@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261217T120000
 DTEND;TZID=Europe/Moscow:20261217T130000
 SUMMARY:Ввод «Умка» · + в 13:30 сдача А.С. (вводя
@@ -947,7 +707,7 @@ DESCRIPTION:Ввод в спектакль «Умка» + в 13:30 сда
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-18-1800-1v77fce@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261218T180000
 DTEND;TZID=Europe/Moscow:20261218T190000
 SUMMARY:Спектакль «Умка»
@@ -958,7 +718,7 @@ DESCRIPTION:Спектакль «Умка»\nСигитова\, Разу
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-1100-1v77fce@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261219T110000
 DTEND;TZID=Europe/Moscow:20261219T120000
 SUMMARY:Спектакль «Умка»
@@ -969,7 +729,7 @@ DESCRIPTION:Спектакль «Умка»\nСигитова\, Разу
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-1300-1v77fce@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261219T130000
 DTEND;TZID=Europe/Moscow:20261219T140000
 SUMMARY:Спектакль «Умка»
@@ -980,7 +740,7 @@ DESCRIPTION:Спектакль «Умка»\nСигитова\, Разу
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-1500-1v77fce@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261219T150000
 DTEND;TZID=Europe/Moscow:20261219T160000
 SUMMARY:Спектакль «Умка»
@@ -991,7 +751,7 @@ DESCRIPTION:Спектакль «Умка»\nСигитова\, Разу
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-1100-11ezir8@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261220T110000
 DTEND;TZID=Europe/Moscow:20261220T120000
 SUMMARY:Спектакль «Солнышко и снежные чело
@@ -1004,7 +764,7 @@ DESCRIPTION:Спектакль «Солнышко и снежные че
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-1300-11ezir8@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261220T130000
 DTEND;TZID=Europe/Moscow:20261220T140000
 SUMMARY:Спектакль «Солнышко и снежные чело
@@ -1017,7 +777,7 @@ DESCRIPTION:Спектакль «Солнышко и снежные че
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-1500-11ezir8@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261220T150000
 DTEND;TZID=Europe/Moscow:20261220T160000
 SUMMARY:Спектакль «Солнышко и снежные чело
@@ -1030,7 +790,7 @@ DESCRIPTION:Спектакль «Солнышко и снежные че
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-1700-11ezir8@raspisanie
-DTSTAMP:20261204T100500Z
+DTSTAMP:20261204T194400Z
 DTSTART;TZID=Europe/Moscow:20261220T170000
 DTEND;TZID=Europe/Moscow:20261220T180000
 SUMMARY:Спектакль «Солнышко и снежные чело
@@ -1040,5 +800,258 @@ DESCRIPTION:Спектакль «Солнышко и снежные че
  ловечки»\nГалустянц\, Разуваева\, Кожев (
  11:00 и 13:00)\, Шаймиев (15:00 и 17:00) Лоскутова\nЗ
  вук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-1130-tz0nxv@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261222T113000
+DTEND;TZID=Europe/Moscow:20261222T123000
+SUMMARY:Спектакль «Серебряное копытце»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Серебряное копытце»\n
+ Шаймиев\, Галустянц\, Лоскутова\, Мироно
+ ва\, Разуваева\, Баранов\nЗвук/свет: Звук
+ \, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-1700-1v77fce@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261224T170000
+DTEND;TZID=Europe/Moscow:20261224T180000
+SUMMARY:Спектакль «Умка»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Умка»\nТрунина\, Разув
+ аева\, Самойлов\, Галустянц\nЗвук/свет: З
+ вук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-1100-11ezir8@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261226T110000
+DTEND;TZID=Europe/Moscow:20261226T120000
+SUMMARY:Спектакль «Солнышко и снежные чело
+ вечки»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Солнышко и снежные че
+ ловечки»\nНосов\, Разуваева\, Кожев\, Лос
+ кутова\nЗвук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-1300-11ezir8@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261226T130000
+DTEND;TZID=Europe/Moscow:20261226T140000
+SUMMARY:Спектакль «Солнышко и снежные чело
+ вечки»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Солнышко и снежные че
+ ловечки»\nНосов\, Разуваева\, Кожев\, Лос
+ кутова\nЗвук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-1500-11ezir8@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261226T150000
+DTEND;TZID=Europe/Moscow:20261226T160000
+SUMMARY:Спектакль «Солнышко и снежные чело
+ вечки»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Солнышко и снежные че
+ ловечки»\nНосов\, Разуваева\, Кожев\, Лос
+ кутова\nЗвук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-1700-11ezir8@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261226T170000
+DTEND;TZID=Europe/Moscow:20261226T180000
+SUMMARY:Спектакль «Солнышко и снежные чело
+ вечки»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Солнышко и снежные че
+ ловечки»\nНосов\, Разуваева\, Кожев\, Лос
+ кутова\nЗвук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-1100-tz0nxv@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261227T110000
+DTEND;TZID=Europe/Moscow:20261227T120000
+SUMMARY:Спектакль «Серебряное копытце»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Серебряное копытце»\n
+ Кожев\, Галустянц\, Трунина\, Миронова\, Р
+ азуваева\, Баранов\nЗвук/свет: Звук\, све
+ т
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-1300-tz0nxv@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261227T130000
+DTEND;TZID=Europe/Moscow:20261227T140000
+SUMMARY:Спектакль «Серебряное копытце»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Серебряное копытце»\n
+ Кожев\, Галустянц\, Трунина\, Миронова\, Р
+ азуваева\, Баранов\nЗвук/свет: Звук\, све
+ т
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-1500-tz0nxv@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261227T150000
+DTEND;TZID=Europe/Moscow:20261227T160000
+SUMMARY:Спектакль «Серебряное копытце»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Серебряное копытце»\n
+ Кожев\, Галустянц\, Трунина\, Миронова\, Р
+ азуваева\, Баранов\nЗвук/свет: Звук\, све
+ т
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-1700-tz0nxv@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261227T170000
+DTEND;TZID=Europe/Moscow:20261227T180000
+SUMMARY:Спектакль «Серебряное копытце»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Серебряное копытце»\n
+ Кожев\, Галустянц\, Трунина\, Миронова\, Р
+ азуваева\, Баранов\nЗвук/свет: Звук\, све
+ т
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-1100-tz0nxv@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261229T110000
+DTEND;TZID=Europe/Moscow:20261229T120000
+SUMMARY:Спектакль «Серебряное копытце»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Серебряное копытце»\n
+ Кожев\, Галустянц\, Лоскутова\, Миронова
+ \, Разуваева\, Баранов\nЗвук/свет: Звук\, с
+ вет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-29-1300-tz0nxv@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261229T130000
+DTEND;TZID=Europe/Moscow:20261229T140000
+SUMMARY:Спектакль «Серебряное копытце»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Серебряное копытце»\n
+ Кожев\, Галустянц\, Лоскутова\, Миронова
+ \, Разуваева\, Баранов\nЗвук/свет: Звук\, с
+ вет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-1100-1v77fce@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261231T110000
+DTEND;TZID=Europe/Moscow:20261231T120000
+SUMMARY:Спектакль «Умка»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Умка»\nСигитова\, Разу
+ ваева\, Самойлов\, Галустянц\nЗвук/свет: 
+ Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-08-1700-q79fq@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261208T170000
+DTEND;TZID=Europe/Moscow:20261208T180000
+SUMMARY:Репетиция «Оксюморон»
+LOCATION:Новая сцена
+DESCRIPTION:Репетиция спектакля «Оксюморон»
+ \nСигитова\, Баранов\, Безносиков\, Бекан
+ ова\, Заяшников\, Миронова\, Андреев\, Мар
+ тюшева\,\nНосов\, Разуваева\, Трунина\, Ша
+ ймиев\nЗвук/свет: Звук
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-11-1100-1fugs7c@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261211T110000
+DTEND;TZID=Europe/Moscow:20261211T120000
+SUMMARY:Спектакль «Собачка»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Собачка»\n11:00 Разуваев
+ а\, Шаймиев\, Лоскутова\n17:00 Лоскутов\, Тр
+ унина\, Носов\nЗвук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-1100-tz0nxv@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261212T110000
+DTEND;TZID=Europe/Moscow:20261212T120000
+SUMMARY:Спектакль «Серебряное копытце»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Серебряное копытце»\n
+ Кожев\, Галустянц\, Трунина\, Миронова\, Р
+ азуваева\, Баранов\nЗвук/свет: Звук\, све
+ т
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-1300-tz0nxv@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261212T130000
+DTEND;TZID=Europe/Moscow:20261212T140000
+SUMMARY:Спектакль «Серебряное копытце»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Серебряное копытце»\n
+ Кожев\, Галустянц\, Трунина\, Миронова\, Р
+ азуваева\, Баранов\nЗвук/свет: Звук\, све
+ т
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-12-1500-tz0nxv@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261212T150000
+DTEND;TZID=Europe/Moscow:20261212T160000
+SUMMARY:Спектакль «Серебряное копытце»
+LOCATION:Старая сцена
+DESCRIPTION:Спектакль «Серебряное копытце»\n
+ Кожев\, Галустянц\, Трунина\, Миронова\, Р
+ азуваева\, Баранов\nЗвук/свет: Звук\, све
+ т
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-1100-45s737@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261213T110000
+DTEND;TZID=Europe/Moscow:20261213T120000
+SUMMARY:Спектакль «Как Снеговик за ёлкой хо
+ дил»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
+ ходил»\nАндреев\, Лоскутова\, Безносиков
+ \, Шаймиев\, Мартюшева\, Разуваева\nЗвук/с
+ вет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-1300-45s737@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261213T130000
+DTEND;TZID=Europe/Moscow:20261213T140000
+SUMMARY:Спектакль «Как Снеговик за ёлкой хо
+ дил»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
+ ходил»\nАндреев\, Лоскутова\, Безносиков
+ \, Шаймиев\, Мартюшева\, Разуваева\nЗвук/с
+ вет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-13-1500-45s737@raspisanie
+DTSTAMP:20261204T194400Z
+DTSTART;TZID=Europe/Moscow:20261213T150000
+DTEND;TZID=Europe/Moscow:20261213T160000
+SUMMARY:Спектакль «Как Снеговик за ёлкой хо
+ дил»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
+ ходил»\nАндреев\, Лоскутова\, Безносиков
+ \, Шаймиев\, Мартюшева\, Разуваева\nЗвук/с
+ вет: Звук\, свет
 END:VEVENT
 END:VCALENDAR
