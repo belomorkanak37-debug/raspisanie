@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-11-24-1300-1cb31bf@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261124T130000
 DTEND;TZID=Europe/Moscow:20261124T140000
 SUMMARY:Собрание
@@ -27,7 +27,7 @@ DESCRIPTION:Собрание
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-1200-1mo1dyo@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261201T120000
 DTEND;TZID=Europe/Moscow:20261201T130000
 SUMMARY:Репетиция «Петрушка» · + 16:00 сдача А.
@@ -37,111 +37,56 @@ DESCRIPTION:Репетиция спектакля «Петрушка» +
  16:00 сдача А.С.\nТрунина\, Чепель\, Радыгин
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-18-1800-19xnlc@raspisanie
-DTSTAMP:20261204T194400Z
-DTSTART;TZID=Europe/Moscow:20261218T180000
-DTEND;TZID=Europe/Moscow:20261218T190000
-SUMMARY:Интермедия «Умка» · Интерактив
-LOCATION:Старая сцена
-DESCRIPTION:Интерактив «Умка»\n18:00 — Дед Моро
- з – Кожев\; Снегурочка – Беканова\; Чепе
- ль\, Мартюшева\nЗвук/свет: Звук\, свет
+UID:2026-12-09-1600-1fs6r5x@raspisanie
+DTSTAMP:20261204T194700Z
+DTSTART;TZID=Europe/Moscow:20261209T160000
+DTEND;TZID=Europe/Moscow:20261209T170000
+SUMMARY:Репетиция «Петрушка»
+LOCATION:Новая сцена - фойе
+DESCRIPTION:Репетиция спектакля «Петрушка»\n
+ Трунина\, Чепель\, Радыгин\nЗвук/свет: Зв
+ ук\, свет
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-19-1100-19xnlc@raspisanie
-DTSTAMP:20261204T194400Z
-DTSTART;TZID=Europe/Moscow:20261219T110000
-DTEND;TZID=Europe/Moscow:20261219T120000
-SUMMARY:Интермедия «Умка» · Интерактив
-LOCATION:Старая сцена
-DESCRIPTION:Интерактив «Умка»\n11:00\, 13:00\, 15:00 — 
- Дед Мороз – Кожев\; Снегурочка – Глазец
- кая\; Чепель\, Носов\nЗвук/свет: Звук\, све
- т
+UID:2026-12-11-1300-1fs6r5x@raspisanie
+DTSTAMP:20261204T194700Z
+DTSTART;TZID=Europe/Moscow:20261211T130000
+DTEND;TZID=Europe/Moscow:20261211T150000
+SUMMARY:Репетиция «Петрушка»
+LOCATION:Новая сцена - фойе
+DESCRIPTION:Репетиция спектакля «Петрушка»\n
+ Трунина\, Чепель\, Радыгин\nЗвук/свет: Зв
+ ук\, свет
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-19-1300-19xnlc@raspisanie
-DTSTAMP:20261204T194400Z
-DTSTART;TZID=Europe/Moscow:20261219T130000
-DTEND;TZID=Europe/Moscow:20261219T140000
-SUMMARY:Интермедия «Умка» · Интерактив
+UID:2026-12-12-1500-dw6hd9@raspisanie
+DTSTAMP:20261204T194700Z
+DTSTART;TZID=Europe/Moscow:20261212T150000
+DTEND;TZID=Europe/Moscow:20261212T160000
+SUMMARY:Интермедия «Серебряное копытце» · 
+ Интерактив
 LOCATION:Старая сцена
-DESCRIPTION:Интерактив «Умка»\n11:00\, 13:00\, 15:00 — 
- Дед Мороз – Кожев\; Снегурочка – Глазец
- кая\; Чепель\, Носов\nЗвук/свет: Звук\, све
- т
+DESCRIPTION:Интерактив «Серебряное копытце»
+ \n15:00 — Дед Мороз – Лоскутов\; Снегурочк
+ а – Глазецкая\; Чепель\, Носов\nЗвук/свет
+ : Звук\, свет
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-19-1500-19xnlc@raspisanie
-DTSTAMP:20261204T194400Z
-DTSTART;TZID=Europe/Moscow:20261219T150000
-DTEND;TZID=Europe/Moscow:20261219T160000
-SUMMARY:Интермедия «Умка» · Интерактив
+UID:2026-12-13-1500-1p6gva@raspisanie
+DTSTAMP:20261204T194700Z
+DTSTART;TZID=Europe/Moscow:20261213T150000
+DTEND;TZID=Europe/Moscow:20261213T160000
+SUMMARY:Интермедия «Приключения пингвинят
+ » · Интерактив
 LOCATION:Старая сцена
-DESCRIPTION:Интерактив «Умка»\n11:00\, 13:00\, 15:00 — 
- Дед Мороз – Кожев\; Снегурочка – Глазец
- кая\; Чепель\, Носов\nЗвук/свет: Звук\, све
- т
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-1100-bmwgwz@raspisanie
-DTSTAMP:20261204T194400Z
-DTSTART;TZID=Europe/Moscow:20261220T110000
-DTEND;TZID=Europe/Moscow:20261220T120000
-SUMMARY:Интермедия «Солнышко и снежные чел
- овечки» · Обычная интермедия
-LOCATION:Старая сцена
-DESCRIPTION:Обычная интермедия «Солнышко и с
- нежные человечки»\n11:00\, 13:00\, 15:00\, 17:00 — Д
- ед Мороз – Лоскутов\; Снегурочка – Бека
- нова (11:00 и 13:00)\, Глазецкая (15:00 и 17:00)\; Чеп
- ель\, Мартюшева\nЗвук/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-1300-bmwgwz@raspisanie
-DTSTAMP:20261204T194400Z
-DTSTART;TZID=Europe/Moscow:20261220T130000
-DTEND;TZID=Europe/Moscow:20261220T140000
-SUMMARY:Интермедия «Солнышко и снежные чел
- овечки» · Обычная интермедия
-LOCATION:Старая сцена
-DESCRIPTION:Обычная интермедия «Солнышко и с
- нежные человечки»\n11:00\, 13:00\, 15:00\, 17:00 — Д
- ед Мороз – Лоскутов\; Снегурочка – Бека
- нова (11:00 и 13:00)\, Глазецкая (15:00 и 17:00)\; Чеп
- ель\, Мартюшева\nЗвук/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-1500-bmwgwz@raspisanie
-DTSTAMP:20261204T194400Z
-DTSTART;TZID=Europe/Moscow:20261220T150000
-DTEND;TZID=Europe/Moscow:20261220T160000
-SUMMARY:Интермедия «Солнышко и снежные чел
- овечки» · Обычная интермедия
-LOCATION:Старая сцена
-DESCRIPTION:Обычная интермедия «Солнышко и с
- нежные человечки»\n11:00\, 13:00\, 15:00\, 17:00 — Д
- ед Мороз – Лоскутов\; Снегурочка – Бека
- нова (11:00 и 13:00)\, Глазецкая (15:00 и 17:00)\; Чеп
- ель\, Мартюшева\nЗвук/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-1700-bmwgwz@raspisanie
-DTSTAMP:20261204T194400Z
-DTSTART;TZID=Europe/Moscow:20261220T170000
-DTEND;TZID=Europe/Moscow:20261220T180000
-SUMMARY:Интермедия «Солнышко и снежные чел
- овечки» · Обычная интермедия
-LOCATION:Старая сцена
-DESCRIPTION:Обычная интермедия «Солнышко и с
- нежные человечки»\n11:00\, 13:00\, 15:00\, 17:00 — Д
- ед Мороз – Лоскутов\; Снегурочка – Бека
- нова (11:00 и 13:00)\, Глазецкая (15:00 и 17:00)\; Чеп
- ель\, Мартюшева\nЗвук/свет: Звук\, свет
+DESCRIPTION:Интерактив «Приключения пингвин
+ ят»\n15:00 — Дед Мороз – Лоскутов\; Снегур
+ очка – Беканова\; Трунина\, Чепель\nЗвук/
+ свет: Звук\, свет
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-22-1200-1fs6r5x@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261222T120000
 DTEND;TZID=Europe/Moscow:20261222T130000
 SUMMARY:Репетиция «Петрушка»
@@ -152,7 +97,7 @@ DESCRIPTION:Репетиция спектакля «Петрушка»\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-23-1200-1fs6r5x@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261223T120000
 DTEND;TZID=Europe/Moscow:20261223T130000
 SUMMARY:Репетиция «Петрушка»
@@ -163,7 +108,7 @@ DESCRIPTION:Репетиция спектакля «Петрушка»\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-1200-1fs6r5x@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261224T120000
 DTEND;TZID=Europe/Moscow:20261224T130000
 SUMMARY:Репетиция «Петрушка»
@@ -174,7 +119,7 @@ DESCRIPTION:Репетиция спектакля «Петрушка»\n
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-24-1700-19xnlc@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261224T170000
 DTEND;TZID=Europe/Moscow:20261224T180000
 SUMMARY:Интермедия «Умка» · Интерактив
@@ -185,7 +130,7 @@ DESCRIPTION:Интерактив «Умка»\n17:00 — Дед Моро
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-25-1700-1p6gva@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261225T170000
 DTEND;TZID=Europe/Moscow:20261225T180000
 SUMMARY:Интермедия «Приключения пингвинят
@@ -198,7 +143,7 @@ DESCRIPTION:Интерактив «Приключения пингвин
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-1100-dpmdii@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261226T110000
 DTEND;TZID=Europe/Moscow:20261226T120000
 SUMMARY:Интермедия «Солнышко и снежные чел
@@ -212,7 +157,7 @@ DESCRIPTION:Интерактив «Солнышко и снежные ч
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-1300-dpmdii@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261226T130000
 DTEND;TZID=Europe/Moscow:20261226T140000
 SUMMARY:Интермедия «Солнышко и снежные чел
@@ -226,7 +171,7 @@ DESCRIPTION:Интерактив «Солнышко и снежные ч
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-1500-dpmdii@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261226T150000
 DTEND;TZID=Europe/Moscow:20261226T160000
 SUMMARY:Интермедия «Солнышко и снежные чел
@@ -240,7 +185,7 @@ DESCRIPTION:Интерактив «Солнышко и снежные ч
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-26-1700-dpmdii@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261226T170000
 DTEND;TZID=Europe/Moscow:20261226T180000
 SUMMARY:Интермедия «Солнышко и снежные чел
@@ -254,7 +199,7 @@ DESCRIPTION:Интерактив «Солнышко и снежные ч
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-1100-1ih4w84@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261227T110000
 DTEND;TZID=Europe/Moscow:20261227T120000
 SUMMARY:Интермедия «Серебряное копытце» · 
@@ -267,7 +212,7 @@ DESCRIPTION:Обычная интермедия «Серебряное к
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-1300-1ih4w84@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261227T130000
 DTEND;TZID=Europe/Moscow:20261227T140000
 SUMMARY:Интермедия «Серебряное копытце» · 
@@ -280,7 +225,7 @@ DESCRIPTION:Обычная интермедия «Серебряное к
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-1500-1ih4w84@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261227T150000
 DTEND;TZID=Europe/Moscow:20261227T160000
 SUMMARY:Интермедия «Серебряное копытце» · 
@@ -293,7 +238,7 @@ DESCRIPTION:Обычная интермедия «Серебряное к
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-1700-1ih4w84@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261227T170000
 DTEND;TZID=Europe/Moscow:20261227T180000
 SUMMARY:Интермедия «Серебряное копытце» · 
@@ -306,7 +251,7 @@ DESCRIPTION:Обычная интермедия «Серебряное к
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-1100-dw6hd9@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261229T110000
 DTEND;TZID=Europe/Moscow:20261229T120000
 SUMMARY:Интермедия «Серебряное копытце» · 
@@ -319,7 +264,7 @@ DESCRIPTION:Интерактив «Серебряное копытце»
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-29-1300-dw6hd9@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261229T130000
 DTEND;TZID=Europe/Moscow:20261229T140000
 SUMMARY:Интермедия «Серебряное копытце» · 
@@ -332,7 +277,7 @@ DESCRIPTION:Интерактив «Серебряное копытце»
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-1100-1p6gva@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261230T110000
 DTEND;TZID=Europe/Moscow:20261230T120000
 SUMMARY:Интермедия «Приключения пингвинят
@@ -346,7 +291,7 @@ DESCRIPTION:Интерактив «Приключения пингвин
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-30-1300-1p6gva@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261230T130000
 DTEND;TZID=Europe/Moscow:20261230T140000
 SUMMARY:Интермедия «Приключения пингвинят
@@ -360,7 +305,7 @@ DESCRIPTION:Интерактив «Приключения пингвин
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-31-1100-19xnlc@raspisanie
-DTSTAMP:20261204T194400Z
+DTSTAMP:20261204T194700Z
 DTSTART;TZID=Europe/Moscow:20261231T110000
 DTEND;TZID=Europe/Moscow:20261231T120000
 SUMMARY:Интермедия «Умка» · Интерактив
@@ -370,51 +315,115 @@ DESCRIPTION:Интерактив «Умка»\n11:00 — Дед Моро
  в\, Чепель\nЗвук/свет: Звук\, свет
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-09-1600-1fs6r5x@raspisanie
-DTSTAMP:20261204T194400Z
-DTSTART;TZID=Europe/Moscow:20261209T160000
-DTEND;TZID=Europe/Moscow:20261209T170000
+UID:2026-12-16-1230-1fs6r5x@raspisanie
+DTSTAMP:20261204T194700Z
+DTSTART;TZID=Europe/Moscow:20261216T123000
+DTEND;TZID=Europe/Moscow:20261216T150000
 SUMMARY:Репетиция «Петрушка»
 LOCATION:Новая сцена - фойе
 DESCRIPTION:Репетиция спектакля «Петрушка»\n
- Трунина\, Чепель\, Радыгин\nЗвук/свет: Зв
- ук\, свет
+ Трунина\, Чепель\, Радыгин
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-11-1300-1fs6r5x@raspisanie
-DTSTAMP:20261204T194400Z
-DTSTART;TZID=Europe/Moscow:20261211T130000
-DTEND;TZID=Europe/Moscow:20261211T150000
+UID:2026-12-18-1300-1fs6r5x@raspisanie
+DTSTAMP:20261204T194700Z
+DTSTART;TZID=Europe/Moscow:20261218T130000
+DTEND;TZID=Europe/Moscow:20261218T160000
 SUMMARY:Репетиция «Петрушка»
 LOCATION:Новая сцена - фойе
 DESCRIPTION:Репетиция спектакля «Петрушка»\n
- Трунина\, Чепель\, Радыгин\nЗвук/свет: Зв
- ук\, свет
+ Трунина\, Чепель\, Радыгин
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-12-1500-dw6hd9@raspisanie
-DTSTAMP:20261204T194400Z
-DTSTART;TZID=Europe/Moscow:20261212T150000
-DTEND;TZID=Europe/Moscow:20261212T160000
-SUMMARY:Интермедия «Серебряное копытце» · 
- Интерактив
+UID:2026-12-19-1100-19xnlc@raspisanie
+DTSTAMP:20261204T194700Z
+DTSTART;TZID=Europe/Moscow:20261219T110000
+DTEND;TZID=Europe/Moscow:20261219T120000
+SUMMARY:Интермедия «Умка» · Интерактив
 LOCATION:Старая сцена
-DESCRIPTION:Интерактив «Серебряное копытце»
- \n15:00 — Дед Мороз – Лоскутов\; Снегурочк
- а – Глазецкая\; Чепель\, Носов\nЗвук/свет
- : Звук\, свет
+DESCRIPTION:Интерактив «Умка»\n11:00\, 13:00\, 15:00 — 
+ Дед Мороз – Кожев\; Снегурочка – Глазец
+ кая\; Чепель\, Носов\nЗвук/свет: Звук\, све
+ т
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-13-1500-1p6gva@raspisanie
-DTSTAMP:20261204T194400Z
-DTSTART;TZID=Europe/Moscow:20261213T150000
-DTEND;TZID=Europe/Moscow:20261213T160000
-SUMMARY:Интермедия «Приключения пингвинят
- » · Интерактив
+UID:2026-12-19-1300-19xnlc@raspisanie
+DTSTAMP:20261204T194700Z
+DTSTART;TZID=Europe/Moscow:20261219T130000
+DTEND;TZID=Europe/Moscow:20261219T140000
+SUMMARY:Интермедия «Умка» · Интерактив
 LOCATION:Старая сцена
-DESCRIPTION:Интерактив «Приключения пингвин
- ят»\n15:00 — Дед Мороз – Лоскутов\; Снегур
- очка – Беканова\; Трунина\, Чепель\nЗвук/
- свет: Звук\, свет
+DESCRIPTION:Интерактив «Умка»\n11:00\, 13:00\, 15:00 — 
+ Дед Мороз – Кожев\; Снегурочка – Глазец
+ кая\; Чепель\, Носов\nЗвук/свет: Звук\, све
+ т
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-19-1500-19xnlc@raspisanie
+DTSTAMP:20261204T194700Z
+DTSTART;TZID=Europe/Moscow:20261219T150000
+DTEND;TZID=Europe/Moscow:20261219T160000
+SUMMARY:Интермедия «Умка» · Интерактив
+LOCATION:Старая сцена
+DESCRIPTION:Интерактив «Умка»\n11:00\, 13:00\, 15:00 — 
+ Дед Мороз – Кожев\; Снегурочка – Глазец
+ кая\; Чепель\, Носов\nЗвук/свет: Звук\, све
+ т
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-1100-bmwgwz@raspisanie
+DTSTAMP:20261204T194700Z
+DTSTART;TZID=Europe/Moscow:20261220T110000
+DTEND;TZID=Europe/Moscow:20261220T120000
+SUMMARY:Интермедия «Солнышко и снежные чел
+ овечки» · Обычная интермедия
+LOCATION:Старая сцена
+DESCRIPTION:Обычная интермедия «Солнышко и с
+ нежные человечки»\n11:00\, 13:00\, 15:00\, 17:00 — Д
+ ед Мороз – Лоскутов\; Снегурочка – Бека
+ нова (11:00 и 13:00)\, Глазецкая (15:00 и 17:00)\; Чеп
+ ель\, Мартюшева\nЗвук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-1300-bmwgwz@raspisanie
+DTSTAMP:20261204T194700Z
+DTSTART;TZID=Europe/Moscow:20261220T130000
+DTEND;TZID=Europe/Moscow:20261220T140000
+SUMMARY:Интермедия «Солнышко и снежные чел
+ овечки» · Обычная интермедия
+LOCATION:Старая сцена
+DESCRIPTION:Обычная интермедия «Солнышко и с
+ нежные человечки»\n11:00\, 13:00\, 15:00\, 17:00 — Д
+ ед Мороз – Лоскутов\; Снегурочка – Бека
+ нова (11:00 и 13:00)\, Глазецкая (15:00 и 17:00)\; Чеп
+ ель\, Мартюшева\nЗвук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-1500-bmwgwz@raspisanie
+DTSTAMP:20261204T194700Z
+DTSTART;TZID=Europe/Moscow:20261220T150000
+DTEND;TZID=Europe/Moscow:20261220T160000
+SUMMARY:Интермедия «Солнышко и снежные чел
+ овечки» · Обычная интермедия
+LOCATION:Старая сцена
+DESCRIPTION:Обычная интермедия «Солнышко и с
+ нежные человечки»\n11:00\, 13:00\, 15:00\, 17:00 — Д
+ ед Мороз – Лоскутов\; Снегурочка – Бека
+ нова (11:00 и 13:00)\, Глазецкая (15:00 и 17:00)\; Чеп
+ ель\, Мартюшева\nЗвук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-1700-bmwgwz@raspisanie
+DTSTAMP:20261204T194700Z
+DTSTART;TZID=Europe/Moscow:20261220T170000
+DTEND;TZID=Europe/Moscow:20261220T180000
+SUMMARY:Интермедия «Солнышко и снежные чел
+ овечки» · Обычная интермедия
+LOCATION:Старая сцена
+DESCRIPTION:Обычная интермедия «Солнышко и с
+ нежные человечки»\n11:00\, 13:00\, 15:00\, 17:00 — Д
+ ед Мороз – Лоскутов\; Снегурочка – Бека
+ нова (11:00 и 13:00)\, Глазецкая (15:00 и 17:00)\; Чеп
+ ель\, Мартюшева\nЗвук/свет: Звук\, свет
 END:VEVENT
 END:VCALENDAR
