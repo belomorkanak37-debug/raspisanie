@@ -17,17 +17,8 @@ TZNAME:MSK
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:2026-10-02-1230-l5f9v@raspisanie
-DTSTAMP:20261128T142200Z
-DTSTART;TZID=Europe/Moscow:20261002T123000
-DTEND;TZID=Europe/Moscow:20261002T133000
-SUMMARY:Собрание всего коллектива
-LOCATION:Старая сцена
-DESCRIPTION:СОБРАНИЕ ВСЕГО КОЛЛЕКТИВА
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-11-24-1300-1cb31bf@raspisanie
-DTSTAMP:20261128T142200Z
+DTSTAMP:20261204T100500Z
 DTSTART;TZID=Europe/Moscow:20261124T130000
 DTEND;TZID=Europe/Moscow:20261124T140000
 SUMMARY:Собрание
@@ -36,7 +27,7 @@ DESCRIPTION:Собрание
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-1300-1xxyyat@raspisanie
-DTSTAMP:20261128T142200Z
+DTSTAMP:20261204T100500Z
 DTSTART;TZID=Europe/Moscow:20261127T130000
 DTEND;TZID=Europe/Moscow:20261127T140000
 SUMMARY:Репетиция новогодних программ
@@ -49,7 +40,7 @@ DESCRIPTION:Репетиция новогодних программ\nК
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-1500-siwr43@raspisanie
-DTSTAMP:20261128T142200Z
+DTSTAMP:20261204T100500Z
 DTSTART;TZID=Europe/Moscow:20261212T150000
 DTEND;TZID=Europe/Moscow:20261212T160000
 SUMMARY:Интермедия «Морозко» · Обычная инт
@@ -60,63 +51,8 @@ DESCRIPTION:Обычная интермедия «Морозко»\n15:00
   Алексеева\nЗвук/свет: Звук\, свет
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-15-1200-1fd518o@raspisanie
-DTSTAMP:20261128T142200Z
-DTSTART;TZID=Europe/Moscow:20261215T120000
-DTEND;TZID=Europe/Moscow:20261215T130000
-SUMMARY:Репетиция «Звёздочка»
-LOCATION:Новая сцена
-DESCRIPTION:Репетиция спектакля «Звёздочка»
- \nАлексеева\; Носов\, Чирочкина\, Заяшник
- ов\, Лоскутова\nЗвук/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-1100-1ty7xlr@raspisanie
-DTSTAMP:20261128T142200Z
-DTSTART;TZID=Europe/Moscow:20261220T110000
-DTEND;TZID=Europe/Moscow:20261220T120000
-SUMMARY:Спектакль «Звёздочка»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Звёздочка»\nАлексеева
- \, Чирочкина\, Носов\, Заяшников\, Трунина
- \nЗвук/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-1300-1ty7xlr@raspisanie
-DTSTAMP:20261128T142200Z
-DTSTART;TZID=Europe/Moscow:20261220T130000
-DTEND;TZID=Europe/Moscow:20261220T140000
-SUMMARY:Спектакль «Звёздочка»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Звёздочка»\nАлексеева
- \, Чирочкина\, Носов\, Заяшников\, Трунина
- \nЗвук/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-1500-1ty7xlr@raspisanie
-DTSTAMP:20261128T142200Z
-DTSTART;TZID=Europe/Moscow:20261220T150000
-DTEND;TZID=Europe/Moscow:20261220T160000
-SUMMARY:Спектакль «Звёздочка»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Звёздочка»\nАлексеева
- \, Чирочкина\, Носов\, Заяшников\, Трунина
- \nЗвук/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-20-1700-1ty7xlr@raspisanie
-DTSTAMP:20261128T142200Z
-DTSTART;TZID=Europe/Moscow:20261220T170000
-DTEND;TZID=Europe/Moscow:20261220T180000
-SUMMARY:Спектакль «Звёздочка»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Звёздочка»\nАлексеева
- \, Чирочкина\, Носов\, Заяшников\, Трунина
- \nЗвук/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-27-1100-u4qdw@raspisanie
-DTSTAMP:20261128T142200Z
+DTSTAMP:20261204T100500Z
 DTSTART;TZID=Europe/Moscow:20261227T110000
 DTEND;TZID=Europe/Moscow:20261227T120000
 SUMMARY:Интермедия «Как Снеговик за ёлкой х
@@ -130,7 +66,7 @@ DESCRIPTION:Обычная интермедия «Как Снеговик
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-1300-u4qdw@raspisanie
-DTSTAMP:20261128T142200Z
+DTSTAMP:20261204T100500Z
 DTSTART;TZID=Europe/Moscow:20261227T130000
 DTEND;TZID=Europe/Moscow:20261227T140000
 SUMMARY:Интермедия «Как Снеговик за ёлкой х
@@ -144,7 +80,7 @@ DESCRIPTION:Обычная интермедия «Как Снеговик
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-1500-u4qdw@raspisanie
-DTSTAMP:20261128T142200Z
+DTSTAMP:20261204T100500Z
 DTSTART;TZID=Europe/Moscow:20261227T150000
 DTEND;TZID=Europe/Moscow:20261227T160000
 SUMMARY:Интермедия «Как Снеговик за ёлкой х
@@ -158,7 +94,7 @@ DESCRIPTION:Обычная интермедия «Как Снеговик
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-27-1700-u4qdw@raspisanie
-DTSTAMP:20261128T142200Z
+DTSTAMP:20261204T100500Z
 DTSTART;TZID=Europe/Moscow:20261227T170000
 DTEND;TZID=Europe/Moscow:20261227T180000
 SUMMARY:Интермедия «Как Снеговик за ёлкой х
@@ -169,5 +105,60 @@ DESCRIPTION:Обычная интермедия «Как Снеговик
  Мороз – Безносиков (11:00)\; Радыгин (13:00\, 15
  :00 и 17:00) Снегурочка – Алексеева\nЗвук/св
  ет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-1200-1fd518o@raspisanie
+DTSTAMP:20261204T100500Z
+DTSTART;TZID=Europe/Moscow:20261215T120000
+DTEND;TZID=Europe/Moscow:20261215T130000
+SUMMARY:Репетиция «Звёздочка»
+LOCATION:Новая сцена
+DESCRIPTION:Репетиция спектакля «Звёздочка»
+ \nАлексеева\; Носов\, Чирочкина\, Заяшник
+ ов\, Лоскутова\nЗвук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-1100-1ty7xlr@raspisanie
+DTSTAMP:20261204T100500Z
+DTSTART;TZID=Europe/Moscow:20261220T110000
+DTEND;TZID=Europe/Moscow:20261220T120000
+SUMMARY:Спектакль «Звёздочка»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Звёздочка»\nАлексеева
+ \, Чирочкина\, Носов\, Заяшников\, Трунина
+ \nЗвук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-1300-1ty7xlr@raspisanie
+DTSTAMP:20261204T100500Z
+DTSTART;TZID=Europe/Moscow:20261220T130000
+DTEND;TZID=Europe/Moscow:20261220T140000
+SUMMARY:Спектакль «Звёздочка»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Звёздочка»\nАлексеева
+ \, Чирочкина\, Носов\, Заяшников\, Трунина
+ \nЗвук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-1500-1ty7xlr@raspisanie
+DTSTAMP:20261204T100500Z
+DTSTART;TZID=Europe/Moscow:20261220T150000
+DTEND;TZID=Europe/Moscow:20261220T160000
+SUMMARY:Спектакль «Звёздочка»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Звёздочка»\nАлексеева
+ \, Чирочкина\, Носов\, Заяшников\, Трунина
+ \nЗвук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-20-1700-1ty7xlr@raspisanie
+DTSTAMP:20261204T100500Z
+DTSTART;TZID=Europe/Moscow:20261220T170000
+DTEND;TZID=Europe/Moscow:20261220T180000
+SUMMARY:Спектакль «Звёздочка»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Звёздочка»\nАлексеева
+ \, Чирочкина\, Носов\, Заяшников\, Трунина
+ \nЗвук/свет: Звук\, свет
 END:VEVENT
 END:VCALENDAR
