@@ -4,7 +4,7 @@
  "end": "2026-12-13",
  "title": "7–13 декабря",
  "header": "ПЛАН РАБОТЫ На ДЕКАБРЬ 2026 года",
- "source": "07 декабря по 13 декабря.pdf",
+ "source": "Расписание с  07 декабря по 13.pdf",
  "days": [
   "2026-12-07",
   "2026-12-08",
@@ -137,68 +137,31 @@
   {
    "id": "e3",
    "date": "2026-12-08",
-   "timeText": "17:00",
+   "timeText": "12:00",
    "times": [
-    "17:00"
+    "12:00"
    ],
    "range": null,
    "timeUncertain": false,
-   "title": "Репетиция спектакля «Оксюморон»",
+   "title": "Репетиция спектакля «Морозко»",
    "kind": "rehearsal",
    "place": "Новая сцена",
    "tech": "Звук",
    "lines": [
-    "Сигитова, Баранов, Безносиков, Беканова, Заяшников, Миронова, Андреев, Мартюшева,",
-    "Носов, Разуваева, Трунина, Шаймиев"
+    "Мартюшева (в костюме), Чирочкина, Андреев, Галустянц, Баранов"
    ],
    "people": [
     {
-     "name": "Сигитова",
+     "name": "Мартюшева",
      "times": null,
      "from": null,
      "role": null,
      "uncertain": false,
      "alts": [],
-     "note": null
+     "note": "в костюме"
     },
     {
-     "name": "Баранов",
-     "times": null,
-     "from": null,
-     "role": null,
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
-     "name": "Безносиков",
-     "times": null,
-     "from": null,
-     "role": null,
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
-     "name": "Беканова",
-     "times": null,
-     "from": null,
-     "role": null,
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
-     "name": "Заяшников",
-     "times": null,
-     "from": null,
-     "role": null,
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
-     "name": "Миронова",
+     "name": "Чирочкина",
      "times": null,
      "from": null,
      "role": null,
@@ -216,7 +179,7 @@
      "note": null
     },
     {
-     "name": "Мартюшева",
+     "name": "Галустянц",
      "times": null,
      "from": null,
      "role": null,
@@ -225,34 +188,7 @@
      "note": null
     },
     {
-     "name": "Носов",
-     "times": null,
-     "from": null,
-     "role": null,
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
-     "name": "Разуваева",
-     "times": null,
-     "from": null,
-     "role": null,
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
-     "name": "Трунина",
-     "times": null,
-     "from": null,
-     "role": null,
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
-     "name": "Шаймиев",
+     "name": "Баранов",
      "times": null,
      "from": null,
      "role": null,
@@ -1555,12 +1491,12 @@
    }
   }
  ],
- "version": 7,
- "updatedAt": "2026-12-04T19:44:54.935Z",
+ "version": 8,
+ "updatedAt": "2026-12-05T15:22:52.865Z",
  "pdf": "data/pdf/2026-12-07.pdf",
  "previous": {
-  "version": 6,
-  "updatedAt": "2026-11-27T13:59:11.151Z",
+  "version": 7,
+  "updatedAt": "2026-12-04T19:44:54.935Z",
   "events": [
    {
     "id": "e1",
@@ -1684,22 +1620,23 @@
    {
     "id": "e3",
     "date": "2026-12-08",
-    "timeText": "12:00",
+    "timeText": "17:00",
     "times": [
-     "12:00"
+     "17:00"
     ],
     "range": null,
     "timeUncertain": false,
-    "title": "Репетиция спектакля «Морозко»",
+    "title": "Репетиция спектакля «Оксюморон»",
     "kind": "rehearsal",
     "place": "Новая сцена",
     "tech": "Звук",
     "lines": [
-     "Мартюшева; Галустянц, Андреев, Баранов"
+     "Сигитова, Баранов, Безносиков, Беканова, Заяшников, Миронова, Андреев, Мартюшева,",
+     "Носов, Разуваева, Трунина, Шаймиев"
     ],
     "people": [
      {
-      "name": "Мартюшева",
+      "name": "Сигитова",
       "times": null,
       "from": null,
       "role": null,
@@ -1708,7 +1645,43 @@
       "note": null
      },
      {
-      "name": "Галустянц",
+      "name": "Баранов",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Безносиков",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Беканова",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Заяшников",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Миронова",
       "times": null,
       "from": null,
       "role": null,
@@ -1726,7 +1699,43 @@
       "note": null
      },
      {
-      "name": "Баранов",
+      "name": "Мартюшева",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Носов",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Разуваева",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Трунина",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Шаймиев",
       "times": null,
       "from": null,
       "role": null,
