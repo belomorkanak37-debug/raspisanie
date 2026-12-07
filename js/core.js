@@ -137,7 +137,7 @@ export function detectKind(title) {
   const t = String(title || '').trim().toLowerCase();
   if (isStudioTitle(t)) return 'studio';
   if (/^школьная\s+[её]лка/.test(t)) return 'interlude';
-  if (/^(?:(?:нг|детская|обычная|школьная|бэби|беби)\s*[-–]?\s*)*(?:интермеди|интерактив)/.test(t)) return 'interlude';
+  if (/^(?:(?:нг|новогодн(?:яя|ий)|детск(?:ая|ий)|обычн(?:ая|ый)|школьн(?:ая|ый)|б[эе]би)\s*[-–]?\s*)*(?:интермеди|интерактив)/.test(t)) return 'interlude';
   if (/^ввод/.test(t)) return 'intro';
   if (/^сдача/.test(t)) return 'handover';
   if (/^(репетиц|прогон)/.test(t)) return 'rehearsal';
@@ -286,6 +286,10 @@ export function parseParticipants(lines) {
             ctx.times = pendingTimes;
             pendingTimes = [];
           }
+          if (sinceSep.length === 1 && !sinceSep[0].person && /^вводящ(?:ийся|аяся|иеся|ий|ая|ие)$/i.test(sinceSep[0].word)) {
+            ctx.role = sinceSep[0].word.toLowerCase();
+            sinceSep = [];
+          }
           const p = {
             name: w, times: ctx.times ? ctx.times.slice() : null, from: null,
             role: ctx.role, uncertain: tk.q, alts: [], note: null,
@@ -339,10 +343,17 @@ export function buildEvent({ id, date, timeText = '', title = '', lines = [], pl
 
 // Интермедия — самостоятельная занятость, даже если PDF объединяет её со спектаклем.
 export const INTERLUDE_LABELS = { regular: 'Обычная интермедия', baby: 'Бэби-интермедия', school: 'Школьная интермедия', interactive: 'Интерактив' };
-export function interludeType(text) {
+const accountingText = (s) => normName(s).replace(/[^а-яa-z0-9]+/g, ' ').trim();
+const isOldStage = (place) => /старая\s+сцена/i.test(normName(place));
+const isNewStage = (place) => /новая\s+сцена/i.test(normName(place));
+const isBabyHeading = (title) => /(^| )собачка($| )|(^| )первый снег малыша($| )/.test(accountingText(prettyTitle(title).heading));
+
+export function interludeType(text, place = '') {
   const t = normName(text);
   if (/школьн/.test(t)) return 'school';
-  if (/б[эе]би[\s-]*интермед/.test(t)) return 'baby';
+  if (isOldStage(place)) return 'interactive';
+  if (/б[эе]би/.test(t) || (isNewStage(place) && isBabyHeading(text))) return 'baby';
+  if (isNewStage(place)) return 'regular';
   if (/интерактив/.test(t)) return 'interactive';
   return 'regular';
 }
@@ -387,25 +398,38 @@ function castBlocks(lines) {
 }
 
 export function expandInterludes(ev) {
-  if (ev.kind !== 'show' || ev.scope === 'note' || !/(?:интермедия|интерактив)\s*:|дед\s+мороз\s*[–—−-]/i.test((ev.lines || []).join(' '))) return [ev];
+  if (ev.kind === 'interlude' && ev.scope !== 'note') {
+    const type = interludeType(ev.title, ev.place);
+    const q = /«([^»]+)»?/.exec(ev.title || '');
+    const prefix = type === 'interactive' ? 'Интерактив' : INTERLUDE_LABELS[type];
+    const title = q && /^(?:обычная\s+интермедия|б[эе]би[\s-]*интермедия|школьная\s+интермедия|интерактив)\s*«/i.test(ev.title || '')
+      ? `${prefix} «${q[1].trim()}»`
+      : ev.title;
+    const accounting = eventAccounting({ ...ev, title });
+    if (title !== ev.title || ev.accounting?.interludeType !== accounting.interludeType) {
+      return [{ ...ev, title, accounting }];
+    }
+    return [ev];
+  }
+  if (ev.kind !== 'show' || ev.scope === 'note' || !/(?:интермедия|интерактив)\s*:|(?:дед\s+мороз|снегурочка)\s*[–—−-]/i.test((ev.lines || []).join(' '))) return [ev];
   const showPeople = [], interPeople = [], showLines = [], interLines = [];
   const markers = [];
   for (const block of castBlocks(ev.lines)) {
-    const marker = /(?:(?:нг|детская|обычная|школьная|бэби|беби)[\s-]+)*(?:интермедия|интерактив)\s*:|дед\s+мороз\s*[–—−-]/i.exec(block.text);
+    const marker = /(?:(?:нг|новогодн(?:яя|ий)|детск(?:ая|ий)|обычн(?:ая|ый)|школьн(?:ая|ый)|б[эе]би)[\s-]+)*(?:интермедия|интерактив)\s*:|(?:дед\s+мороз|снегурочка)\s*[–—−-]/i.exec(block.text);
     const before = (marker ? block.text.slice(0, marker.index) : block.text).replace(/^[\s,+;]+|[\s,+;]+$/g, '');
-    const after = marker ? block.text.slice(marker.index).replace(/^(?:(?:нг|детская|обычная|школьная|бэби|беби)[\s-]+)*(?:интермедия|интерактив)\s*:\s*/i, '') : '';
+    const after = marker ? block.text.slice(marker.index).replace(/^(?:(?:нг|новогодн(?:яя|ий)|детск(?:ая|ий)|обычн(?:ая|ый)|школьн(?:ая|ый)|б[эе]би)[\s-]+)*(?:интермедия|интерактив)\s*:\s*/i, '') : '';
     const scopeTimes = block.times || ev.times;
     const restrict = (people) => people.map((p) => ({ ...p, times: p.times ? (block.times ? p.times.filter((t) => block.times.includes(t)) : p.times) : scopeTimes.slice() }));
     if (before) { showPeople.push(...restrict(parseParticipants([before]))); showLines.push(`${block.times ? block.times.join(', ') + ' — ' : ''}${before}`); }
     if (after) { interPeople.push(...restrict(parseInterludeParticipants(after))); interLines.push(`${scopeTimes.join(', ')} — ${after}`); markers.push(marker[0]); }
   }
   if (!interPeople.length) return [ev];
-  const type = interludeType([ev.title, ...markers].join(' '));
+  const type = interludeType([ev.title, ...markers].join(' '), ev.place);
   const heading = prettyTitle(ev.title).heading;
   const make = (people, interlude) => {
     const times = [...new Set(people.flatMap((p) => p.times || ev.times))].sort();
     const title = interlude ? `${type === 'interactive' ? 'Интерактив' : INTERLUDE_LABELS[type]} «${heading}»`
-      : ev.title.replace(/\s*\+\s*(?:(?:нг|детская|обычная|школьная|школьный|бэби|беби)[\s-]+)*(?:интермедия|интерактив)(?:\s*\([^)]*\))?\s*[.!]?\s*$/i, '');
+      : ev.title.replace(/\s*\+\s*(?:(?:нг|новогодн(?:яя|ий)|детск(?:ая|ий)|обычн(?:ая|ый)|школьн(?:ая|ый)|б[эе]би)[\s-]+)*(?:интермедия|интерактив)(?:\s*\([^)]*\))?\s*[.!]?\s*$/i, '');
     const out = { ...ev, id: interlude ? `${ev.id || 'event'}-interlude` : ev.id, title,
       kind: interlude ? 'interlude' : 'show', people, times, timeText: times.join(' '), range: null,
       lines: interlude ? interLines : showLines };
@@ -485,8 +509,6 @@ export function personalItems(events, key) {
 export const MONTHLY_NORM = 8;
 export const INTRO_ROLE_LABELS = { mentor: 'Вводящий', newcomer: 'Вводящийся', actor: 'Актёр на вводе' };
 
-const accountingText = (s) => normName(s).replace(/[^а-яa-z0-9]+/g, ' ').trim();
-
 // Эти признаки сохраняются при разборе PDF и создании события в админке.
 // Для уже опубликованных недель их можно получить без повторной загрузки PDF.
 export function eventAccounting(ev) {
@@ -499,12 +521,12 @@ export function eventAccounting(ev) {
   const show = !interlude && !studio && ev.scope !== 'note' && (kind === 'show' || ((kind === 'trip' || (kind === 'other' && awayTitle))
     && !travelOnly && (/спектакл/.test(title) || (/«[^»]+»/.test(title) && ev.times?.length > 0))));
   const heading = accountingText(prettyTitle(ev.title).heading);
-  const baby = show && /(^| )собачка($| )|(^| )первый снег малыша($| )/.test(heading);
+  const baby = show && isBabyHeading(ev.title);
   const halfFor = show && /(^| )теремок($| )/.test(heading) ? ['баранов', 'носов'] : [];
   const place = normName(ev.place);
   const away = show && (awayTitle
     || /москв|выборг|шк(?:ола|\s|\.|№)|лице[йя]|гимнази|дворец|дом культуры|губернск|(^|[^а-я])дк($|[^а-я])|ул[.\s]|проспект/.test(place));
-  return { showWeight: show ? 1 : 0, baby, halfFor, away, studio, interlude, interludeType: interlude ? interludeType(ev.title) : null, intro: !studio && kind === 'intro' && ev.scope !== 'note' };
+  return { showWeight: show ? 1 : 0, baby, halfFor, away, studio, interlude, interludeType: interlude ? interludeType(ev.title, ev.place) : null, intro: !studio && kind === 'intro' && ev.scope !== 'note' };
 }
 
 function introRole(role) {
@@ -573,11 +595,11 @@ export function monthlyTotals(weeks, name, month) {
         }
         if (flags.interlude) for (const time of accountingTimes(ev, p)) {
           const id = [ev.date, time, accountingText(prettyTitle(ev.title).heading), accountingText(ev.place)].join('|');
-          const fixedFee = num === 12 && !p.role && ['regular', 'interactive'].includes(flags.interludeType)
-            && /старая\s+сцена/i.test(ev.place || '') ? 1500 : 0;
+          const fixedFee = num === 12 && !p.role && flags.interludeType === 'interactive'
+            && isOldStage(ev.place) ? 1500 : 0;
           const rate = fixedFee ? null : interludeRate(flags.interludeType, p.role);
           const old = interludes.get(id);
-          if (!old || (old.possible && !possible) || (old.possible === possible && (rate || 0) > (old.rate || 0))) {
+          if (!old || (old.possible && !possible) || (old.possible === possible && ((rate || 0) > (old.rate || 0) || (fixedFee || 0) > (old.fixedFee || 0)))) {
             interludes.set(id, { ev, week: w, time, possible, subtype: flags.interludeType, role: p.role || 'участник', rate, fixedFee });
           }
         }
@@ -665,8 +687,13 @@ export function calculateSalary(totals, salary, advance = '') {
   });
   const interludeCharges = (t.interludeItems || []).map((s) => ({ ...s, percent: s.rate }));
   if (t.interludeSeason || interludeCharges.length) {
-    for (const [key, rate] of [['interludeRegular', 5], ['interludeBaby', 3], ['interludeSchool', 7]]) {
-      const count = interludeCharges.filter((s) => s.percent === rate).length, percent = count * rate;
+    for (const [key, subtype, rate] of [
+      ['interludeRegular', 'regular', 5],
+      ['interludeInteractive', 'interactive', 5],
+      ['interludeBaby', 'baby', 3],
+      ['interludeSchool', 'school', 7],
+    ]) {
+      const count = interludeCharges.filter((s) => s.subtype === subtype && s.percent === rate).length, percent = count * rate;
       lines.push({ key, count, rate, percent, amount: Math.round(baseKopecks * percent / 100) / 100 });
     }
   }
@@ -750,9 +777,11 @@ const VTIMEZONE = ['BEGIN:VTIMEZONE', `TZID:${TZID}`, 'BEGIN:STANDARD', 'DTSTART
 export function eventSummary(it) {
   const ev = it.ev;
   const { heading, sub } = prettyTitle(ev.title);
-  const kind = KIND_LABELS[ev.kind];
+  const kind = ev.kind === 'interlude' && eventAccounting(ev).interludeType === 'interactive'
+    ? 'Интерактив'
+    : KIND_LABELS[ev.kind];
   let s = kind && /«/.test(ev.title) ? `${kind} «${heading}»` : heading;
-  if (sub) s += ` · ${sub}`;
+  if (sub && normName(sub) !== normName(kind)) s += ` · ${sub}`;
   if (it.roles && it.roles.length) s += ` (${it.roles.join(', ')})`;
   if (it.uncertainAll) s += ' (?)';
   return s;

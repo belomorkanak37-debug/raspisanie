@@ -203,10 +203,18 @@ function splitBand(evLines, timeLines) {
     let k = 1;
     let title = part[0] || '';
     while (open(title) && k < part.length) title += ` ${part[k++]}`;
+    const restLines = part.slice(k);
+    if (!restLines.length) {
+      const inlineIntro = /^(.+?»)\s*[.,;:]?\s*(вводящ[а-яё]*\s*[–—−-].+)$/i.exec(title);
+      if (inlineIntro) {
+        title = inlineIntro[1].trim();
+        restLines.push(inlineIntro[2].trim());
+      }
+    }
     const top = n === 0 ? -Infinity : evLines[s].cy - 3;
     const bottom = n + 1 < starts.length ? evLines[starts[n + 1]].cy - 3 : Infinity;
     const times = starts.length === 1 ? timeLines : timeLines.filter((t) => t.cy >= top && t.cy < bottom);
-    return { title, lines: part.slice(k), timeText: times.map((t) => t.text).join(' ') };
+    return { title, lines: restLines, timeText: times.map((t) => t.text).join(' ') };
   });
 }
 
@@ -228,7 +236,8 @@ export async function parseSchedulePdf(buffer, fileName = '') {
   let cols = null;
   let lastDate = null;
 
-  for (const page of pages) {
+  for (let pageIndex = 0; pageIndex < pages.length; pageIndex++) {
+    const page = pages[pageIndex];
     if (!page.items.length) continue;
     const bounds = columnBoundaries(page.vSegs);
     cols = bounds ? labelColumns(bounds, page.items) : cols || fallbackColumns(page.width);
@@ -286,6 +295,7 @@ export async function parseSchedulePdf(buffer, fileName = '') {
 
     // Полосы событий (по линиям, пересекающим колонку «Спектакль / РПТ»).
     const seps = separatorsAcross(page.hSegs, cols.event);
+    let pageHasEvent = false;
     for (let i = 0; i < seps.length - 1; i++) {
       const a = seps[i], b = seps[i + 1];
       if (b - a < 4) continue;
@@ -301,6 +311,14 @@ export async function parseSchedulePdf(buffer, fileName = '') {
       const date = dateFor((a + b) / 2);
       const place = placeAt(a, b);
       const tech = techAt(a, b);
+      const prev = rawEvents[rawEvents.length - 1];
+      if (pageIndex > 0 && !pageHasEvent && prev && prev.date === date
+        && !timeLines.length && !place && !tech && evLines.length && !TITLE_START.test(evLines[0].text)) {
+        prev.lines.push(...evLines.map((l) => l.text));
+        pageHasEvent = true;
+        continue;
+      }
+      pageHasEvent = true;
       for (const part of splitBand(evLines, timeLines)) rawEvents.push({ date, place, tech, ...part });
     }
   }

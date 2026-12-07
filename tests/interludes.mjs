@@ -68,7 +68,7 @@ console.log('PASS: migration/editor round trip, separate norm and pay, unknown a
 for (const role of ['дед мороз', 'снегурочка', 'сова', 'коза', null]) {
   for (const [type, rate] of Object.entries({regular:5,interactive:5,school:7,baby:3})) assert.equal(interludeRate(type,role),rate);
 }
-for (const [title,rate] of [['Детская интермедия',5],['Обычная интермедия',5],['НГ интерактив',5],['Школьная ёлка',7],['Школьная елка',7],['Бэби интермедия',3]]) {
+for (const [title,rate] of [['Детская интермедия',5],['Обычная интермедия',5],['НГ интерактив',5],['Детский интерактив',5],['Школьный интерактив',7],['Школьная ёлка',7],['Школьная елка',7],['Бэби интермедия',3]]) {
   const e=buildEvent({date:'2027-01-05',title,timeText:'11:00 13:00',lines:['Дед Мороз — Безносиков; Снегурочка — Глазецкая; Сова — Трунина; Коза — Лоскутова; Чепель']});
   for(const name of ['Безносиков','Глазецкая','Трунина','Лоскутова','Чепель']) {
     const t=monthlyTotals([{id:'jan',start:'2027-01-01',end:'2027-01-07',events:[e]}],name,'2027-01');
@@ -78,3 +78,71 @@ for (const [title,rate] of [['Детская интермедия',5],['Обыч
   }
 }
 console.log('PASS: all roles and unnamed actors share program rates; school tree aliases, tax and advance');
+
+// Stage rules: Старая сцена -> interactive (unless school); Новая сцена -> regular or baby (never interactive).
+const dec20Old = expandInterludes(buildEvent({
+  id: 'dec20-old', date: '2026-12-20', timeText: '11:00 13:00 15:00 17:00',
+  title: 'Спектакль «Солнышко и снежные человечки»', place: 'Старая сцена',
+  lines: [
+    'Галустянц, Разуваева, Кожев (11:00 и 13:00), Шаймиев (15:00 и 17:00) Лоскутова',
+    'Дед Мороз – Лоскутов; Снегурочка – Беканова (11:00 и 13:00), Глазецкая (15:00 и 17:00); Чепель, Мартюшева',
+  ],
+}));
+assert.equal(dec20Old[1].title, 'Интерактив «Солнышко и снежные человечки»');
+assert.equal(dec20Old[1].accounting.interludeType, 'interactive');
+const loskutov20 = monthlyTotals([week(dec20Old)], 'Лоскутов', '2026-12');
+assert.deepEqual(loskutov20.confirmed.interludeCounts, { regular: 0, baby: 0, school: 0, interactive: 4 });
+const loskutov20Calc = calculateSalary(loskutov20, 10000);
+assert.equal(loskutov20Calc.lines.find((l) => l.key === 'interludeInteractive').percent, 20);
+assert.equal(loskutov20Calc.lines.find((l) => l.key === 'interludeRegular').percent, 0);
+const chepel20 = monthlyTotals([week(dec20Old)], 'Чепель', '2026-12');
+assert.deepEqual(chepel20.confirmed.interludeCounts, { regular: 0, baby: 0, school: 0, interactive: 4 });
+assert.equal(calculateSalary(chepel20, 10000).interludeFixedPay, 6000);
+
+const dec20New = expandInterludes(buildEvent({
+  id: 'dec20-new', date: '2026-12-20', timeText: '11:00 13:00 15:00 17:00',
+  title: 'Спектакль «Звёздочка»', place: 'Новая сцена',
+  lines: [
+    'Алексеева, Чирочкина, Носов, Заяшников, Трунина',
+    'Дед Мороз – Безносиков (11:00 и 13:00); Радыгин (15:00 и 17:00) Снегурочка – Миронова (11:00, 13:00 и 15:00); Беканова (17:00)',
+  ],
+}));
+assert.equal(dec20New[1].title, 'Обычная интермедия «Звёздочка»');
+assert.equal(dec20New[1].accounting.interludeType, 'regular');
+const mironova20 = monthlyTotals([week(dec20New)], 'Миронова', '2026-12');
+assert.deepEqual(mironova20.confirmed.interludeCounts, { regular: 3, baby: 0, school: 0, interactive: 0 });
+assert.equal(calculateSalary(mironova20, 10000).lines.find((l) => l.key === 'interludeRegular').percent, 15);
+
+// Old cached JSON with «Обычная интермедия» on Старая сцена is upgraded on the fly.
+const staleOldStage = { ...dec20Old[1], title: 'Обычная интермедия «Солнышко и снежные человечки»', accounting: { ...dec20Old[1].accounting, interludeType: 'regular' } };
+const normalizedStale = expandInterludes(staleOldStage)[0];
+assert.equal(normalizedStale.title, 'Интерактив «Солнышко и снежные человечки»');
+assert.equal(normalizedStale.accounting.interludeType, 'interactive');
+assert.deepEqual(monthlyTotals([week([staleOldStage])], 'Лоскутов', '2026-12').confirmed.interludeCounts, { regular: 0, baby: 0, school: 0, interactive: 4 });
+
+// School interactive on Старая сцена keeps school (7%); unmarked baby show on Новая сцена becomes baby (3%).
+const schoolOld = expandInterludes(buildEvent({
+  id: 'sch-old', date: '2026-12-22', timeText: '11:30',
+  title: 'Спектакль «Серебряное копытце» + школьный интерактив', place: 'Старая сцена',
+  lines: ['Шаймиев', 'Дед Мороз – Кожев; Снегурочка – Глазецкая'],
+}));
+assert.equal(schoolOld[1].accounting.interludeType, 'school');
+assert.equal(calculateSalary(monthlyTotals([week(schoolOld)], 'Кожев', '2026-12'), 10000).lines.find((l) => l.key === 'interludeSchool').percent, 7);
+
+const babyUnmarked = expandInterludes(buildEvent({
+  id: 'baby-new', date: '2026-12-29', timeText: '11:00',
+  title: 'Спектакль «Первый снег малыша»', place: 'Новая сцена',
+  lines: ['Трунина, Шаймиев, Носов', 'Дед Мороз – Лоскутов; Снегурочка – Беканова; Сова - Трунина'],
+}));
+assert.equal(babyUnmarked[1].accounting.interludeType, 'baby');
+assert.equal(babyUnmarked[1].title, 'Бэби-интермедия «Первый снег малыша»');
+
+// Intro role without a dash («вводящие Беканова») still parses as mentor (3%).
+const introNoDash = buildEvent({
+  id: 'intro-nodash', date: '2026-12-09', timeText: '12:00',
+  title: 'Ввод в спектакль «Приключения пингвинят»', place: 'Старая сцена',
+  lines: ['Вводящиеся – Радыгин, Сигитова; вводящие Беканова', 'Кожев, Носов, Заяшников'],
+});
+const bekIntro = monthlyTotals([week([introNoDash])], 'Беканова', '2026-12');
+assert.deepEqual(bekIntro.confirmed.introDays, { mentor: 1, newcomer: 0, actor: 0 });
+console.log('PASS: stage-based interactive/interlude/baby rules, stale cache normalization, school interactive on old stage, and dashless intro role');

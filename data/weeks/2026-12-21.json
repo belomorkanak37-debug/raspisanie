@@ -1876,7 +1876,7 @@
    ],
    "range": null,
    "timeUncertain": false,
-   "title": "Обычная интермедия «Серебряное копытце»",
+   "title": "Интерактив «Серебряное копытце»",
    "kind": "interlude",
    "place": "Старая сцена",
    "tech": "Звук, свет",
@@ -1949,7 +1949,7 @@
     "away": false,
     "studio": false,
     "interlude": true,
-    "interludeType": "regular",
+    "interludeType": "interactive",
     "intro": false
    }
   },
@@ -2199,12 +2199,12 @@
    }
   }
  ],
- "version": 7,
- "updatedAt": "2026-12-04T19:48:52.958Z",
+ "version": 8,
+ "updatedAt": "2026-12-07T10:47:04.078Z",
  "pdf": "data/pdf/2026-12-21.pdf",
  "previous": {
-  "version": 6,
-  "updatedAt": "2026-11-28T14:21:36.092Z",
+  "version": 7,
+  "updatedAt": "2026-12-04T19:48:52.958Z",
   "events": [
    {
     "id": "e1",
@@ -2440,16 +2440,19 @@
    {
     "id": "e5",
     "date": "2026-12-22",
-    "timeText": "12:00",
+    "timeText": "12:00 – 15:00",
     "times": [
      "12:00"
     ],
-    "range": null,
+    "range": {
+     "from": "12:00",
+     "to": "15:00"
+    },
     "timeUncertain": false,
     "title": "Репетиция спектакля «Петрушка»",
     "kind": "rehearsal",
     "place": "Новая сцена- фойе",
-    "tech": "Звук, свет",
+    "tech": "",
     "lines": [
      "Чепель, Радыгин, Трунина"
     ],
@@ -2720,16 +2723,16 @@
    {
     "id": "e9",
     "date": "2026-12-23",
-    "timeText": "12:00",
+    "timeText": "14:00",
     "times": [
-     "12:00"
+     "14:00"
     ],
     "range": null,
     "timeUncertain": false,
     "title": "Репетиция спектакля «Петрушка»",
     "kind": "rehearsal",
     "place": "Новая сцена- фойе",
-    "tech": "Звук, свет",
+    "tech": "",
     "lines": [
      "Чепель, Радыгин, Трунина"
     ],
@@ -2777,16 +2780,19 @@
    {
     "id": "e10",
     "date": "2026-12-24",
-    "timeText": "12:00",
+    "timeText": "12:00 – 15:30",
     "times": [
      "12:00"
     ],
-    "range": null,
+    "range": {
+     "from": "12:00",
+     "to": "15:30"
+    },
     "timeUncertain": false,
     "title": "Репетиция спектакля «Петрушка»",
     "kind": "rehearsal",
     "place": "Новая сцена- фойе",
-    "tech": "Звук, свет",
+    "tech": "",
     "lines": [
      "Чепель, Радыгин, Трунина"
     ],

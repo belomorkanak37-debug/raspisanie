@@ -1982,7 +1982,7 @@
    ],
    "range": null,
    "timeUncertain": false,
-   "title": "Обычная интермедия «Солнышко и снежные человечки»",
+   "title": "Интерактив «Солнышко и снежные человечки»",
    "kind": "interlude",
    "place": "Старая сцена",
    "tech": "Звук, свет",
@@ -2065,7 +2065,7 @@
     "away": false,
     "studio": false,
     "interlude": true,
-    "interludeType": "regular",
+    "interludeType": "interactive",
     "intro": false
    }
   },
@@ -2254,12 +2254,12 @@
    }
   }
  ],
- "version": 8,
- "updatedAt": "2026-12-07T10:00:57.696Z",
+ "version": 9,
+ "updatedAt": "2026-12-07T10:47:04.074Z",
  "pdf": "data/pdf/2026-12-14.pdf",
  "previous": {
-  "version": 7,
-  "updatedAt": "2026-12-04T19:47:34.422Z",
+  "version": 8,
+  "updatedAt": "2026-12-07T10:00:57.696Z",
   "events": [
    {
     "id": "e1",
@@ -3219,31 +3219,6 @@
     }
    },
    {
-    "id": "e13",
-    "date": "2026-12-18",
-    "timeText": "",
-    "times": [],
-    "range": null,
-    "timeUncertain": false,
-    "title": "Дед Мороз – Кожев; Снегурочка – Беканова; Чепель, Мартюшева",
-    "kind": "other",
-    "place": "",
-    "tech": "",
-    "lines": [],
-    "people": [],
-    "scope": "note",
-    "accounting": {
-     "showWeight": 0,
-     "baby": false,
-     "halfFor": [],
-     "away": false,
-     "studio": false,
-     "interlude": false,
-     "interludeType": null,
-     "intro": false
-    }
-   },
-   {
     "id": "e14",
     "date": "2026-12-18",
     "timeText": "11:00 17:00",
@@ -3556,7 +3531,7 @@
     ],
     "range": null,
     "timeUncertain": false,
-    "title": "Спектакль «Умка» + НГ интерактив",
+    "title": "Спектакль «Умка»",
     "kind": "show",
     "place": "Старая сцена",
     "tech": "Звук, свет",
@@ -3566,7 +3541,9 @@
     "people": [
      {
       "name": "Сигитова",
-      "times": null,
+      "times": [
+       "18:00"
+      ],
       "from": null,
       "role": null,
       "uncertain": false,
@@ -3575,7 +3552,9 @@
      },
      {
       "name": "Разуваева",
-      "times": null,
+      "times": [
+       "18:00"
+      ],
       "from": null,
       "role": null,
       "uncertain": false,
@@ -3584,7 +3563,9 @@
      },
      {
       "name": "Самойлов",
-      "times": null,
+      "times": [
+       "18:00"
+      ],
       "from": null,
       "role": null,
       "uncertain": false,
@@ -3593,7 +3574,9 @@
      },
      {
       "name": "Галустянц",
-      "times": null,
+      "times": [
+       "18:00"
+      ],
       "from": null,
       "role": null,
       "uncertain": false,
@@ -3610,6 +3593,80 @@
      "studio": false,
      "interlude": false,
      "interludeType": null,
+     "intro": false
+    }
+   },
+   {
+    "id": "e18-interlude",
+    "date": "2026-12-18",
+    "timeText": "18:00",
+    "times": [
+     "18:00"
+    ],
+    "range": null,
+    "timeUncertain": false,
+    "title": "Интерактив «Умка»",
+    "kind": "interlude",
+    "place": "Старая сцена",
+    "tech": "Звук, свет",
+    "lines": [
+     "18:00 — Дед Мороз – Кожев; Снегурочка – Беканова; Чепель, Мартюшева"
+    ],
+    "people": [
+     {
+      "name": "Кожев",
+      "times": [
+       "18:00"
+      ],
+      "from": null,
+      "role": "дед мороз",
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Беканова",
+      "times": [
+       "18:00"
+      ],
+      "from": null,
+      "role": "снегурочка",
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Чепель",
+      "times": [
+       "18:00"
+      ],
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Мартюшева",
+      "times": [
+       "18:00"
+      ],
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     }
+    ],
+    "scope": "people",
+    "accounting": {
+     "showWeight": 0,
+     "baby": false,
+     "halfFor": [],
+     "away": false,
+     "studio": false,
+     "interlude": true,
+     "interludeType": "interactive",
      "intro": false
     }
    },

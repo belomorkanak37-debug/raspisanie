@@ -1,5 +1,5 @@
 import {
-  KIND_LABELS, expandInterludes, buildICS, editDistance, fmtDate, fmtDateTime, markChanges, normName,
+  KIND_LABELS, eventAccounting, expandInterludes, buildICS, editDistance, fmtDate, fmtDateTime, markChanges, normName,
   personalItems, prettyTitle, todayISO, addDays, weekdayName, weekTitle, monthlyTotals, calculateSalary, INTRO_ROLE_LABELS, INTERLUDE_LABELS,
 } from './core.js';
 import { loadPersonalEvents, savePersonalEvent, deletePersonalEvent, personalStorageKey } from './personal.js';
@@ -587,7 +587,7 @@ const salaryLabels = {
   show: 'Спектакли сверх нормы', baby: 'Бэбики сверх нормы',
   awayFirst: 'Выезды: первый показ за день', awayExtra: 'Выезды: последующие показы',
   newcomer: 'Вводящийся', mentor: 'Вводящий', actor: 'Актёр на вводе',
-  interludeRegular: 'Обычные интермедии и интерактивы', interludeBaby: 'Бэби-интермедии', interludeSchool: 'Школьные интермедии',
+  interludeRegular: 'Обычные интермедии', interludeInteractive: 'Интерактивы', interludeBaby: 'Бэби-интермедии', interludeSchool: 'Школьные интермедии',
 };
 
 function interludeDetails(items) {
@@ -641,7 +641,7 @@ function updateSalaryResult() {
       <dl class="calc-ledger">
         <div><dt>Оклад</dt><dd>${money(calc.base)}</dd></div>
         ${calc.lines.map((line) => `<div><dt>${salaryLabels[line.key]}<small>${fmtCount(line.count)} × ${line.rate}% = ${fmtCount(line.percent)}%</small></dt><dd>${money(line.amount)}</dd></div>`).join('')}
-        <div><dt>Участники интерактивов на Старой сцене<small>${calc.interludeFixedCount} × ${money(1500)}</small></dt><dd>${money(calc.interludeFixedPay)}</dd></div>
+        ${context.totals.confirmed.interludeSeason || calc.interludeFixedCount ? `<div><dt>Участники интерактивов на Старой сцене<small>${calc.interludeFixedCount} × ${money(1500)}</small></dt><dd>${money(calc.interludeFixedPay)}</dd></div>` : ''}
         <div><dt>Театральная студия<small>${calc.studioLessons} × ${money(calc.studioFee)}</small></dt><dd>${money(calc.studioPay)}</dd></div>
         <div class="calc-total"><dt>Всего доплат <small>${fmtCount(calc.bonusPercent)}% от оклада${calc.studioPay ? ` + ${money(calc.studioPay)} за студию` : ''}${calc.interludeFixedPay ? ` + ${money(calc.interludeFixedPay)} за интерактивы` : ''}</small></dt><dd>${money(calc.bonus)}</dd></div>
         <div class="calc-total"><dt>Начислено до налога</dt><dd>${money(calc.gross)}</dd></div>
@@ -721,7 +721,7 @@ async function renderTotals(feed, calculator = false) {
         «Теремок» у Баранова и Носова учитывается по 0,5; часть сверх нормы оплачивается пропорционально.
         Выезды, гастроли и фестивали считаются отдельно: первый показ каждого дня +6%, каждый следующий +5%.
         День ввода: вводящийся +6%, вводящий +3%, актёр на вводе +4%.
-        ${confirmed.interludeSeason || confirmed.interludeItems.length ? 'Интермедии не входят в норму спектаклей и оплачиваются за каждый личный показ: обычная (детская) и интерактив — +5%, бэби — +3%, школьная ёлка — +7%. В декабре участники без указанной роли на Старой сцене получают 1 500 ₽ за участие до налога.' : ''}
+        ${confirmed.interludeSeason || confirmed.interludeItems.length ? 'Интермедии и интерактивы не входят в норму спектаклей и оплачиваются за каждый личный показ: обычная (детская) интермедия на Новой сцене и интерактив на Старой сцене — +5%, бэби-интермедия (Новая сцена) — +3%, школьная интермедия — +7%. В декабре участники интерактивов без указанной роли на Старой сцене получают 1 500 ₽ за участие до налога.' : ''}
         Театральная студия — 2 500 ₽ за занятие, независимо от оклада и нормы спектаклей. Налог 13% удерживается с оклада и всех доплат.</p>`;
     updateSalaryResult();
     return;
@@ -730,7 +730,7 @@ async function renderTotals(feed, calculator = false) {
     ${coverage.days ? `<section class="totals-panel" aria-label="Итоги по расписанию">${totalsStats(confirmed)}</section>
       <p class="totals-rules">Норма спектаклей в театре — ${totals.norm}. «Собачка» и «Первый снег малыша» — бэбики, каждый считается как 1 спектакль.
         «Теремок» для Баранова и Носова считается по 0,5 за показ, для остальных — как 1.
-        ${confirmed.interludeSeason || confirmed.interludeItems.length ? 'Интермедии считаются отдельно от спектаклей, только в указанное для человека время. Если человек занят и в спектакле, и в интермедии, учтены оба участия.' : ''}
+        ${confirmed.interludeSeason || confirmed.interludeItems.length ? 'Интермедии и интерактивы считаются отдельно от спектаклей, только в указанное для человека время: на Старой сцене (кроме школьных) — интерактив, на Новой сцене — обычная или бэби-интермедия. Если человек занят и в спектакле, и в интермедии, учтены оба участия.' : ''}
         Занятия студии считаются отдельно, без включения в норму спектаклей.
         Каждый личный показ считается отдельно. Выезды учитываются отдельной графой и не влияют на норму. Вводы считаются по дням, а не по числу репетиций; роли берутся из состава.</p>
       ${totalsDetails(confirmed, 'Посмотреть учтённые даты')}
@@ -803,7 +803,10 @@ function castHTML(lines, key) {
 function card(it, w) {
   const ev = it.ev;
   const { heading, sub } = prettyTitle(ev.title);
-  const kind = KIND_LABELS[ev.kind];
+  const kind = ev.kind === 'interlude' && eventAccounting(ev).interludeType === 'interactive'
+    ? 'Интерактив'
+    : KIND_LABELS[ev.kind];
+  const showSub = sub && normName(sub) !== normName(kind) ? sub : '';
   const meta = [ev.place, ev.tech].filter(Boolean).join(' · ');
   const cls = ['card', it.removed ? 'removed' : '', it.change?.type === 'changed' ? 'changed' : '', it.change?.type === 'new' ? 'added' : ''].join(' ');
   const before = it.change?.before;
@@ -813,7 +816,7 @@ function card(it, w) {
     <div>
       ${kind ? `<div class="kind k-${ev.kind}">${kind}</div>` : ''}
       <div class="title">${esc(heading)}</div>
-      ${sub ? `<div class="subtitle">${esc(sub)}</div>` : ''}
+      ${showSub ? `<div class="subtitle">${esc(showSub)}</div>` : ''}
       ${meta ? `<div class="meta">${esc(meta)}</div>` : ''}
       ${chipsHTML(it)}
     </div>

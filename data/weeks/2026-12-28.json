@@ -365,12 +365,24 @@
     "to": "15:00"
    },
    "timeUncertain": false,
-   "title": "Ввод в спектакль «Петрушка». Вводящийся - Советов",
+   "title": "Ввод в спектакль «Петрушка»",
    "kind": "intro",
    "place": "Новая сцена - фойе",
    "tech": "",
-   "lines": [],
-   "people": [],
+   "lines": [
+    "Вводящийся - Советов"
+   ],
+   "people": [
+    {
+     "name": "Советов",
+     "times": null,
+     "from": null,
+     "role": "вводящийся",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    }
+   ],
    "scope": "people",
    "accounting": {
     "showWeight": 0,
@@ -1023,12 +1035,12 @@
    }
   }
  ],
- "version": 6,
- "updatedAt": "2026-12-04T19:50:11.688Z",
+ "version": 7,
+ "updatedAt": "2026-12-07T10:47:37.008Z",
  "pdf": "data/pdf/2026-12-28.pdf",
  "previous": {
-  "version": 5,
-  "updatedAt": "2026-11-28T14:22:01.029Z",
+  "version": 6,
+  "updatedAt": "2026-12-04T19:50:11.688Z",
   "events": [
    {
     "id": "e1",
@@ -1373,6 +1385,36 @@
    },
    {
     "id": "e6",
+    "date": "2026-12-29",
+    "timeText": "13:00 – 15:00",
+    "times": [
+     "13:00"
+    ],
+    "range": {
+     "from": "13:00",
+     "to": "15:00"
+    },
+    "timeUncertain": false,
+    "title": "Ввод в спектакль «Петрушка». Вводящийся - Советов",
+    "kind": "intro",
+    "place": "Новая сцена - фойе",
+    "tech": "",
+    "lines": [],
+    "people": [],
+    "scope": "people",
+    "accounting": {
+     "showWeight": 0,
+     "baby": false,
+     "halfFor": [],
+     "away": false,
+     "studio": false,
+     "interlude": false,
+     "interludeType": null,
+     "intro": true
+    }
+   },
+   {
+    "id": "e7",
     "date": "2026-12-30",
     "timeText": "11:00 13:00",
     "times": [
@@ -1463,7 +1505,7 @@
     }
    },
    {
-    "id": "e7",
+    "id": "e8",
     "date": "2026-12-30",
     "timeText": "11:00 13:00",
     "times": [
@@ -1552,7 +1594,7 @@
     }
    },
    {
-    "id": "e8",
+    "id": "e9",
     "date": "2026-12-30",
     "timeText": "11:00 17:00",
     "times": [
@@ -1650,7 +1692,7 @@
     }
    },
    {
-    "id": "e9",
+    "id": "e10",
     "date": "2026-12-30",
     "timeText": "11:00 17:00",
     "times": [
@@ -1748,7 +1790,7 @@
     }
    },
    {
-    "id": "e10",
+    "id": "e11",
     "date": "2026-12-31",
     "timeText": "11:00",
     "times": [
@@ -1822,7 +1864,7 @@
     }
    },
    {
-    "id": "e11",
+    "id": "e12",
     "date": "2026-12-31",
     "timeText": "11:00",
     "times": [
@@ -1896,7 +1938,7 @@
     }
    },
    {
-    "id": "e12",
+    "id": "e13",
     "date": "2026-12-31",
     "timeText": "11:00",
     "times": [
@@ -1959,7 +2001,7 @@
     }
    },
    {
-    "id": "e13",
+    "id": "e14",
     "date": "2026-12-31",
     "timeText": "11:00",
     "times": [
