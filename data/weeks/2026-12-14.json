@@ -973,31 +973,6 @@
    }
   },
   {
-   "id": "e13",
-   "date": "2026-12-18",
-   "timeText": "",
-   "times": [],
-   "range": null,
-   "timeUncertain": false,
-   "title": "Дед Мороз – Кожев; Снегурочка – Беканова; Чепель, Мартюшева",
-   "kind": "other",
-   "place": "",
-   "tech": "",
-   "lines": [],
-   "people": [],
-   "scope": "note",
-   "accounting": {
-    "showWeight": 0,
-    "baby": false,
-    "halfFor": [],
-    "away": false,
-    "studio": false,
-    "interlude": false,
-    "interludeType": null,
-    "intro": false
-   }
-  },
-  {
    "id": "e14",
    "date": "2026-12-18",
    "timeText": "11:00 17:00",
@@ -1310,7 +1285,7 @@
    ],
    "range": null,
    "timeUncertain": false,
-   "title": "Спектакль «Умка» + НГ интерактив",
+   "title": "Спектакль «Умка»",
    "kind": "show",
    "place": "Старая сцена",
    "tech": "Звук, свет",
@@ -1320,7 +1295,9 @@
    "people": [
     {
      "name": "Сигитова",
-     "times": null,
+     "times": [
+      "18:00"
+     ],
      "from": null,
      "role": null,
      "uncertain": false,
@@ -1329,7 +1306,9 @@
     },
     {
      "name": "Разуваева",
-     "times": null,
+     "times": [
+      "18:00"
+     ],
      "from": null,
      "role": null,
      "uncertain": false,
@@ -1338,7 +1317,9 @@
     },
     {
      "name": "Самойлов",
-     "times": null,
+     "times": [
+      "18:00"
+     ],
      "from": null,
      "role": null,
      "uncertain": false,
@@ -1347,7 +1328,9 @@
     },
     {
      "name": "Галустянц",
-     "times": null,
+     "times": [
+      "18:00"
+     ],
      "from": null,
      "role": null,
      "uncertain": false,
@@ -1364,6 +1347,80 @@
     "studio": false,
     "interlude": false,
     "interludeType": null,
+    "intro": false
+   }
+  },
+  {
+   "id": "e18-interlude",
+   "date": "2026-12-18",
+   "timeText": "18:00",
+   "times": [
+    "18:00"
+   ],
+   "range": null,
+   "timeUncertain": false,
+   "title": "Интерактив «Умка»",
+   "kind": "interlude",
+   "place": "Старая сцена",
+   "tech": "Звук, свет",
+   "lines": [
+    "18:00 — Дед Мороз – Кожев; Снегурочка – Беканова; Чепель, Мартюшева"
+   ],
+   "people": [
+    {
+     "name": "Кожев",
+     "times": [
+      "18:00"
+     ],
+     "from": null,
+     "role": "дед мороз",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Беканова",
+     "times": [
+      "18:00"
+     ],
+     "from": null,
+     "role": "снегурочка",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Чепель",
+     "times": [
+      "18:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Мартюшева",
+     "times": [
+      "18:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    }
+   ],
+   "scope": "people",
+   "accounting": {
+    "showWeight": 0,
+    "baby": false,
+    "halfFor": [],
+    "away": false,
+    "studio": false,
+    "interlude": true,
+    "interludeType": "interactive",
     "intro": false
    }
   },
@@ -2197,12 +2254,12 @@
    }
   }
  ],
- "version": 7,
- "updatedAt": "2026-12-04T19:47:34.422Z",
+ "version": 8,
+ "updatedAt": "2026-12-07T10:00:57.696Z",
  "pdf": "data/pdf/2026-12-14.pdf",
  "previous": {
-  "version": 6,
-  "updatedAt": "2026-12-04T10:05:37.350Z",
+  "version": 7,
+  "updatedAt": "2026-12-04T19:47:34.422Z",
   "events": [
    {
     "id": "e1",
@@ -2230,7 +2287,7 @@
     }
    },
    {
-    "id": "nmx8tilvyt0rik1",
+    "id": "e2",
     "date": "2026-12-15",
     "timeText": "11:00",
     "times": [
@@ -2241,13 +2298,68 @@
     "title": "Спектакль «Оксюморон»",
     "kind": "show",
     "place": "Новая сцена",
-    "tech": "",
+    "tech": "Звук, свет",
     "lines": [
-     "Безносиков,Мартюшева,Носов"
+     "Сигитова, Баранов, Безносиков, Беканова, Заяшников, Миронова, Андреев, Мартюшева, Носов,",
+     "Разуваева, Трунина, Шаймиев"
     ],
     "people": [
      {
+      "name": "Сигитова",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Баранов",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
       "name": "Безносиков",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Беканова",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Заяшников",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Миронова",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Андреев",
       "times": null,
       "from": null,
       "role": null,
@@ -2272,6 +2384,33 @@
       "uncertain": false,
       "alts": [],
       "note": null
+     },
+     {
+      "name": "Разуваева",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Трунина",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Шаймиев",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
      }
     ],
     "scope": "people",
@@ -2284,15 +2423,14 @@
      "interlude": false,
      "interludeType": null,
      "intro": false
-    },
-    "manual": true
+    }
    },
    {
-    "id": "e2",
+    "id": "e3",
     "date": "2026-12-15",
-    "timeText": "12:00",
+    "timeText": "13:00",
     "times": [
-     "12:00"
+     "13:00"
     ],
     "range": null,
     "timeUncertain": false,
@@ -2373,11 +2511,11 @@
     }
    },
    {
-    "id": "e3",
+    "id": "e4",
     "date": "2026-12-15",
-    "timeText": "12:00",
+    "timeText": "15:00",
     "times": [
-     "12:00"
+     "15:00"
     ],
     "range": null,
     "timeUncertain": false,
@@ -2448,7 +2586,7 @@
     }
    },
    {
-    "id": "e4",
+    "id": "e5",
     "date": "2026-12-16",
     "timeText": "11:00",
     "times": [
@@ -2532,7 +2670,67 @@
     }
    },
    {
-    "id": "e5",
+    "id": "e6",
+    "date": "2026-12-16",
+    "timeText": "12:30 – 15:00",
+    "times": [
+     "12:30"
+    ],
+    "range": {
+     "from": "12:30",
+     "to": "15:00"
+    },
+    "timeUncertain": false,
+    "title": "Репетиция спектакля «Петрушка»",
+    "kind": "rehearsal",
+    "place": "Новая сцена - фойе",
+    "tech": "",
+    "lines": [
+     "Трунина, Чепель, Радыгин"
+    ],
+    "people": [
+     {
+      "name": "Трунина",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Чепель",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Радыгин",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     }
+    ],
+    "scope": "people",
+    "accounting": {
+     "showWeight": 0,
+     "baby": false,
+     "halfFor": [],
+     "away": false,
+     "studio": false,
+     "interlude": false,
+     "interludeType": null,
+     "intro": false
+    }
+   },
+   {
+    "id": "e7",
     "date": "2026-12-16",
     "timeText": "13:00",
     "times": [
@@ -2617,7 +2815,73 @@
     }
    },
    {
-    "id": "e6",
+    "id": "e8",
+    "date": "2026-12-16",
+    "timeText": "15:00",
+    "times": [
+     "15:00"
+    ],
+    "range": null,
+    "timeUncertain": false,
+    "title": "Репетиции новогодних программ: школьная интермедия, детская интермедия и бэби-",
+    "kind": "rehearsal",
+    "place": "Новая сцена - фойе",
+    "tech": "Звук",
+    "lines": [
+     "Глазецкая,Безносиков,Лоскутов,Мартюшева"
+    ],
+    "people": [
+     {
+      "name": "Глазецкая",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Безносиков",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Лоскутов",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Мартюшева",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     }
+    ],
+    "scope": "people",
+    "accounting": {
+     "showWeight": 0,
+     "baby": false,
+     "halfFor": [],
+     "away": false,
+     "studio": false,
+     "interlude": false,
+     "interludeType": null,
+     "intro": false
+    }
+   },
+   {
+    "id": "e9",
     "date": "2026-12-16",
     "timeText": "15:00",
     "times": [
@@ -2692,7 +2956,7 @@
     }
    },
    {
-    "id": "e7",
+    "id": "e10",
     "date": "2026-12-17",
     "timeText": "11:00 17:00",
     "times": [
@@ -2790,7 +3054,7 @@
     }
    },
    {
-    "id": "e8",
+    "id": "e11",
     "date": "2026-12-17",
     "timeText": "11:00 17:00",
     "times": [
@@ -2888,7 +3152,7 @@
     }
    },
    {
-    "id": "e9",
+    "id": "e12",
     "date": "2026-12-17",
     "timeText": "12:00",
     "times": [
@@ -2955,7 +3219,32 @@
     }
    },
    {
-    "id": "e10",
+    "id": "e13",
+    "date": "2026-12-18",
+    "timeText": "",
+    "times": [],
+    "range": null,
+    "timeUncertain": false,
+    "title": "Дед Мороз – Кожев; Снегурочка – Беканова; Чепель, Мартюшева",
+    "kind": "other",
+    "place": "",
+    "tech": "",
+    "lines": [],
+    "people": [],
+    "scope": "note",
+    "accounting": {
+     "showWeight": 0,
+     "baby": false,
+     "halfFor": [],
+     "away": false,
+     "studio": false,
+     "interlude": false,
+     "interludeType": null,
+     "intro": false
+    }
+   },
+   {
+    "id": "e14",
     "date": "2026-12-18",
     "timeText": "11:00 17:00",
     "times": [
@@ -3053,7 +3342,7 @@
     }
    },
    {
-    "id": "e11",
+    "id": "e15",
     "date": "2026-12-18",
     "timeText": "11:00 17:00",
     "times": [
@@ -3151,7 +3440,115 @@
     }
    },
    {
-    "id": "e12",
+    "id": "e16",
+    "date": "2026-12-18",
+    "timeText": "12:00",
+    "times": [
+     "12:00"
+    ],
+    "range": null,
+    "timeUncertain": false,
+    "title": "Репетиция школьного интерактива (?)",
+    "kind": "rehearsal",
+    "place": "Старая сцена",
+    "tech": "Звук",
+    "lines": [
+     "Глазецкая, Кожев"
+    ],
+    "people": [
+     {
+      "name": "Глазецкая",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Кожев",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     }
+    ],
+    "scope": "people",
+    "accounting": {
+     "showWeight": 0,
+     "baby": false,
+     "halfFor": [],
+     "away": false,
+     "studio": false,
+     "interlude": false,
+     "interludeType": null,
+     "intro": false
+    }
+   },
+   {
+    "id": "e17",
+    "date": "2026-12-18",
+    "timeText": "13:00 – 16:00",
+    "times": [
+     "13:00"
+    ],
+    "range": {
+     "from": "13:00",
+     "to": "16:00"
+    },
+    "timeUncertain": false,
+    "title": "Репетиция спектакля «Петрушка»",
+    "kind": "rehearsal",
+    "place": "Новая сцена - фойе",
+    "tech": "",
+    "lines": [
+     "Трунина, Чепель, Радыгин"
+    ],
+    "people": [
+     {
+      "name": "Трунина",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Чепель",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Радыгин",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     }
+    ],
+    "scope": "people",
+    "accounting": {
+     "showWeight": 0,
+     "baby": false,
+     "halfFor": [],
+     "away": false,
+     "studio": false,
+     "interlude": false,
+     "interludeType": null,
+     "intro": false
+    }
+   },
+   {
+    "id": "e18",
     "date": "2026-12-18",
     "timeText": "18:00",
     "times": [
@@ -3159,7 +3556,7 @@
     ],
     "range": null,
     "timeUncertain": false,
-    "title": "Спектакль «Умка»",
+    "title": "Спектакль «Умка» + НГ интерактив",
     "kind": "show",
     "place": "Старая сцена",
     "tech": "Звук, свет",
@@ -3169,9 +3566,7 @@
     "people": [
      {
       "name": "Сигитова",
-      "times": [
-       "18:00"
-      ],
+      "times": null,
       "from": null,
       "role": null,
       "uncertain": false,
@@ -3180,9 +3575,7 @@
      },
      {
       "name": "Разуваева",
-      "times": [
-       "18:00"
-      ],
+      "times": null,
       "from": null,
       "role": null,
       "uncertain": false,
@@ -3191,9 +3584,7 @@
      },
      {
       "name": "Самойлов",
-      "times": [
-       "18:00"
-      ],
+      "times": null,
       "from": null,
       "role": null,
       "uncertain": false,
@@ -3202,9 +3593,7 @@
      },
      {
       "name": "Галустянц",
-      "times": [
-       "18:00"
-      ],
+      "times": null,
       "from": null,
       "role": null,
       "uncertain": false,
@@ -3225,81 +3614,7 @@
     }
    },
    {
-    "id": "e13",
-    "date": "2026-12-18",
-    "timeText": "18:00",
-    "times": [
-     "18:00"
-    ],
-    "range": null,
-    "timeUncertain": false,
-    "title": "Интерактив «Умка»",
-    "kind": "interlude",
-    "place": "Старая сцена",
-    "tech": "Звук, свет",
-    "lines": [
-     "18:00 — Дед Мороз – Кожев; Снегурочка – Беканова; Чепель, Мартюшева"
-    ],
-    "people": [
-     {
-      "name": "Кожев",
-      "times": [
-       "18:00"
-      ],
-      "from": null,
-      "role": "дед мороз",
-      "uncertain": false,
-      "alts": [],
-      "note": null
-     },
-     {
-      "name": "Беканова",
-      "times": [
-       "18:00"
-      ],
-      "from": null,
-      "role": "снегурочка",
-      "uncertain": false,
-      "alts": [],
-      "note": null
-     },
-     {
-      "name": "Чепель",
-      "times": [
-       "18:00"
-      ],
-      "from": null,
-      "role": null,
-      "uncertain": false,
-      "alts": [],
-      "note": null
-     },
-     {
-      "name": "Мартюшева",
-      "times": [
-       "18:00"
-      ],
-      "from": null,
-      "role": null,
-      "uncertain": false,
-      "alts": [],
-      "note": null
-     }
-    ],
-    "scope": "people",
-    "accounting": {
-     "showWeight": 0,
-     "baby": false,
-     "halfFor": [],
-     "away": false,
-     "studio": false,
-     "interlude": true,
-     "interludeType": "interactive",
-     "intro": false
-    }
-   },
-   {
-    "id": "e14",
+    "id": "e19",
     "date": "2026-12-19",
     "timeText": "11:00 13:00 15:00",
     "times": [
@@ -3383,7 +3698,7 @@
     }
    },
    {
-    "id": "e15",
+    "id": "e20",
     "date": "2026-12-19",
     "timeText": "11:00 13:00 15:00",
     "times": [
@@ -3467,7 +3782,7 @@
     }
    },
    {
-    "id": "e16",
+    "id": "e21",
     "date": "2026-12-19",
     "timeText": "11:00 13:00 15:00",
     "times": [
@@ -3551,7 +3866,7 @@
     }
    },
    {
-    "id": "e17",
+    "id": "e22",
     "date": "2026-12-19",
     "timeText": "11:00 13:00 15:00",
     "times": [
@@ -3609,7 +3924,7 @@
     }
    },
    {
-    "id": "e18",
+    "id": "e23",
     "date": "2026-12-19",
     "timeText": "17:30",
     "times": [
@@ -3683,7 +3998,7 @@
     }
    },
    {
-    "id": "e19",
+    "id": "e24",
     "date": "2026-12-19",
     "timeText": "17:30",
     "times": [
@@ -3746,7 +4061,7 @@
     }
    },
    {
-    "id": "e20",
+    "id": "e25",
     "date": "2026-12-20",
     "timeText": "11:00 13:00 15:00 17:00",
     "times": [
@@ -3845,7 +4160,7 @@
     }
    },
    {
-    "id": "e21",
+    "id": "e26",
     "date": "2026-12-20",
     "timeText": "11:00 13:00 15:00 17:00",
     "times": [
@@ -3944,7 +4259,7 @@
     }
    },
    {
-    "id": "e22",
+    "id": "e27",
     "date": "2026-12-20",
     "timeText": "11:00 13:00 15:00 17:00",
     "times": [
@@ -4047,7 +4362,7 @@
     }
    },
    {
-    "id": "e23",
+    "id": "e28",
     "date": "2026-12-20",
     "timeText": "11:00 13:00 15:00 17:00",
     "times": [
