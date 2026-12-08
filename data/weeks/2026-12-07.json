@@ -366,12 +366,12 @@
    "place": "Новая сцена",
    "tech": "Звук, свет",
    "lines": [
-    "11:00, Лоскутова, Лоскутов, Заяшников",
-    "17:00 Глазецкая, Безносиков, Баранов"
+    "11:00 Глазецкая, Лоскутов, Заяшников",
+    "17:00 Лоскутова, Безносиков, Баранов"
    ],
    "people": [
     {
-     "name": "Лоскутова",
+     "name": "Глазецкая",
      "times": [
       "11:00"
      ],
@@ -404,7 +404,7 @@
      "note": null
     },
     {
-     "name": "Глазецкая",
+     "name": "Лоскутова",
      "times": [
       "17:00"
      ],
@@ -458,7 +458,73 @@
    ],
    "range": null,
    "timeUncertain": false,
-   "title": "Репетиция спектакля «Приключения пингвинят» + в 15:00 сдача А.С.",
+   "title": "Репетиция детского интерактива",
+   "kind": "rehearsal",
+   "place": "Старая сцена",
+   "tech": "Звук, свет",
+   "lines": [
+    "Лоскутов, Кожев, Беканова, Глазецкая"
+   ],
+   "people": [
+    {
+     "name": "Лоскутов",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Кожев",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Беканова",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Глазецкая",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    }
+   ],
+   "scope": "people",
+   "accounting": {
+    "showWeight": 0,
+    "baby": false,
+    "halfFor": [],
+    "away": false,
+    "studio": false,
+    "interlude": false,
+    "interludeType": null,
+    "intro": false
+   }
+  },
+  {
+   "id": "e8",
+   "date": "2026-12-10",
+   "timeText": "15:00",
+   "times": [
+    "15:00"
+   ],
+   "range": null,
+   "timeUncertain": false,
+   "title": "Репетиция спектакля «Приключения пингвинят» + в 16:00 сдача А.С.",
    "kind": "rehearsal",
    "place": "Старая сцена",
    "tech": "Звук, свет",
@@ -525,7 +591,7 @@
    }
   },
   {
-   "id": "e8",
+   "id": "e9",
    "date": "2026-12-11",
    "timeText": "11:00 17:00",
    "times": [
@@ -623,7 +689,7 @@
    }
   },
   {
-   "id": "e9",
+   "id": "e10",
    "date": "2026-12-11",
    "timeText": "13:00 – 15:00",
    "times": [
@@ -683,7 +749,7 @@
    }
   },
   {
-   "id": "e10",
+   "id": "e11",
    "date": "2026-12-11",
    "timeText": "15:30",
    "times": [
@@ -767,7 +833,7 @@
    }
   },
   {
-   "id": "e11",
+   "id": "e12",
    "date": "2026-12-11",
    "timeText": "18:00",
    "times": [
@@ -851,7 +917,7 @@
    }
   },
   {
-   "id": "e12",
+   "id": "e13",
    "date": "2026-12-12",
    "timeText": "11:00 13:00 15:00",
    "times": [
@@ -961,7 +1027,7 @@
    }
   },
   {
-   "id": "e13",
+   "id": "e14",
    "date": "2026-12-12",
    "timeText": "11:00 13:00 15:00",
    "times": [
@@ -1032,7 +1098,7 @@
    }
   },
   {
-   "id": "e14",
+   "id": "e15",
    "date": "2026-12-12",
    "timeText": "15:00",
    "times": [
@@ -1106,7 +1172,7 @@
    }
   },
   {
-   "id": "e15",
+   "id": "e16",
    "date": "2026-12-12",
    "timeText": "15:00",
    "times": [
@@ -1158,7 +1224,7 @@
    }
   },
   {
-   "id": "e16",
+   "id": "e17",
    "date": "2026-12-13",
    "timeText": "11:00 13:00 15:00",
    "times": [
@@ -1255,7 +1321,7 @@
    }
   },
   {
-   "id": "e17",
+   "id": "e18",
    "date": "2026-12-13",
    "timeText": "11:00 13:00 15:00",
    "times": [
@@ -1365,7 +1431,7 @@
    }
   },
   {
-   "id": "e18",
+   "id": "e19",
    "date": "2026-12-13",
    "timeText": "15:00",
    "times": [
@@ -1439,7 +1505,7 @@
    }
   },
   {
-   "id": "e19",
+   "id": "e20",
    "date": "2026-12-13",
    "timeText": "15:00",
    "times": [
@@ -1491,12 +1557,12 @@
    }
   }
  ],
- "version": 10,
- "updatedAt": "2026-12-07T10:47:37.002Z",
+ "version": 11,
+ "updatedAt": "2026-12-08T14:02:19.099Z",
  "pdf": "data/pdf/2026-12-07.pdf",
  "previous": {
-  "version": 9,
-  "updatedAt": "2026-12-06T11:25:46.157Z",
+  "version": 10,
+  "updatedAt": "2026-12-07T10:47:37.002Z",
   "events": [
    {
     "id": "e1",
@@ -1732,7 +1798,7 @@
       "name": "Беканова",
       "times": null,
       "from": null,
-      "role": null,
+      "role": "вводящие",
       "uncertain": false,
       "alts": [],
       "note": null
