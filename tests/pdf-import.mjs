@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { buildEvent, expandInterludes, monthlyTotals, calculateSalary, personalItems } from '../js/core.js';
-import { preparePdfImport } from '../js/pdf-import.js';
+import { preparePdfImport, splitBand } from '../js/pdf-import.js';
 
 // Строки из PDF «21 декабря по 27 декабря», включая перенос состава на следующую строку.
 const raw = [
@@ -77,3 +77,48 @@ assert.equal(preparePdfImport({...week,events:[trip]},[{...week,events:[tripManu
 const exact=preparePdfImport(pdf,[{...week,events:[{...pdf.events[0],manual:true}]}]);
 assert.equal(exact.week.events.length,2,'Exact duplicates are still collapsed in preserve mode');
 console.log('PASS: preserve/replace, conflicts, split showtimes, partial matches, distinct places/kinds and immutable input');
+
+// Заголовок выезда («ВЫЕЗД в ГМЗ ГАТЧИНА») + следующая строка «Спектакль «…»» — единое выездное событие со всеми часами.
+const gatchinaParts = splitBand(
+  [{ text: 'ВЫЕЗД в ГМЗ ГАТЧИНА', cy: 100 }, { text: 'Спектакль «Петрушка»', cy: 112 }, { text: 'Трунина, Чепиль, Радыгин,', cy: 124 }],
+  [{ text: '12:00', cy: 100 }, { text: '14:00', cy: 112 }]
+);
+assert.equal(gatchinaParts.length, 1);
+assert.equal(gatchinaParts[0].timeText, '12:00 14:00');
+assert.equal(gatchinaParts[0].title, 'ВЫЕЗД в ГМЗ ГАТЧИНА — Спектакль «Петрушка»');
+const gatchinaEv = buildEvent({ id: 'g1', date: '2027-01-02', place: 'Гатчинский дворец', ...gatchinaParts[0] });
+assert.equal(gatchinaEv.kind, 'trip');
+assert.equal(gatchinaEv.accounting.away, true);
+assert.deepEqual(gatchinaEv.times, ['12:00', '14:00']);
+const gatchinaTotals = monthlyTotals([{ id: '2027-01-02', start: '2027-01-02', end: '2027-01-10', events: [gatchinaEv] }], 'Трунина', '2027-01');
+assert.equal(gatchinaTotals.confirmed.awayShows, 2);
+assert.equal(calculateSalary(gatchinaTotals, 10000).bonusPercent, 11);
+
+const suzdalParts = splitBand(
+  [{ text: 'ВЫЕЗД в ДК СУЗДАЛЬСКИЙ', cy: 200 }, { text: 'Спектакль «Морозко»', cy: 212 }, { text: 'Чирочкина, Мартюшева, Баранов', cy: 224 }],
+  [{ text: '13:00', cy: 200 }]
+);
+assert.equal(suzdalParts.length, 1);
+assert.equal(suzdalParts[0].timeText, '13:00');
+const suzdalEv = buildEvent({ id: 's1', date: '2027-01-07', place: 'ДК Суздальский', ...suzdalParts[0] });
+assert.equal(suzdalEv.accounting.away, true);
+assert.deepEqual(suzdalEv.times, ['13:00']);
+
+const novoselyeParts = splitBand(
+  [{ text: 'ВЫЕЗД в п. НОВОСЕЛЬЕ', cy: 300 }, { text: 'Спектакль «Как Снеговик за ёлкой ходил»', cy: 312 }, { text: 'Безносиков, Шаймиев', cy: 324 }],
+  [{ text: '12:00', cy: 300 }]
+);
+assert.equal(novoselyeParts.length, 1);
+const novoselyeEv = buildEvent({ id: 'n1', date: '2027-01-06', place: 'Новоселье', ...novoselyeParts[0] });
+assert.equal(novoselyeEv.accounting.away, true);
+assert.deepEqual(novoselyeEv.times, ['12:00']);
+
+// Два отдельных события в одной ячейке по-прежнему делятся.
+const twoShows = splitBand(
+  [{ text: 'Спектакль «Морозко»', cy: 100 }, { text: 'Чирочкина', cy: 112 }, { text: 'Спектакль «Умка»', cy: 140 }, { text: 'Самойлов', cy: 152 }],
+  [{ text: '11:00', cy: 100 }, { text: '15:00', cy: 140 }]
+);
+assert.equal(twoShows.length, 2);
+assert.equal(twoShows[0].timeText, '11:00');
+assert.equal(twoShows[1].timeText, '15:00');
+console.log('PASS: multi-line trip headers merge with show title and keep all showtimes; separate events still split');

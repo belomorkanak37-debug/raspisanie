@@ -4,6 +4,7 @@
 
 import * as pdfjsLib from 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.min.mjs';
 import { buildEvent, expandInterludes, detectYearMonth, eventSortKey, resolveDate, weekTitle } from './core.js';
+import { TITLE_START, splitBand } from './pdf-import.js';
 
 pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdn.jsdelivr.net/npm/pdfjs-dist@4.10.38/build/pdf.worker.min.mjs';
 const OPS = pdfjsLib.OPS;
@@ -186,36 +187,6 @@ function toLines(items) {
     }
     return { text: text.replace(/ /g, ' ').replace(/\s+/g, ' ').trim(), cy: l.cy };
   }).filter((l) => l.text);
-}
-
-// Строка, с которой начинается новое событие («Спектакль «…»», «Репетиция …»).
-const TITLE_START = /^(спектакль|репетиция|ввод|сдача|собрание|прогон|отъезд|выезд|выходной)(?=[\s«:]|$)/i;
-
-// Иногда в одну ячейку таблицы вписаны два события подряд — делим их,
-// а время из колонки «Начало» раздаём по высоте строки.
-function splitBand(evLines, timeLines) {
-  const starts = [0];
-  evLines.forEach((l, i) => { if (i > 0 && TITLE_START.test(l.text)) starts.push(i); });
-  const open = (s) => s.lastIndexOf('«') > s.lastIndexOf('»');
-  return starts.map((s, n) => {
-    const end = n + 1 < starts.length ? starts[n + 1] : evLines.length;
-    const part = evLines.slice(s, end).map((l) => l.text);
-    let k = 1;
-    let title = part[0] || '';
-    while (open(title) && k < part.length) title += ` ${part[k++]}`;
-    const restLines = part.slice(k);
-    if (!restLines.length) {
-      const inlineIntro = /^(.+?»)\s*[.,;:]?\s*(вводящ[а-яё]*\s*[–—−-].+)$/i.exec(title);
-      if (inlineIntro) {
-        title = inlineIntro[1].trim();
-        restLines.push(inlineIntro[2].trim());
-      }
-    }
-    const top = n === 0 ? -Infinity : evLines[s].cy - 3;
-    const bottom = n + 1 < starts.length ? evLines[starts[n + 1]].cy - 3 : Infinity;
-    const times = starts.length === 1 ? timeLines : timeLines.filter((t) => t.cy >= top && t.cy < bottom);
-    return { title, lines: restLines, timeText: times.map((t) => t.text).join(' ') };
-  });
 }
 
 const HEADER_RE = /спектакль\s*\/\s*рпт|^начало$/i;

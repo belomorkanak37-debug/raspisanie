@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-10-17-1100-1ug20ag@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261017T110000
 DTEND;TZID=Europe/Moscow:20261017T120000
 SUMMARY:Спектакль «Чудо-репка»
@@ -30,7 +30,7 @@ DESCRIPTION:Спектакль «Чудо-репка»\nРазуваев
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-17-1300-1ug20ag@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261017T130000
 DTEND;TZID=Europe/Moscow:20261017T140000
 SUMMARY:Спектакль «Чудо-репка»
@@ -42,7 +42,7 @@ DESCRIPTION:Спектакль «Чудо-репка»\nРазуваев
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-17-1500-1ug20ag@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261017T150000
 DTEND;TZID=Europe/Moscow:20261017T160000
 SUMMARY:Спектакль «Чудо-репка»
@@ -54,7 +54,7 @@ DESCRIPTION:Спектакль «Чудо-репка»\nРазуваев
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-25-1100-1ty7xlr@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261025T110000
 DTEND;TZID=Europe/Moscow:20261025T120000
 SUMMARY:Спектакль «Звёздочка»
@@ -65,7 +65,7 @@ DESCRIPTION:Спектакль «Звёздочка»\nБеканова\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-25-1300-1ty7xlr@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261025T130000
 DTEND;TZID=Europe/Moscow:20261025T140000
 SUMMARY:Спектакль «Звёздочка»
@@ -76,7 +76,7 @@ DESCRIPTION:Спектакль «Звёздочка»\nБеканова\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-25-1500-1ty7xlr@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261025T150000
 DTEND;TZID=Europe/Moscow:20261025T160000
 SUMMARY:Спектакль «Звёздочка»
@@ -87,7 +87,7 @@ DESCRIPTION:Спектакль «Звёздочка»\nБеканова\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-27-1500-dwxnhp@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261027T150000
 DTEND;TZID=Europe/Moscow:20261027T160000
 SUMMARY:Репетиция «Аленький цветочек»
@@ -99,7 +99,7 @@ DESCRIPTION:Репетиция спектакля «Аленький цв
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-27-1700-1wcv2ii@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261027T170000
 DTEND;TZID=Europe/Moscow:20261027T180000
 SUMMARY:Спектакль «Аленький цветочек»
@@ -111,7 +111,7 @@ DESCRIPTION:Спектакль «Аленький цветочек»\nБ
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-29-1100-10amesw@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261029T110000
 DTEND;TZID=Europe/Moscow:20261029T130000
 SUMMARY:Репетиция «Агния Барто» · + сдача А.
@@ -124,7 +124,7 @@ DESCRIPTION:Репетиция спектакля «Агния Барто
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-31-1100-1nrwk50@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261031T110000
 DTEND;TZID=Europe/Moscow:20261031T120000
 SUMMARY:Спектакль «Палочка-выручалочка»
@@ -135,7 +135,7 @@ DESCRIPTION:Спектакль «Палочка-выручалочка»
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-31-1300-1nrwk50@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261031T130000
 DTEND;TZID=Europe/Moscow:20261031T140000
 SUMMARY:Спектакль «Палочка-выручалочка»
@@ -146,7 +146,7 @@ DESCRIPTION:Спектакль «Палочка-выручалочка»
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-31-1500-1nrwk50@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261031T150000
 DTEND;TZID=Europe/Moscow:20261031T160000
 SUMMARY:Спектакль «Палочка-выручалочка»
@@ -157,7 +157,7 @@ DESCRIPTION:Спектакль «Палочка-выручалочка»
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-01-1100-9rwos5@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261101T110000
 DTEND;TZID=Europe/Moscow:20261101T120000
 SUMMARY:Спектакль «Кто оставил здесь следы?
@@ -170,7 +170,7 @@ DESCRIPTION:Спектакль «Кто оставил здесь сле
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-01-1700-9rwos5@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261101T170000
 DTEND;TZID=Europe/Moscow:20261101T180000
 SUMMARY:Спектакль «Кто оставил здесь следы?
@@ -183,7 +183,7 @@ DESCRIPTION:Спектакль «Кто оставил здесь сле
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-08-1100-zfcejg@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261108T110000
 DTEND;TZID=Europe/Moscow:20261108T120000
 SUMMARY:Спектакль «Волк и Лиса»
@@ -194,7 +194,7 @@ DESCRIPTION:Спектакль «Волк и Лиса»\nЧирочкин
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-08-1300-zfcejg@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261108T130000
 DTEND;TZID=Europe/Moscow:20261108T140000
 SUMMARY:Спектакль «Волк и Лиса»
@@ -205,7 +205,7 @@ DESCRIPTION:Спектакль «Волк и Лиса»\nЧирочкин
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-08-1500-zfcejg@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261108T150000
 DTEND;TZID=Europe/Moscow:20261108T160000
 SUMMARY:Спектакль «Волк и Лиса»
@@ -216,7 +216,7 @@ DESCRIPTION:Спектакль «Волк и Лиса»\nЧирочкин
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-12-1100-ezemun@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261112T110000
 DTEND;TZID=Europe/Moscow:20261112T120000
 SUMMARY:Спектакль «Колобок»
@@ -227,7 +227,7 @@ DESCRIPTION:Спектакль «Колобок»\nЗаяшников\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-13-1400-1iw1c6b@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261113T140000
 DTEND;TZID=Europe/Moscow:20261113T150000
 SUMMARY:Репетиция «Морозко»
@@ -239,7 +239,7 @@ DESCRIPTION:Репетиция спектакля «Морозко»\nЗ
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-14-1100-y6lud0@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261114T110000
 DTEND;TZID=Europe/Moscow:20261114T120000
 SUMMARY:Спектакль «Морозко»
@@ -250,7 +250,7 @@ DESCRIPTION:Спектакль «Морозко»\nЗаяшников\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-14-1300-y6lud0@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261114T130000
 DTEND;TZID=Europe/Moscow:20261114T140000
 SUMMARY:Спектакль «Морозко»
@@ -261,7 +261,7 @@ DESCRIPTION:Спектакль «Морозко»\nЗаяшников\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-14-1500-y6lud0@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261114T150000
 DTEND;TZID=Europe/Moscow:20261114T160000
 SUMMARY:Спектакль «Морозко»
@@ -272,7 +272,7 @@ DESCRIPTION:Спектакль «Морозко»\nЗаяшников\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-1300-1cb31bf@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261124T130000
 DTEND;TZID=Europe/Moscow:20261124T140000
 SUMMARY:Собрание
@@ -281,7 +281,7 @@ DESCRIPTION:Собрание
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-1400-1cnmw6k@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261124T140000
 DTEND;TZID=Europe/Moscow:20261124T150000
 SUMMARY:Ввод «Морозко»
@@ -292,7 +292,7 @@ DESCRIPTION:Ввод в спектакль «Морозко»\nВводя
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-25-1200-1cnmw6k@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261125T120000
 DTEND;TZID=Europe/Moscow:20261125T130000
 SUMMARY:Ввод «Морозко»
@@ -303,7 +303,7 @@ DESCRIPTION:Ввод в спектакль «Морозко»\nВводя
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-26-1130-1wcv2ii@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261126T113000
 DTEND;TZID=Europe/Moscow:20261126T123000
 SUMMARY:Спектакль «Аленький цветочек»
@@ -315,7 +315,7 @@ DESCRIPTION:Спектакль «Аленький цветочек»\nБ
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-1800-qe90wa@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261127T180000
 DTEND;TZID=Europe/Moscow:20261127T190000
 SUMMARY:Спектакль ««Аленький цветочек»
@@ -327,7 +327,7 @@ DESCRIPTION:Спектакль ««Аленький цветочек»»
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-01-1200-l330xn@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261201T120000
 DTEND;TZID=Europe/Moscow:20261201T130000
 SUMMARY:Ввод «Как Снеговик за ёлкой ходил»
@@ -340,7 +340,7 @@ DESCRIPTION:Ввод в спектакль «Как Снеговик за
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-1700-9rwos5@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261203T170000
 DTEND;TZID=Europe/Moscow:20261203T180000
 SUMMARY:Спектакль «Кто оставил здесь следы?
@@ -353,7 +353,7 @@ DESCRIPTION:Спектакль «Кто оставил здесь сле
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-1100-zfcejg@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261205T110000
 DTEND;TZID=Europe/Moscow:20261205T120000
 SUMMARY:Спектакль «Волк и Лиса»
@@ -364,7 +364,7 @@ DESCRIPTION:Спектакль «Волк и Лиса»\nБезносик
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-1300-zfcejg@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261205T130000
 DTEND;TZID=Europe/Moscow:20261205T140000
 SUMMARY:Спектакль «Волк и Лиса»
@@ -375,7 +375,7 @@ DESCRIPTION:Спектакль «Волк и Лиса»\nБезносик
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-1500-zfcejg@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261205T150000
 DTEND;TZID=Europe/Moscow:20261205T160000
 SUMMARY:Спектакль «Волк и Лиса»
@@ -386,7 +386,7 @@ DESCRIPTION:Спектакль «Волк и Лиса»\nБезносик
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-08-1200-1iw1c6b@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261208T120000
 DTEND;TZID=Europe/Moscow:20261208T130000
 SUMMARY:Репетиция «Морозко»
@@ -397,7 +397,7 @@ DESCRIPTION:Репетиция спектакля «Морозко»\nМ
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-1100-y6lud0@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261212T110000
 DTEND;TZID=Europe/Moscow:20261212T120000
 SUMMARY:Спектакль «Морозко»
@@ -408,7 +408,7 @@ DESCRIPTION:Спектакль «Морозко»\nМартюшева\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-1300-y6lud0@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261212T130000
 DTEND;TZID=Europe/Moscow:20261212T140000
 SUMMARY:Спектакль «Морозко»
@@ -419,7 +419,7 @@ DESCRIPTION:Спектакль «Морозко»\nМартюшева\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-1500-y6lud0@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261212T150000
 DTEND;TZID=Europe/Moscow:20261212T160000
 SUMMARY:Спектакль «Морозко»
@@ -429,134 +429,8 @@ DESCRIPTION:Спектакль «Морозко»\nМартюшева\,
  ет
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-22-1100-xqdzdv@raspisanie
-DTSTAMP:20261208T140600Z
-DTSTART;TZID=Europe/Moscow:20261222T110000
-DTEND;TZID=Europe/Moscow:20261222T120000
-SUMMARY:Выезд «Морозко» · Выезд спектакля в
-  школу 386
-LOCATION:Школа 386
-DESCRIPTION:ВЫЕЗД спектакля «Морозко» в школ
- у 386\nЧирочкина\, Мартюшева\, Андреев\nЗву
- к/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-22-1300-xqdzdv@raspisanie
-DTSTAMP:20261208T140600Z
-DTSTART;TZID=Europe/Moscow:20261222T130000
-DTEND;TZID=Europe/Moscow:20261222T140000
-SUMMARY:Выезд «Морозко» · Выезд спектакля в
-  школу 386
-LOCATION:Школа 386
-DESCRIPTION:ВЫЕЗД спектакля «Морозко» в школ
- у 386\nЧирочкина\, Мартюшева\, Андреев\nЗву
- к/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-24-1700-45s737@raspisanie
-DTSTAMP:20261208T140600Z
-DTSTART;TZID=Europe/Moscow:20261224T170000
-DTEND;TZID=Europe/Moscow:20261224T180000
-SUMMARY:Спектакль «Как Снеговик за ёлкой хо
- дил»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
- ходил»\nЗаяшников\, Чирочкина\, Безносик
- ов\, Шаймиев\, Мартюшева\, Сигитова\nЗвук/
- свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-25-1200-y6lud0@raspisanie
-DTSTAMP:20261208T140600Z
-DTSTART;TZID=Europe/Moscow:20261225T120000
-DTEND;TZID=Europe/Moscow:20261225T130000
-SUMMARY:Спектакль «Морозко»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Морозко»\nЧирочкина\, 
- Мартюшева Андреев\nЗвук/свет: Звук\, све
- т
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-25-1700-y6lud0@raspisanie
-DTSTAMP:20261208T140600Z
-DTSTART;TZID=Europe/Moscow:20261225T170000
-DTEND;TZID=Europe/Moscow:20261225T180000
-SUMMARY:Спектакль «Морозко»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Морозко»\nЧирочкина\, 
- Мартюшева Андреев\nЗвук/свет: Звук\, све
- т
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-1100-zfcejg@raspisanie
-DTSTAMP:20261208T140600Z
-DTSTART;TZID=Europe/Moscow:20261226T110000
-DTEND;TZID=Europe/Moscow:20261226T120000
-SUMMARY:Спектакль «Волк и Лиса»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Волк и Лиса»\nБезносик
- ов\, Шаймиев\, Заяшников\, Чирочкина\nЗву
- к/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-1300-zfcejg@raspisanie
-DTSTAMP:20261208T140600Z
-DTSTART;TZID=Europe/Moscow:20261226T130000
-DTEND;TZID=Europe/Moscow:20261226T140000
-SUMMARY:Спектакль «Волк и Лиса»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Волк и Лиса»\nБезносик
- ов\, Шаймиев\, Заяшников\, Чирочкина\nЗву
- к/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-1500-zfcejg@raspisanie
-DTSTAMP:20261208T140600Z
-DTSTART;TZID=Europe/Moscow:20261226T150000
-DTEND;TZID=Europe/Moscow:20261226T160000
-SUMMARY:Спектакль «Волк и Лиса»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Волк и Лиса»\nБезносик
- ов\, Шаймиев\, Заяшников\, Чирочкина\nЗву
- к/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-26-1700-zfcejg@raspisanie
-DTSTAMP:20261208T140600Z
-DTSTART;TZID=Europe/Moscow:20261226T170000
-DTEND;TZID=Europe/Moscow:20261226T180000
-SUMMARY:Спектакль «Волк и Лиса»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Волк и Лиса»\nБезносик
- ов\, Шаймиев\, Заяшников\, Чирочкина\nЗву
- к/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-1300-1yaolhn@raspisanie
-DTSTAMP:20261208T140600Z
-DTSTART;TZID=Europe/Moscow:20261227T130000
-DTEND;TZID=Europe/Moscow:20261227T140000
-SUMMARY:Выезд «МОРОЗКО» · Выезд спектакля в
-  ДК Выборгская сторона
-LOCATION:ДК Выборгская сторона
-DESCRIPTION:ВЫЕЗД СПЕКТАКЛЯ «МОРОЗКО» в ДК Вы
- боргская сторона\nГлазецкая\, Чирочкина
- \, Заяшников\nЗвук/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-31-1100-y6lud0@raspisanie
-DTSTAMP:20261208T140600Z
-DTSTART;TZID=Europe/Moscow:20261231T110000
-DTEND;TZID=Europe/Moscow:20261231T120000
-SUMMARY:Спектакль «Морозко»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Морозко»\nМартюшева\, 
- Чирочкина\, Заяшников\nЗвук/свет: Звук\, 
- свет
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-15-1500-1fd518o@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261215T150000
 DTEND;TZID=Europe/Moscow:20261215T160000
 SUMMARY:Репетиция «Звёздочка»
@@ -567,7 +441,7 @@ DESCRIPTION:Репетиция спектакля «Звёздочка»
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-16-1100-45s737@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261216T110000
 DTEND;TZID=Europe/Moscow:20261216T120000
 SUMMARY:Спектакль «Как Снеговик за ёлкой хо
@@ -580,7 +454,7 @@ DESCRIPTION:Спектакль «Как Снеговик за ёлкой
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-1100-zfcejg@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261219T110000
 DTEND;TZID=Europe/Moscow:20261219T120000
 SUMMARY:Спектакль «Волк и Лиса»
@@ -591,7 +465,7 @@ DESCRIPTION:Спектакль «Волк и Лиса»\nБезносик
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-1300-zfcejg@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261219T130000
 DTEND;TZID=Europe/Moscow:20261219T140000
 SUMMARY:Спектакль «Волк и Лиса»
@@ -602,7 +476,7 @@ DESCRIPTION:Спектакль «Волк и Лиса»\nБезносик
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-1500-zfcejg@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261219T150000
 DTEND;TZID=Europe/Moscow:20261219T160000
 SUMMARY:Спектакль «Волк и Лиса»
@@ -613,7 +487,7 @@ DESCRIPTION:Спектакль «Волк и Лиса»\nБезносик
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-19-1730-1nmx370@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261219T173000
 DTEND;TZID=Europe/Moscow:20261219T183000
 SUMMARY:Спектакль «Волк и Лиса» · Целевой (с
@@ -626,7 +500,7 @@ DESCRIPTION:Спектакль «Волк и Лиса» - целевой
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-1100-1ty7xlr@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261220T110000
 DTEND;TZID=Europe/Moscow:20261220T120000
 SUMMARY:Спектакль «Звёздочка»
@@ -637,7 +511,7 @@ DESCRIPTION:Спектакль «Звёздочка»\nАлексеева
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-1300-1ty7xlr@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261220T130000
 DTEND;TZID=Europe/Moscow:20261220T140000
 SUMMARY:Спектакль «Звёздочка»
@@ -648,7 +522,7 @@ DESCRIPTION:Спектакль «Звёздочка»\nАлексеева
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-1500-1ty7xlr@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261220T150000
 DTEND;TZID=Europe/Moscow:20261220T160000
 SUMMARY:Спектакль «Звёздочка»
@@ -659,7 +533,7 @@ DESCRIPTION:Спектакль «Звёздочка»\nАлексеева
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-20-1700-1ty7xlr@raspisanie
-DTSTAMP:20261208T140600Z
+DTSTAMP:20261208T150200Z
 DTSTART;TZID=Europe/Moscow:20261220T170000
 DTEND;TZID=Europe/Moscow:20261220T180000
 SUMMARY:Спектакль «Звёздочка»
@@ -667,5 +541,215 @@ LOCATION:Новая сцена
 DESCRIPTION:Спектакль «Звёздочка»\nАлексеева
  \, Чирочкина\, Носов\, Заяшников\, Трунина
  \nЗвук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-1100-xqdzdv@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20261222T110000
+DTEND;TZID=Europe/Moscow:20261222T120000
+SUMMARY:Выезд «Морозко» · Выезд спектакля в
+  школу 386
+LOCATION:Школа 386
+DESCRIPTION:ВЫЕЗД спектакля «Морозко» в школ
+ у 386\nЧирочкина\, Мартюшева\, Андреев\nЗву
+ к/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-1300-xqdzdv@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20261222T130000
+DTEND;TZID=Europe/Moscow:20261222T140000
+SUMMARY:Выезд «Морозко» · Выезд спектакля в
+  школу 386
+LOCATION:Школа 386
+DESCRIPTION:ВЫЕЗД спектакля «Морозко» в школ
+ у 386\nЧирочкина\, Мартюшева\, Андреев\nЗву
+ к/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-24-1700-45s737@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20261224T170000
+DTEND;TZID=Europe/Moscow:20261224T180000
+SUMMARY:Спектакль «Как Снеговик за ёлкой хо
+ дил»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
+ ходил»\nЗаяшников\, Чирочкина\, Безносик
+ ов\, Шаймиев\, Мартюшева\, Сигитова\nЗвук/
+ свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-1200-y6lud0@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20261225T120000
+DTEND;TZID=Europe/Moscow:20261225T130000
+SUMMARY:Спектакль «Морозко»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Морозко»\nЧирочкина\, 
+ Мартюшева Андреев\nЗвук/свет: Звук\, све
+ т
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-1700-y6lud0@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20261225T170000
+DTEND;TZID=Europe/Moscow:20261225T180000
+SUMMARY:Спектакль «Морозко»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Морозко»\nЧирочкина\, 
+ Мартюшева Андреев\nЗвук/свет: Звук\, све
+ т
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-1100-zfcejg@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20261226T110000
+DTEND;TZID=Europe/Moscow:20261226T120000
+SUMMARY:Спектакль «Волк и Лиса»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Волк и Лиса»\nБезносик
+ ов\, Шаймиев\, Заяшников\, Чирочкина\nЗву
+ к/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-1300-zfcejg@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20261226T130000
+DTEND;TZID=Europe/Moscow:20261226T140000
+SUMMARY:Спектакль «Волк и Лиса»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Волк и Лиса»\nБезносик
+ ов\, Шаймиев\, Заяшников\, Чирочкина\nЗву
+ к/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-1500-zfcejg@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20261226T150000
+DTEND;TZID=Europe/Moscow:20261226T160000
+SUMMARY:Спектакль «Волк и Лиса»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Волк и Лиса»\nБезносик
+ ов\, Шаймиев\, Заяшников\, Чирочкина\nЗву
+ к/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-26-1700-zfcejg@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20261226T170000
+DTEND;TZID=Europe/Moscow:20261226T180000
+SUMMARY:Спектакль «Волк и Лиса»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Волк и Лиса»\nБезносик
+ ов\, Шаймиев\, Заяшников\, Чирочкина\nЗву
+ к/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-1300-1yaolhn@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20261227T130000
+DTEND;TZID=Europe/Moscow:20261227T140000
+SUMMARY:Выезд «МОРОЗКО» · Выезд спектакля в
+  ДК Выборгская сторона
+LOCATION:ДК Выборгская сторона
+DESCRIPTION:ВЫЕЗД СПЕКТАКЛЯ «МОРОЗКО» в ДК Вы
+ боргская сторона\nГлазецкая\, Чирочкина
+ \, Заяшников\nЗвук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-31-1100-y6lud0@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20261231T110000
+DTEND;TZID=Europe/Moscow:20261231T120000
+SUMMARY:Спектакль «Морозко»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Морозко»\nМартюшева\, 
+ Чирочкина\, Заяшников\nЗвук/свет: Звук\, 
+ свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-1100-y6lud0@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20270102T110000
+DTEND;TZID=Europe/Moscow:20270102T120000
+SUMMARY:Спектакль «Морозко»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Морозко»\nЗаяшников\, 
+ Чирочкина\, Беканова\nЗвук/свет: Звук\, с
+ вет
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-02-1300-y6lud0@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20270102T130000
+DTEND;TZID=Europe/Moscow:20270102T140000
+SUMMARY:Спектакль «Морозко»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Морозко»\nЗаяшников\, 
+ Чирочкина\, Беканова\nЗвук/свет: Звук\, с
+ вет
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-1100-45s737@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20270103T110000
+DTEND;TZID=Europe/Moscow:20270103T120000
+SUMMARY:Спектакль «Как Снеговик за ёлкой хо
+ дил»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
+ ходил»\nАндреев\, Чирочкина\, Безносиков
+ \, Шаймиев\, Мартюшева\, Сигитова\nЗвук/св
+ ет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-03-1300-45s737@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20270103T130000
+DTEND;TZID=Europe/Moscow:20270103T140000
+SUMMARY:Спектакль «Как Снеговик за ёлкой хо
+ дил»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
+ ходил»\nАндреев\, Чирочкина\, Безносиков
+ \, Шаймиев\, Мартюшева\, Сигитова\nЗвук/св
+ ет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-04-1100-y6lud0@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20270104T110000
+DTEND;TZID=Europe/Moscow:20270104T120000
+SUMMARY:Спектакль «Морозко»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Морозко»\nАндреев\, Чи
+ рочкина\, Глазецкая\nЗвук/свет: Звук\, св
+ ет
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-06-1200-1sn4zeq@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20270106T120000
+DTEND;TZID=Europe/Moscow:20270106T130000
+SUMMARY:Выезд «Как Снеговик за ёлкой ходил»
+  · Выезд в п. новоселье
+LOCATION:Новоселье
+DESCRIPTION:ВЫЕЗД в п. НОВОСЕЛЬЕ — Спектакль 
+ «Как Снеговик за ёлкой ходил»\nБезносик
+ ов\, Шаймиев\, Заяшников\, Чирочкина\, Мар
+ тюшева\, Сигитова\nЗвук/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2027-01-07-1300-1kbcj3j@raspisanie
+DTSTAMP:20261208T150200Z
+DTSTART;TZID=Europe/Moscow:20270107T130000
+DTEND;TZID=Europe/Moscow:20270107T140000
+SUMMARY:Выезд «Морозко» · Выезд в ДК суздал
+ ьский
+LOCATION:ДК Суздальский
+DESCRIPTION:ВЫЕЗД в ДК СУЗДАЛЬСКИЙ — Спектак
+ ль «Морозко»\nЧирочкина\, Мартюшева\, Ба
+ ранов\nЗвук/свет: Звук\, свет
 END:VEVENT
 END:VCALENDAR
