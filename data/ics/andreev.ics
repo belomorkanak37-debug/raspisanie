@@ -18,7 +18,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-10-09-1100-b4bxfw@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261009T110000
 DTEND;TZID=Europe/Moscow:20261009T120000
 SUMMARY:Спектакль «Полосатые сказки»
@@ -30,7 +30,7 @@ DESCRIPTION:Спектакль «Полосатые сказки»\n11:00
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-13-1100-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261013T110000
 DTEND;TZID=Europe/Moscow:20261013T120000
 SUMMARY:Репетиция «Муравьишка»
@@ -41,7 +41,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-14-1100-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261014T110000
 DTEND;TZID=Europe/Moscow:20261014T120000
 SUMMARY:Репетиция «Муравьишка»
@@ -52,7 +52,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-15-1100-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261015T110000
 DTEND;TZID=Europe/Moscow:20261015T120000
 SUMMARY:Репетиция «Муравьишка»
@@ -63,7 +63,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-16-1200-q79fq@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261016T120000
 DTEND;TZID=Europe/Moscow:20261016T150000
 SUMMARY:Репетиция «Оксюморон»
@@ -76,7 +76,7 @@ DESCRIPTION:Репетиция спектакля «Оксюморон»
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-17-1100-ij5ejw@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261017T110000
 DTEND;TZID=Europe/Moscow:20261017T120000
 SUMMARY:Спектакль «Краденое солнце»
@@ -87,7 +87,7 @@ DESCRIPTION:Спектакль «Краденое солнце»\nЛос
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-17-1300-ij5ejw@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261017T130000
 DTEND;TZID=Europe/Moscow:20261017T140000
 SUMMARY:Спектакль «Краденое солнце»
@@ -98,7 +98,7 @@ DESCRIPTION:Спектакль «Краденое солнце»\nЛос
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-17-1500-ij5ejw@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261017T150000
 DTEND;TZID=Europe/Moscow:20261017T160000
 SUMMARY:Спектакль «Краденое солнце»
@@ -109,7 +109,7 @@ DESCRIPTION:Спектакль «Краденое солнце»\nЛос
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-18-1100-b4bxfw@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261018T110000
 DTEND;TZID=Europe/Moscow:20261018T120000
 SUMMARY:Спектакль «Полосатые сказки»
@@ -120,7 +120,7 @@ DESCRIPTION:Спектакль «Полосатые сказки»\nМа
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-18-1500-b4bxfw@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261018T150000
 DTEND;TZID=Europe/Moscow:20261018T160000
 SUMMARY:Спектакль «Полосатые сказки»
@@ -131,7 +131,7 @@ DESCRIPTION:Спектакль «Полосатые сказки»\nМа
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-18-1700-b4bxfw@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261018T170000
 DTEND;TZID=Europe/Moscow:20261018T180000
 SUMMARY:Спектакль «Полосатые сказки»
@@ -142,7 +142,7 @@ DESCRIPTION:Спектакль «Полосатые сказки»\nМа
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-20-1530-q79fq@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261020T153000
 DTEND;TZID=Europe/Moscow:20261020T163000
 SUMMARY:Репетиция «Оксюморон»
@@ -153,7 +153,7 @@ DESCRIPTION:Репетиция спектакля «Оксюморон»
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-20-1630-q79fq@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261020T163000
 DTEND;TZID=Europe/Moscow:20261020T173000
 SUMMARY:Репетиция «Оксюморон»
@@ -163,7 +163,7 @@ DESCRIPTION:Репетиция спектакля «Оксюморон»
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-21-1200-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261021T120000
 DTEND;TZID=Europe/Moscow:20261021T130000
 SUMMARY:Репетиция «Муравьишка»
@@ -174,7 +174,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-22-1100-c33i7@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261022T110000
 DTEND;TZID=Europe/Moscow:20261022T120000
 SUMMARY:Спектакль «Заинька»
@@ -185,7 +185,7 @@ DESCRIPTION:Спектакль «Заинька»\nАндреев\, Гл
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-22-1600-q79fq@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261022T160000
 DTEND;TZID=Europe/Moscow:20261022T170000
 SUMMARY:Репетиция «Оксюморон»
@@ -198,7 +198,7 @@ DESCRIPTION:Репетиция спектакля «Оксюморон»
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-23-1100-1hjcxld@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261023T110000
 DTEND;TZID=Europe/Moscow:20261023T120000
 SUMMARY:Спектакль «Оксюморон»
@@ -211,7 +211,7 @@ DESCRIPTION:Спектакль «Оксюморон»\nТрунина\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-23-1900-1hjcxld@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261023T190000
 DTEND;TZID=Europe/Moscow:20261023T200000
 SUMMARY:Спектакль «Оксюморон»
@@ -224,7 +224,7 @@ DESCRIPTION:Спектакль «Оксюморон»\nТрунина\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-24-1100-1xfad3x@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261024T110000
 DTEND;TZID=Europe/Moscow:20261024T120000
 SUMMARY:Спектакль «Три поросенка»
@@ -235,7 +235,7 @@ DESCRIPTION:Спектакль «Три поросенка»\nАндре
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-24-1300-1xfad3x@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261024T130000
 DTEND;TZID=Europe/Moscow:20261024T140000
 SUMMARY:Спектакль «Три поросенка»
@@ -246,7 +246,7 @@ DESCRIPTION:Спектакль «Три поросенка»\nАндре
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-24-1500-1xfad3x@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261024T150000
 DTEND;TZID=Europe/Moscow:20261024T160000
 SUMMARY:Спектакль «Три поросенка»
@@ -257,7 +257,7 @@ DESCRIPTION:Спектакль «Три поросенка»\nАндре
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-27-1100-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261027T110000
 DTEND;TZID=Europe/Moscow:20261027T120000
 SUMMARY:Репетиция «Муравьишка»
@@ -268,7 +268,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-28-1100-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261028T110000
 DTEND;TZID=Europe/Moscow:20261028T120000
 SUMMARY:Репетиция «Муравьишка»
@@ -279,7 +279,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-29-1100-10amesw@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261029T110000
 DTEND;TZID=Europe/Moscow:20261029T130000
 SUMMARY:Репетиция «Агния Барто» · + сдача А.
@@ -292,7 +292,7 @@ DESCRIPTION:Репетиция спектакля «Агния Барто
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-29-1400-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261029T140000
 DTEND;TZID=Europe/Moscow:20261029T180000
 SUMMARY:Репетиция «Муравьишка»
@@ -303,7 +303,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-31-1100-152hmft@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261031T110000
 DTEND;TZID=Europe/Moscow:20261031T120000
 SUMMARY:Спектакль «Кот в сапогах»
@@ -314,7 +314,7 @@ DESCRIPTION:Спектакль «Кот в сапогах»\nАндрее
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-31-1300-152hmft@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261031T130000
 DTEND;TZID=Europe/Moscow:20261031T140000
 SUMMARY:Спектакль «Кот в сапогах»
@@ -325,7 +325,7 @@ DESCRIPTION:Спектакль «Кот в сапогах»\nАндрее
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-10-31-1500-152hmft@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261031T150000
 DTEND;TZID=Europe/Moscow:20261031T160000
 SUMMARY:Спектакль «Кот в сапогах»
@@ -336,7 +336,7 @@ DESCRIPTION:Спектакль «Кот в сапогах»\nАндрее
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-01-1300-yunp5@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261101T130000
 DTEND;TZID=Europe/Moscow:20261101T140000
 SUMMARY:Выезд «Краденое солнце» · Выезд спе
@@ -348,7 +348,7 @@ DESCRIPTION:Выезд спектакля «Краденое солнце
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-03-1100-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261103T110000
 DTEND;TZID=Europe/Moscow:20261103T120000
 SUMMARY:Репетиция «Муравьишка»
@@ -359,7 +359,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-05-1100-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261105T110000
 DTEND;TZID=Europe/Moscow:20261105T120000
 SUMMARY:Репетиция «Муравьишка»
@@ -370,7 +370,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-07-1100-1wvchkp@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261107T110000
 DTEND;TZID=Europe/Moscow:20261107T120000
 SUMMARY:Спектакль «Три поросёнка»
@@ -381,7 +381,7 @@ DESCRIPTION:Спектакль «Три поросёнка»\nАндре
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-07-1300-1wvchkp@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261107T130000
 DTEND;TZID=Europe/Moscow:20261107T140000
 SUMMARY:Спектакль «Три поросёнка»
@@ -392,7 +392,7 @@ DESCRIPTION:Спектакль «Три поросёнка»\nАндре
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-07-1500-1wvchkp@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261107T150000
 DTEND;TZID=Europe/Moscow:20261107T160000
 SUMMARY:Спектакль «Три поросёнка»
@@ -403,7 +403,7 @@ DESCRIPTION:Спектакль «Три поросёнка»\nАндре
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-08-1100-sbscg3@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261108T110000
 DTEND;TZID=Europe/Moscow:20261108T120000
 SUMMARY:Спектакль «Агния Барто и др»
@@ -414,7 +414,7 @@ DESCRIPTION:Спектакль «Агния Барто и др»\nЛос
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-08-1300-sbscg3@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261108T130000
 DTEND;TZID=Europe/Moscow:20261108T140000
 SUMMARY:Спектакль «Агния Барто и др»
@@ -425,7 +425,7 @@ DESCRIPTION:Спектакль «Агния Барто и др»\nЛос
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-08-1500-sbscg3@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261108T150000
 DTEND;TZID=Europe/Moscow:20261108T160000
 SUMMARY:Спектакль «Агния Барто и др»
@@ -436,7 +436,7 @@ DESCRIPTION:Спектакль «Агния Барто и др»\nЛос
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-10-1100-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261110T110000
 DTEND;TZID=Europe/Moscow:20261110T120000
 SUMMARY:Репетиция «Муравьишка»
@@ -447,7 +447,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-11-1100-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261111T110000
 DTEND;TZID=Europe/Moscow:20261111T120000
 SUMMARY:Репетиция «Муравьишка»
@@ -458,7 +458,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-12-1100-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261112T110000
 DTEND;TZID=Europe/Moscow:20261112T120000
 SUMMARY:Репетиция «Муравьишка»
@@ -469,7 +469,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-13-1400-1iw1c6b@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261113T140000
 DTEND;TZID=Europe/Moscow:20261113T150000
 SUMMARY:Репетиция «Морозко»
@@ -481,7 +481,7 @@ DESCRIPTION:Репетиция спектакля «Морозко»\nЗ
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-15-1100-ij5ejw@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261115T110000
 DTEND;TZID=Europe/Moscow:20261115T120000
 SUMMARY:Спектакль «Краденое солнце»
@@ -493,7 +493,7 @@ DESCRIPTION:Спектакль «Краденое солнце»\nАнд
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-15-1300-ij5ejw@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261115T130000
 DTEND;TZID=Europe/Moscow:20261115T140000
 SUMMARY:Спектакль «Краденое солнце»
@@ -505,7 +505,7 @@ DESCRIPTION:Спектакль «Краденое солнце»\nАнд
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-15-1500-ij5ejw@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261115T150000
 DTEND;TZID=Europe/Moscow:20261115T160000
 SUMMARY:Спектакль «Краденое солнце»
@@ -517,7 +517,7 @@ DESCRIPTION:Спектакль «Краденое солнце»\nАнд
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-16-1100-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261116T110000
 DTEND;TZID=Europe/Moscow:20261116T120000
 SUMMARY:Репетиция «Муравьишка»
@@ -527,7 +527,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-17-1100-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261117T110000
 DTEND;TZID=Europe/Moscow:20261117T120000
 SUMMARY:Репетиция «Муравьишка»
@@ -538,7 +538,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-18-1100-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261118T110000
 DTEND;TZID=Europe/Moscow:20261118T120000
 SUMMARY:Репетиция «Муравьишка»
@@ -549,7 +549,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-19-1100-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261119T110000
 DTEND;TZID=Europe/Moscow:20261119T120000
 SUMMARY:Репетиция «Муравьишка»
@@ -560,7 +560,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-20-1100-qik2fb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261120T110000
 DTEND;TZID=Europe/Moscow:20261120T120000
 SUMMARY:Репетиция «Муравьишка»
@@ -571,7 +571,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-20-1800-1rr4w3n@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261120T180000
 DTEND;TZID=Europe/Moscow:20261120T190000
 SUMMARY:Сдача «Муравьишка» · На зрителей сп
@@ -583,7 +583,7 @@ DESCRIPTION:Сдача на зрителей спектакля «Мур
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-21-1100-17gvvhs@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261121T110000
 DTEND;TZID=Europe/Moscow:20261121T120000
 SUMMARY:Спектакль «Муравьишка»
@@ -594,7 +594,7 @@ DESCRIPTION:Спектакль «Муравьишка»\nЧепиль\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-21-1300-17gvvhs@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261121T130000
 DTEND;TZID=Europe/Moscow:20261121T140000
 SUMMARY:Спектакль «Муравьишка»
@@ -605,7 +605,7 @@ DESCRIPTION:Спектакль «Муравьишка»\nЧепиль\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-21-1500-17gvvhs@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261121T150000
 DTEND;TZID=Europe/Moscow:20261121T160000
 SUMMARY:Спектакль «Муравьишка»
@@ -616,7 +616,7 @@ DESCRIPTION:Спектакль «Муравьишка»\nЧепиль\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-1300-1cb31bf@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261124T130000
 DTEND;TZID=Europe/Moscow:20261124T140000
 SUMMARY:Собрание
@@ -625,7 +625,7 @@ DESCRIPTION:Собрание
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-24-1400-1cnmw6k@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261124T140000
 DTEND;TZID=Europe/Moscow:20261124T150000
 SUMMARY:Ввод «Морозко»
@@ -636,7 +636,7 @@ DESCRIPTION:Ввод в спектакль «Морозко»\nВводя
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-27-1700-b4bxfw@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261127T170000
 DTEND;TZID=Europe/Moscow:20261127T180000
 SUMMARY:Спектакль «Полосатые сказки»
@@ -648,7 +648,7 @@ DESCRIPTION:Спектакль «Полосатые сказки»\n11:00
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-1100-152hmft@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261128T110000
 DTEND;TZID=Europe/Moscow:20261128T120000
 SUMMARY:Спектакль «Кот в сапогах»
@@ -659,7 +659,7 @@ DESCRIPTION:Спектакль «Кот в сапогах»\nБезнос
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-1300-152hmft@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261128T130000
 DTEND;TZID=Europe/Moscow:20261128T140000
 SUMMARY:Спектакль «Кот в сапогах»
@@ -670,7 +670,7 @@ DESCRIPTION:Спектакль «Кот в сапогах»\nБезнос
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-1500-152hmft@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261128T150000
 DTEND;TZID=Europe/Moscow:20261128T160000
 SUMMARY:Спектакль «Кот в сапогах»
@@ -681,7 +681,7 @@ DESCRIPTION:Спектакль «Кот в сапогах»\nБезнос
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-28-1600-k5jmqb@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261128T160000
 DTEND;TZID=Europe/Moscow:20261128T170000
 SUMMARY:Репетиция кот в сапогах
@@ -691,7 +691,7 @@ DESCRIPTION:Репетиция кот в сапогах\nБезносик
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-1100-1wvchkp@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261129T110000
 DTEND;TZID=Europe/Moscow:20261129T120000
 SUMMARY:Спектакль «Три поросёнка»
@@ -702,7 +702,7 @@ DESCRIPTION:Спектакль «Три поросёнка»\nЛоску
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-1300-1wvchkp@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261129T130000
 DTEND;TZID=Europe/Moscow:20261129T140000
 SUMMARY:Спектакль «Три поросёнка»
@@ -713,7 +713,7 @@ DESCRIPTION:Спектакль «Три поросёнка»\nЛоску
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-11-29-1500-1wvchkp@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261129T150000
 DTEND;TZID=Europe/Moscow:20261129T160000
 SUMMARY:Спектакль «Три поросёнка»
@@ -724,7 +724,7 @@ DESCRIPTION:Спектакль «Три поросёнка»\nЛоску
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-02-1200-l330xn@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261202T120000
 DTEND;TZID=Europe/Moscow:20261202T130000
 SUMMARY:Ввод «Как Снеговик за ёлкой ходил»
@@ -736,7 +736,7 @@ DESCRIPTION:Ввод в спектакль «Как Снеговик за
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-03-1700-9rwos5@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261203T170000
 DTEND;TZID=Europe/Moscow:20261203T180000
 SUMMARY:Спектакль «Кто оставил здесь следы?
@@ -749,7 +749,7 @@ DESCRIPTION:Спектакль «Кто оставил здесь сле
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-04-1300-1sorv9r@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261204T130000
 DTEND;TZID=Europe/Moscow:20261204T140000
 SUMMARY:Репетиция мастер-класса на выезде в
@@ -762,7 +762,7 @@ DESCRIPTION:Репетиция мастер-класса на выезд
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-1140-1epnuei@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261205T114000
 DTEND;TZID=Europe/Moscow:20261205T124000
 SUMMARY:Выезд «КОТ В САПОГАХ» · Выезд спект
@@ -776,7 +776,7 @@ DESCRIPTION:ВЫЕЗД СПЕКТАКЛЯ «КОТ В САПОГАХ» В
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-05-1900-124bcwa@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261205T190000
 DTEND;TZID=Europe/Moscow:20261205T200000
 SUMMARY:Репетиция «Муравьишка» · С режиссе
@@ -788,7 +788,7 @@ DESCRIPTION:Репетиция спектакля «Муравьишка
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-1100-17gvvhs@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261206T110000
 DTEND;TZID=Europe/Moscow:20261206T120000
 SUMMARY:Спектакль «Муравьишка»
@@ -798,7 +798,7 @@ DESCRIPTION:Спектакль «Муравьишка»\nАндреев\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-1300-17gvvhs@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261206T130000
 DTEND;TZID=Europe/Moscow:20261206T140000
 SUMMARY:Спектакль «Муравьишка»
@@ -808,7 +808,7 @@ DESCRIPTION:Спектакль «Муравьишка»\nАндреев\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-06-1500-17gvvhs@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261206T150000
 DTEND;TZID=Europe/Moscow:20261206T160000
 SUMMARY:Спектакль «Муравьишка»
@@ -817,132 +817,8 @@ DESCRIPTION:Спектакль «Муравьишка»\nАндреев\,
   Чепиль\, Сигитова\nЗвук/свет: Звук\, свет
 END:VEVENT
 BEGIN:VEVENT
-UID:2026-12-15-1100-1hjcxld@raspisanie
-DTSTAMP:20261208T140200Z
-DTSTART;TZID=Europe/Moscow:20261215T110000
-DTEND;TZID=Europe/Moscow:20261215T120000
-SUMMARY:Спектакль «Оксюморон»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Оксюморон»\nСигитова\,
-  Баранов\, Безносиков\, Беканова\, Заяшни
- ков\, Миронова\, Андреев\, Мартюшева\, Нос
- ов\,\nРазуваева\, Трунина\, Шаймиев\nЗвук/
- свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-16-1100-45s737@raspisanie
-DTSTAMP:20261208T140200Z
-DTSTART;TZID=Europe/Moscow:20261216T110000
-DTEND;TZID=Europe/Moscow:20261216T120000
-SUMMARY:Спектакль «Как Снеговик за ёлкой хо
- дил»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
- ходил»\nАндреев\, Чирочкина\, Безносиков
- \, Шаймиев\, Мартюшева\, Разуваева\nЗвук/с
- вет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-22-1100-xqdzdv@raspisanie
-DTSTAMP:20261208T140200Z
-DTSTART;TZID=Europe/Moscow:20261222T110000
-DTEND;TZID=Europe/Moscow:20261222T120000
-SUMMARY:Выезд «Морозко» · Выезд спектакля в
-  школу 386
-LOCATION:Школа 386
-DESCRIPTION:ВЫЕЗД спектакля «Морозко» в школ
- у 386\nЧирочкина\, Мартюшева\, Андреев\nЗву
- к/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-22-1300-xqdzdv@raspisanie
-DTSTAMP:20261208T140200Z
-DTSTART;TZID=Europe/Moscow:20261222T130000
-DTEND;TZID=Europe/Moscow:20261222T140000
-SUMMARY:Выезд «Морозко» · Выезд спектакля в
-  школу 386
-LOCATION:Школа 386
-DESCRIPTION:ВЫЕЗД спектакля «Морозко» в школ
- у 386\nЧирочкина\, Мартюшева\, Андреев\nЗву
- к/свет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-25-1200-y6lud0@raspisanie
-DTSTAMP:20261208T140200Z
-DTSTART;TZID=Europe/Moscow:20261225T120000
-DTEND;TZID=Europe/Moscow:20261225T130000
-SUMMARY:Спектакль «Морозко»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Морозко»\nЧирочкина\, 
- Мартюшева Андреев\nЗвук/свет: Звук\, све
- т
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-25-1700-y6lud0@raspisanie
-DTSTAMP:20261208T140200Z
-DTSTART;TZID=Europe/Moscow:20261225T170000
-DTEND;TZID=Europe/Moscow:20261225T180000
-SUMMARY:Спектакль «Морозко»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Морозко»\nЧирочкина\, 
- Мартюшева Андреев\nЗвук/свет: Звук\, све
- т
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-1100-45s737@raspisanie
-DTSTAMP:20261208T140200Z
-DTSTART;TZID=Europe/Moscow:20261227T110000
-DTEND;TZID=Europe/Moscow:20261227T120000
-SUMMARY:Спектакль «Как Снеговик за ёлкой хо
- дил»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
- ходил»\nАндреев\, Лоскутова\, Безносиков
- \, Шаймиев\, Мартюшева\, Сигитова\nЗвук/св
- ет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-1300-45s737@raspisanie
-DTSTAMP:20261208T140200Z
-DTSTART;TZID=Europe/Moscow:20261227T130000
-DTEND;TZID=Europe/Moscow:20261227T140000
-SUMMARY:Спектакль «Как Снеговик за ёлкой хо
- дил»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
- ходил»\nАндреев\, Лоскутова\, Безносиков
- \, Шаймиев\, Мартюшева\, Сигитова\nЗвук/св
- ет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-1500-45s737@raspisanie
-DTSTAMP:20261208T140200Z
-DTSTART;TZID=Europe/Moscow:20261227T150000
-DTEND;TZID=Europe/Moscow:20261227T160000
-SUMMARY:Спектакль «Как Снеговик за ёлкой хо
- дил»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
- ходил»\nАндреев\, Лоскутова\, Безносиков
- \, Шаймиев\, Мартюшева\, Сигитова\nЗвук/св
- ет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
-UID:2026-12-27-1700-45s737@raspisanie
-DTSTAMP:20261208T140200Z
-DTSTART;TZID=Europe/Moscow:20261227T170000
-DTEND;TZID=Europe/Moscow:20261227T180000
-SUMMARY:Спектакль «Как Снеговик за ёлкой хо
- дил»
-LOCATION:Новая сцена
-DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
- ходил»\nАндреев\, Лоскутова\, Безносиков
- \, Шаймиев\, Мартюшева\, Сигитова\nЗвук/св
- ет: Звук\, свет
-END:VEVENT
-BEGIN:VEVENT
 UID:2026-12-08-1200-1iw1c6b@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261208T120000
 DTEND;TZID=Europe/Moscow:20261208T130000
 SUMMARY:Репетиция «Морозко»
@@ -953,7 +829,7 @@ DESCRIPTION:Репетиция спектакля «Морозко»\nМ
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-1100-y6lud0@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261212T110000
 DTEND;TZID=Europe/Moscow:20261212T120000
 SUMMARY:Спектакль «Морозко»
@@ -964,7 +840,7 @@ DESCRIPTION:Спектакль «Морозко»\nМартюшева\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-1300-y6lud0@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261212T130000
 DTEND;TZID=Europe/Moscow:20261212T140000
 SUMMARY:Спектакль «Морозко»
@@ -975,7 +851,7 @@ DESCRIPTION:Спектакль «Морозко»\nМартюшева\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-12-1500-y6lud0@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261212T150000
 DTEND;TZID=Europe/Moscow:20261212T160000
 SUMMARY:Спектакль «Морозко»
@@ -986,7 +862,7 @@ DESCRIPTION:Спектакль «Морозко»\nМартюшева\,
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-1100-45s737@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261213T110000
 DTEND;TZID=Europe/Moscow:20261213T120000
 SUMMARY:Спектакль «Как Снеговик за ёлкой хо
@@ -999,7 +875,7 @@ DESCRIPTION:Спектакль «Как Снеговик за ёлкой
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-1300-45s737@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261213T130000
 DTEND;TZID=Europe/Moscow:20261213T140000
 SUMMARY:Спектакль «Как Снеговик за ёлкой хо
@@ -1012,7 +888,7 @@ DESCRIPTION:Спектакль «Как Снеговик за ёлкой
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-12-13-1500-45s737@raspisanie
-DTSTAMP:20261208T140200Z
+DTSTAMP:20261208T140600Z
 DTSTART;TZID=Europe/Moscow:20261213T150000
 DTEND;TZID=Europe/Moscow:20261213T160000
 SUMMARY:Спектакль «Как Снеговик за ёлкой хо
@@ -1020,6 +896,130 @@ SUMMARY:Спектакль «Как Снеговик за ёлкой хо
 LOCATION:Новая сцена
 DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
  ходил»\nАндреев\, Лоскутова\, Безносиков
+ \, Шаймиев\, Мартюшева\, Разуваева\nЗвук/с
+ вет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-1100-xqdzdv@raspisanie
+DTSTAMP:20261208T140600Z
+DTSTART;TZID=Europe/Moscow:20261222T110000
+DTEND;TZID=Europe/Moscow:20261222T120000
+SUMMARY:Выезд «Морозко» · Выезд спектакля в
+  школу 386
+LOCATION:Школа 386
+DESCRIPTION:ВЫЕЗД спектакля «Морозко» в школ
+ у 386\nЧирочкина\, Мартюшева\, Андреев\nЗву
+ к/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-22-1300-xqdzdv@raspisanie
+DTSTAMP:20261208T140600Z
+DTSTART;TZID=Europe/Moscow:20261222T130000
+DTEND;TZID=Europe/Moscow:20261222T140000
+SUMMARY:Выезд «Морозко» · Выезд спектакля в
+  школу 386
+LOCATION:Школа 386
+DESCRIPTION:ВЫЕЗД спектакля «Морозко» в школ
+ у 386\nЧирочкина\, Мартюшева\, Андреев\nЗву
+ к/свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-1200-y6lud0@raspisanie
+DTSTAMP:20261208T140600Z
+DTSTART;TZID=Europe/Moscow:20261225T120000
+DTEND;TZID=Europe/Moscow:20261225T130000
+SUMMARY:Спектакль «Морозко»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Морозко»\nЧирочкина\, 
+ Мартюшева Андреев\nЗвук/свет: Звук\, све
+ т
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-25-1700-y6lud0@raspisanie
+DTSTAMP:20261208T140600Z
+DTSTART;TZID=Europe/Moscow:20261225T170000
+DTEND;TZID=Europe/Moscow:20261225T180000
+SUMMARY:Спектакль «Морозко»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Морозко»\nЧирочкина\, 
+ Мартюшева Андреев\nЗвук/свет: Звук\, све
+ т
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-1100-45s737@raspisanie
+DTSTAMP:20261208T140600Z
+DTSTART;TZID=Europe/Moscow:20261227T110000
+DTEND;TZID=Europe/Moscow:20261227T120000
+SUMMARY:Спектакль «Как Снеговик за ёлкой хо
+ дил»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
+ ходил»\nАндреев\, Лоскутова\, Безносиков
+ \, Шаймиев\, Мартюшева\, Сигитова\nЗвук/св
+ ет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-1300-45s737@raspisanie
+DTSTAMP:20261208T140600Z
+DTSTART;TZID=Europe/Moscow:20261227T130000
+DTEND;TZID=Europe/Moscow:20261227T140000
+SUMMARY:Спектакль «Как Снеговик за ёлкой хо
+ дил»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
+ ходил»\nАндреев\, Лоскутова\, Безносиков
+ \, Шаймиев\, Мартюшева\, Сигитова\nЗвук/св
+ ет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-1500-45s737@raspisanie
+DTSTAMP:20261208T140600Z
+DTSTART;TZID=Europe/Moscow:20261227T150000
+DTEND;TZID=Europe/Moscow:20261227T160000
+SUMMARY:Спектакль «Как Снеговик за ёлкой хо
+ дил»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
+ ходил»\nАндреев\, Лоскутова\, Безносиков
+ \, Шаймиев\, Мартюшева\, Сигитова\nЗвук/св
+ ет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-27-1700-45s737@raspisanie
+DTSTAMP:20261208T140600Z
+DTSTART;TZID=Europe/Moscow:20261227T170000
+DTEND;TZID=Europe/Moscow:20261227T180000
+SUMMARY:Спектакль «Как Снеговик за ёлкой хо
+ дил»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
+ ходил»\nАндреев\, Лоскутова\, Безносиков
+ \, Шаймиев\, Мартюшева\, Сигитова\nЗвук/св
+ ет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-15-1100-1hjcxld@raspisanie
+DTSTAMP:20261208T140600Z
+DTSTART;TZID=Europe/Moscow:20261215T110000
+DTEND;TZID=Europe/Moscow:20261215T120000
+SUMMARY:Спектакль «Оксюморон»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Оксюморон»\nСигитова\,
+  Баранов\, Безносиков\, Беканова\, Заяшни
+ ков\, Миронова\, Андреев\, Мартюшева\, Нос
+ ов\,\nРазуваева\, Трунина\, Шаймиев\nЗвук/
+ свет: Звук\, свет
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-12-16-1100-45s737@raspisanie
+DTSTAMP:20261208T140600Z
+DTSTART;TZID=Europe/Moscow:20261216T110000
+DTEND;TZID=Europe/Moscow:20261216T120000
+SUMMARY:Спектакль «Как Снеговик за ёлкой хо
+ дил»
+LOCATION:Новая сцена
+DESCRIPTION:Спектакль «Как Снеговик за ёлкой 
+ ходил»\nАндреев\, Чирочкина\, Безносиков
  \, Шаймиев\, Мартюшева\, Разуваева\nЗвук/с
  вет: Звук\, свет
 END:VEVENT
