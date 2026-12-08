@@ -595,7 +595,7 @@ export function monthlyTotals(weeks, name, month) {
         }
         if (flags.interlude) for (const time of accountingTimes(ev, p)) {
           const id = [ev.date, time, accountingText(prettyTitle(ev.title).heading), accountingText(ev.place)].join('|');
-          const fixedFee = num === 12 && !p.role && flags.interludeType === 'interactive'
+          const fixedFee = (num === 12 || num === 1) && !p.role && flags.interludeType === 'interactive'
             && isOldStage(ev.place) ? 1500 : 0;
           const rate = fixedFee ? null : interludeRate(flags.interludeType, p.role);
           const old = interludes.get(id);

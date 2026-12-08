@@ -145,4 +145,32 @@ const introNoDash = buildEvent({
 });
 const bekIntro = monthlyTotals([week([introNoDash])], 'Беканова', '2026-12');
 assert.deepEqual(bekIntro.confirmed.introDays, { mentor: 1, newcomer: 0, actor: 0 });
-console.log('PASS: stage-based interactive/interlude/baby rules, stale cache normalization, school interactive on old stage, and dashless intro role');
+
+// January follows the exact same rules: named characters get program %, unnamed participants on Старая сцена get 1500 ₽.
+const janOld = expandInterludes(buildEvent({
+  id: 'jan2-old', date: '2027-01-02', timeText: '11:00 13:00',
+  title: 'Спектакль «Умка» + НГ интерактив', place: 'Старая сцена',
+  lines: ['Галустянц, Разуваева', 'Дед Мороз – Лоскутов; Снегурочка – Глазецкая; Носов, Мартюшева'],
+}));
+const janWeek = { id: '2027-01-02', start: '2027-01-02', end: '2027-01-10', events: janOld };
+const nosovJan = calculateSalary(monthlyTotals([janWeek], 'Носов', '2027-01'), 50000);
+assert.equal(nosovJan.interludeFixedCount, 2);
+assert.equal(nosovJan.interludeFixedPay, 3000);
+assert.equal(nosovJan.bonusPercent, 0);
+const martJan = calculateSalary(monthlyTotals([janWeek], 'Мартюшева', '2027-01'), 50000);
+assert.equal(martJan.interludeFixedCount, 2);
+assert.equal(martJan.interludeFixedPay, 3000);
+const loskJan = calculateSalary(monthlyTotals([janWeek], 'Лоскутов', '2027-01'), 50000);
+assert.equal(loskJan.interludeFixedPay, 0);
+assert.equal(loskJan.lines.find((l) => l.key === 'interludeInteractive').percent, 10);
+const janSchool = buildEvent({
+  id: 'jan-sch', date: '2027-01-05', timeText: '11:00',
+  title: 'Школьная интермедия «Снегурочка»', place: 'Новая сцена',
+  lines: ['Дед Мороз – Лоскутов; Снегурочка – Беканова; Коза – Трунина; Лошадка – Мартюшева'],
+});
+for (const name of ['Лоскутов', 'Беканова', 'Трунина', 'Мартюшева']) {
+  const c = calculateSalary(monthlyTotals([{ ...janWeek, events: [janSchool] }], name, '2027-01'), 50000);
+  assert.equal(c.lines.find((l) => l.key === 'interludeSchool').percent, 7);
+  assert.equal(c.interludeFixedPay, 0);
+}
+console.log('PASS: stage-based interactive/interlude/baby rules, stale cache normalization, January 1500 ₽ participant fee, and dashless intro role');
