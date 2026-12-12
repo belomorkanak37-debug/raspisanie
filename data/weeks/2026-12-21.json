@@ -589,12 +589,138 @@
   {
    "id": "e10",
    "date": "2026-12-24",
-   "timeText": "12:00 – 15:30",
+   "timeText": "11:00",
    "times": [
-    "12:00"
+    "11:00"
+   ],
+   "range": null,
+   "timeUncertain": false,
+   "title": "Спектакль «Первый снег малыша»",
+   "kind": "show",
+   "place": "Новая сцена",
+   "tech": "Звук, свет",
+   "lines": [
+    "Баранов, Носов, Трунина"
+   ],
+   "people": [
+    {
+     "name": "Баранов",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Носов",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Трунина",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    }
+   ],
+   "scope": "people",
+   "accounting": {
+    "showWeight": 1,
+    "baby": true,
+    "halfFor": [],
+    "away": false,
+    "studio": false,
+    "interlude": false,
+    "interludeType": null,
+    "intro": false
+   }
+  },
+  {
+   "id": "e11",
+   "date": "2026-12-24",
+   "timeText": "11:00",
+   "times": [
+    "11:00"
+   ],
+   "range": null,
+   "timeUncertain": false,
+   "title": "Бэби-интермедия «Первый снег малыша»",
+   "kind": "interlude",
+   "place": "Новая сцена",
+   "tech": "Звук, свет",
+   "lines": [
+    "11:00 — Дед Мороз – Безносиков; Снегурочка – Миронова; Сова - Трунина"
+   ],
+   "people": [
+    {
+     "name": "Безносиков",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": "дед мороз",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Миронова",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": "снегурочка",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Трунина",
+     "times": [
+      "11:00"
+     ],
+     "from": null,
+     "role": "сова",
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    }
+   ],
+   "scope": "people",
+   "accounting": {
+    "showWeight": 0,
+    "baby": false,
+    "halfFor": [],
+    "away": false,
+    "studio": false,
+    "interlude": true,
+    "interludeType": "baby",
+    "intro": false
+   }
+  },
+  {
+   "id": "e12",
+   "date": "2026-12-24",
+   "timeText": "13:00 – 15:30",
+   "times": [
+    "13:00"
    ],
    "range": {
-    "from": "12:00",
+    "from": "13:00",
     "to": "15:30"
    },
    "timeUncertain": false,
@@ -647,7 +773,7 @@
    }
   },
   {
-   "id": "e11",
+   "id": "e13",
    "date": "2026-12-24",
    "timeText": "17:00",
    "times": [
@@ -721,7 +847,7 @@
    }
   },
   {
-   "id": "e12",
+   "id": "e14",
    "date": "2026-12-24",
    "timeText": "17:00",
    "times": [
@@ -795,7 +921,7 @@
    }
   },
   {
-   "id": "e13",
+   "id": "e15",
    "date": "2026-12-24",
    "timeText": "17:00",
    "times": [
@@ -891,7 +1017,7 @@
    }
   },
   {
-   "id": "e14",
+   "id": "e16",
    "date": "2026-12-24",
    "timeText": "17:00",
    "times": [
@@ -943,7 +1069,7 @@
    }
   },
   {
-   "id": "e15",
+   "id": "e17",
    "date": "2026-12-25",
    "timeText": "12:00",
    "times": [
@@ -1006,7 +1132,7 @@
    }
   },
   {
-   "id": "e16",
+   "id": "e18",
    "date": "2026-12-25",
    "timeText": "12:00",
    "times": [
@@ -1069,7 +1195,7 @@
    }
   },
   {
-   "id": "e17",
+   "id": "e19",
    "date": "2026-12-25",
    "timeText": "17:00",
    "times": [
@@ -1132,7 +1258,7 @@
    }
   },
   {
-   "id": "e18",
+   "id": "e20",
    "date": "2026-12-25",
    "timeText": "17:00",
    "times": [
@@ -1184,7 +1310,7 @@
    }
   },
   {
-   "id": "e19",
+   "id": "e21",
    "date": "2026-12-25",
    "timeText": "17:00",
    "times": [
@@ -1269,7 +1395,7 @@
    }
   },
   {
-   "id": "e20",
+   "id": "e22",
    "date": "2026-12-25",
    "timeText": "17:00",
    "times": [
@@ -1343,18 +1469,16 @@
    }
   },
   {
-   "id": "e21",
+   "id": "e23",
    "date": "2026-12-26",
-   "timeText": "11:00 13:00 15:00 17:00",
+   "timeText": "11:00 13:00",
    "times": [
     "11:00",
-    "13:00",
-    "15:00",
-    "17:00"
+    "13:00"
    ],
    "range": null,
    "timeUncertain": false,
-   "title": "Спектакль «Солнышко и снежные человечки»",
+   "title": "Спектакль «Солнышко и снежные человечки» + НГ интерактив",
    "kind": "show",
    "place": "Старая сцена",
    "tech": "Звук, свет",
@@ -1364,12 +1488,7 @@
    "people": [
     {
      "name": "Носов",
-     "times": [
-      "11:00",
-      "13:00",
-      "15:00",
-      "17:00"
-     ],
+     "times": null,
      "from": null,
      "role": null,
      "uncertain": false,
@@ -1378,12 +1497,7 @@
     },
     {
      "name": "Разуваева",
-     "times": [
-      "11:00",
-      "13:00",
-      "15:00",
-      "17:00"
-     ],
+     "times": null,
      "from": null,
      "role": null,
      "uncertain": false,
@@ -1392,12 +1506,7 @@
     },
     {
      "name": "Кожев",
-     "times": [
-      "11:00",
-      "13:00",
-      "15:00",
-      "17:00"
-     ],
+     "times": null,
      "from": null,
      "role": null,
      "uncertain": false,
@@ -1406,12 +1515,7 @@
     },
     {
      "name": "Лоскутова",
-     "times": [
-      "11:00",
-      "13:00",
-      "15:00",
-      "17:00"
-     ],
+     "times": null,
      "from": null,
      "role": null,
      "uncertain": false,
@@ -1432,106 +1536,7 @@
    }
   },
   {
-   "id": "e22",
-   "date": "2026-12-26",
-   "timeText": "11:00 13:00 15:00 17:00",
-   "times": [
-    "11:00",
-    "13:00",
-    "15:00",
-    "17:00"
-   ],
-   "range": null,
-   "timeUncertain": false,
-   "title": "Интерактив «Солнышко и снежные человечки»",
-   "kind": "interlude",
-   "place": "Старая сцена",
-   "tech": "Звук, свет",
-   "lines": [
-    "11:00, 13:00, 15:00, 17:00 — Дед Мороз – Лоскутов; Снегурочка – Глазецкая (11:00) Беканова (13:00, 15:00, 17:00); Чепель, Трунина"
-   ],
-   "people": [
-    {
-     "name": "Лоскутов",
-     "times": [
-      "11:00",
-      "13:00",
-      "15:00",
-      "17:00"
-     ],
-     "from": null,
-     "role": "дед мороз",
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
-     "name": "Глазецкая",
-     "times": [
-      "11:00"
-     ],
-     "from": null,
-     "role": "снегурочка",
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
-     "name": "Беканова",
-     "times": [
-      "13:00",
-      "15:00",
-      "17:00"
-     ],
-     "from": null,
-     "role": "снегурочка",
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
-     "name": "Чепель",
-     "times": [
-      "11:00",
-      "13:00",
-      "15:00",
-      "17:00"
-     ],
-     "from": null,
-     "role": null,
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
-     "name": "Трунина",
-     "times": [
-      "11:00",
-      "13:00",
-      "15:00",
-      "17:00"
-     ],
-     "from": null,
-     "role": null,
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    }
-   ],
-   "scope": "people",
-   "accounting": {
-    "showWeight": 0,
-    "baby": false,
-    "halfFor": [],
-    "away": false,
-    "studio": false,
-    "interlude": true,
-    "interludeType": "interactive",
-    "intro": false
-   }
-  },
-  {
-   "id": "e23",
+   "id": "e24",
    "date": "2026-12-26",
    "timeText": "11:00 13:00 15:00 17:00",
    "times": [
@@ -1620,7 +1625,7 @@
    }
   },
   {
-   "id": "e24",
+   "id": "e25",
    "date": "2026-12-26",
    "timeText": "11:00 13:00 15:00 17:00",
    "times": [
@@ -1691,7 +1696,7 @@
    }
   },
   {
-   "id": "e25",
+   "id": "e26",
    "date": "2026-12-26",
    "timeText": "Начало в 12:00",
    "times": [
@@ -1748,7 +1753,47 @@
    }
   },
   {
-   "id": "e26",
+   "id": "e27",
+   "date": "2026-12-26",
+   "timeText": "15:00 17:00",
+   "times": [
+    "15:00",
+    "17:00"
+   ],
+   "range": null,
+   "timeUncertain": false,
+   "title": "Дед Мороз – Лоскутов; Снегурочка – Глазецкая (11:00) Беканова (13:00, 15:00, 17:00); Чепель,",
+   "kind": "other",
+   "place": "",
+   "tech": "",
+   "lines": [
+    "Трунина"
+   ],
+   "people": [
+    {
+     "name": "Трунина",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    }
+   ],
+   "scope": "people",
+   "accounting": {
+    "showWeight": 0,
+    "baby": false,
+    "halfFor": [],
+    "away": false,
+    "studio": false,
+    "interlude": false,
+    "interludeType": null,
+    "intro": false
+   }
+  },
+  {
+   "id": "e28",
    "date": "2026-12-27",
    "timeText": "11:00 13:00 15:00 17:00",
    "times": [
@@ -1865,7 +1910,7 @@
    }
   },
   {
-   "id": "e27",
+   "id": "e29",
    "date": "2026-12-27",
    "timeText": "11:00 13:00 15:00 17:00",
    "times": [
@@ -1954,7 +1999,7 @@
    }
   },
   {
-   "id": "e28",
+   "id": "e30",
    "date": "2026-12-27",
    "timeText": "11:00 13:00 15:00 17:00",
    "times": [
@@ -2071,7 +2116,7 @@
    }
   },
   {
-   "id": "e29",
+   "id": "e31",
    "date": "2026-12-27",
    "timeText": "11:00 13:00 15:00 17:00",
    "times": [
@@ -2142,7 +2187,7 @@
    }
   },
   {
-   "id": "e30",
+   "id": "e32",
    "date": "2026-12-27",
    "timeText": "в 13:00",
    "times": [
@@ -2199,12 +2244,12 @@
    }
   }
  ],
- "version": 8,
- "updatedAt": "2026-12-07T10:47:04.078Z",
+ "version": 9,
+ "updatedAt": "2026-12-12T16:18:07.663Z",
  "pdf": "data/pdf/2026-12-21.pdf",
  "previous": {
-  "version": 7,
-  "updatedAt": "2026-12-04T19:48:52.958Z",
+  "version": 8,
+  "updatedAt": "2026-12-07T10:47:04.078Z",
   "events": [
    {
     "id": "e1",
@@ -4067,7 +4112,7 @@
     ],
     "range": null,
     "timeUncertain": false,
-    "title": "Обычная интермедия «Серебряное копытце»",
+    "title": "Интерактив «Серебряное копытце»",
     "kind": "interlude",
     "place": "Старая сцена",
     "tech": "Звук, свет",
@@ -4140,7 +4185,7 @@
      "away": false,
      "studio": false,
      "interlude": true,
-     "interludeType": "regular",
+     "interludeType": "interactive",
      "intro": false
     }
    },
