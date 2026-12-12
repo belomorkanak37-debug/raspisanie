@@ -273,63 +273,6 @@
    ],
    "range": null,
    "timeUncertain": false,
-   "title": "Репетиция спектакля «Петрушка»",
-   "kind": "rehearsal",
-   "place": "Новая сцена - фойе",
-   "tech": "",
-   "lines": [
-    "Трунина, Чепиль, Радыгин"
-   ],
-   "people": [
-    {
-     "name": "Трунина",
-     "times": null,
-     "from": null,
-     "role": null,
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
-     "name": "Чепиль",
-     "times": null,
-     "from": null,
-     "role": null,
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    },
-    {
-     "name": "Радыгин",
-     "times": null,
-     "from": null,
-     "role": null,
-     "uncertain": false,
-     "alts": [],
-     "note": null
-    }
-   ],
-   "scope": "people",
-   "accounting": {
-    "showWeight": 0,
-    "baby": false,
-    "halfFor": [],
-    "away": false,
-    "studio": false,
-    "interlude": false,
-    "interludeType": null,
-    "intro": false
-   }
-  },
-  {
-   "id": "e5",
-   "date": "2026-12-15",
-   "timeText": "15:00",
-   "times": [
-    "15:00"
-   ],
-   "range": null,
-   "timeUncertain": false,
    "title": "Репетиция спектакля «Звёздочка»",
    "kind": "rehearsal",
    "place": "Новая сцена",
@@ -376,6 +319,63 @@
     },
     {
      "name": "Лоскутова",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    }
+   ],
+   "scope": "people",
+   "accounting": {
+    "showWeight": 0,
+    "baby": false,
+    "halfFor": [],
+    "away": false,
+    "studio": false,
+    "interlude": false,
+    "interludeType": null,
+    "intro": false
+   }
+  },
+  {
+   "id": "e5",
+   "date": "2026-12-15",
+   "timeText": "16:00",
+   "times": [
+    "16:00"
+   ],
+   "range": null,
+   "timeUncertain": false,
+   "title": "Репетиция спектакля «Петрушка»",
+   "kind": "rehearsal",
+   "place": "Новая сцена - фойе",
+   "tech": "",
+   "lines": [
+    "Трунина, Чепиль, Радыгин"
+   ],
+   "people": [
+    {
+     "name": "Трунина",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Чепиль",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Радыгин",
      "times": null,
      "from": null,
      "role": null,
@@ -493,8 +493,47 @@
    "kind": "rehearsal",
    "place": "Новая сцена - фойе",
    "tech": "Звук",
-   "lines": [],
-   "people": [],
+   "lines": [
+    "Глазецкая,Безносиков,Лоскутов,Лоскутова"
+   ],
+   "people": [
+    {
+     "name": "Глазецкая",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Безносиков",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Лоскутов",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Лоскутова",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    }
+   ],
    "scope": "people",
    "accounting": {
     "showWeight": 0,
@@ -1006,8 +1045,38 @@
    "kind": "rehearsal",
    "place": "Новая сцена - фойе",
    "tech": "Звук",
-   "lines": [],
-   "people": [],
+   "lines": [
+    "Глазецкая,Лоскутов,Безносиков"
+   ],
+   "people": [
+    {
+     "name": "Глазецкая",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Лоскутов",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Безносиков",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    }
+   ],
    "scope": "people",
    "accounting": {
     "showWeight": 0,
@@ -1229,8 +1298,29 @@
    "kind": "rehearsal",
    "place": "Старая сцена",
    "tech": "Звук",
-   "lines": [],
-   "people": [],
+   "lines": [
+    "Глазецкая,Кожев"
+   ],
+   "people": [
+    {
+     "name": "Глазецкая",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    },
+    {
+     "name": "Кожев",
+     "times": null,
+     "from": null,
+     "role": null,
+     "uncertain": false,
+     "alts": [],
+     "note": null
+    }
+   ],
    "scope": "people",
    "accounting": {
     "showWeight": 0,
@@ -2347,12 +2437,12 @@
    }
   }
  ],
- "version": 10,
- "updatedAt": "2026-12-08T14:06:14.604Z",
+ "version": 11,
+ "updatedAt": "2026-12-12T14:18:56.213Z",
  "pdf": "data/pdf/2026-12-14.pdf",
  "previous": {
-  "version": 9,
-  "updatedAt": "2026-12-07T10:47:04.074Z",
+  "version": 10,
+  "updatedAt": "2026-12-08T14:06:14.604Z",
   "events": [
    {
     "id": "e1",
@@ -2612,6 +2702,63 @@
     ],
     "range": null,
     "timeUncertain": false,
+    "title": "Репетиция спектакля «Петрушка»",
+    "kind": "rehearsal",
+    "place": "Новая сцена - фойе",
+    "tech": "",
+    "lines": [
+     "Трунина, Чепиль, Радыгин"
+    ],
+    "people": [
+     {
+      "name": "Трунина",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Чепиль",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Радыгин",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     }
+    ],
+    "scope": "people",
+    "accounting": {
+     "showWeight": 0,
+     "baby": false,
+     "halfFor": [],
+     "away": false,
+     "studio": false,
+     "interlude": false,
+     "interludeType": null,
+     "intro": false
+    }
+   },
+   {
+    "id": "e5",
+    "date": "2026-12-15",
+    "timeText": "15:00",
+    "times": [
+     "15:00"
+    ],
+    "range": null,
+    "timeUncertain": false,
     "title": "Репетиция спектакля «Звёздочка»",
     "kind": "rehearsal",
     "place": "Новая сцена",
@@ -2679,7 +2826,7 @@
     }
    },
    {
-    "id": "e5",
+    "id": "e6",
     "date": "2026-12-16",
     "timeText": "11:00",
     "times": [
@@ -2763,53 +2910,20 @@
     }
    },
    {
-    "id": "e6",
+    "id": "e7",
     "date": "2026-12-16",
-    "timeText": "12:30 – 15:00",
+    "timeText": "12:30",
     "times": [
      "12:30"
     ],
-    "range": {
-     "from": "12:30",
-     "to": "15:00"
-    },
+    "range": null,
     "timeUncertain": false,
-    "title": "Репетиция спектакля «Петрушка»",
+    "title": "Репетиция бэби-интермедии",
     "kind": "rehearsal",
     "place": "Новая сцена - фойе",
-    "tech": "",
-    "lines": [
-     "Трунина, Чепель, Радыгин"
-    ],
-    "people": [
-     {
-      "name": "Трунина",
-      "times": null,
-      "from": null,
-      "role": null,
-      "uncertain": false,
-      "alts": [],
-      "note": null
-     },
-     {
-      "name": "Чепель",
-      "times": null,
-      "from": null,
-      "role": null,
-      "uncertain": false,
-      "alts": [],
-      "note": null
-     },
-     {
-      "name": "Радыгин",
-      "times": null,
-      "from": null,
-      "role": null,
-      "uncertain": false,
-      "alts": [],
-      "note": null
-     }
-    ],
+    "tech": "Звук",
+    "lines": [],
+    "people": [],
     "scope": "people",
     "accounting": {
      "showWeight": 0,
@@ -2823,7 +2937,7 @@
     }
    },
    {
-    "id": "e7",
+    "id": "e8",
     "date": "2026-12-16",
     "timeText": "13:00",
     "times": [
@@ -2908,24 +3022,24 @@
     }
    },
    {
-    "id": "e8",
+    "id": "e9",
     "date": "2026-12-16",
-    "timeText": "15:00",
+    "timeText": "13:30",
     "times": [
-     "15:00"
+     "13:30"
     ],
     "range": null,
     "timeUncertain": false,
-    "title": "Репетиции новогодних программ: школьная интермедия, детская интермедия и бэби-",
+    "title": "Репетиция спектакля «Петрушка»",
     "kind": "rehearsal",
     "place": "Новая сцена - фойе",
-    "tech": "Звук",
+    "tech": "",
     "lines": [
-     "Глазецкая,Безносиков,Лоскутов,Мартюшева"
+     "Трунина, Чепиль, Радыгин"
     ],
     "people": [
      {
-      "name": "Глазецкая",
+      "name": "Трунина",
       "times": null,
       "from": null,
       "role": null,
@@ -2934,7 +3048,7 @@
       "note": null
      },
      {
-      "name": "Безносиков",
+      "name": "Чепиль",
       "times": null,
       "from": null,
       "role": null,
@@ -2943,16 +3057,7 @@
       "note": null
      },
      {
-      "name": "Лоскутов",
-      "times": null,
-      "from": null,
-      "role": null,
-      "uncertain": false,
-      "alts": [],
-      "note": null
-     },
-     {
-      "name": "Мартюшева",
+      "name": "Радыгин",
       "times": null,
       "from": null,
       "role": null,
@@ -2974,7 +3079,7 @@
     }
    },
    {
-    "id": "e9",
+    "id": "e10",
     "date": "2026-12-16",
     "timeText": "15:00",
     "times": [
@@ -2987,12 +3092,15 @@
     "place": "Новая сцена",
     "tech": "Звук, свет",
     "lines": [
-     "Трунина, Баранов, Носов, Шаймиев, Лоскутова"
+     "Трунина (16:00/16:30), Баранов, Носов, Шаймиев, Лоскутова"
     ],
     "people": [
      {
       "name": "Трунина",
-      "times": null,
+      "times": [
+       "16:00",
+       "16:30"
+      ],
       "from": null,
       "role": null,
       "uncertain": false,
@@ -3049,7 +3157,7 @@
     }
    },
    {
-    "id": "e10",
+    "id": "e11",
     "date": "2026-12-17",
     "timeText": "11:00 17:00",
     "times": [
@@ -3147,7 +3255,7 @@
     }
    },
    {
-    "id": "e11",
+    "id": "e12",
     "date": "2026-12-17",
     "timeText": "11:00 17:00",
     "times": [
@@ -3245,7 +3353,7 @@
     }
    },
    {
-    "id": "e12",
+    "id": "e13",
     "date": "2026-12-17",
     "timeText": "12:00",
     "times": [
@@ -3313,6 +3421,36 @@
    },
    {
     "id": "e14",
+    "date": "2026-12-17",
+    "timeText": "13:00 – 15:00",
+    "times": [
+     "13:00"
+    ],
+    "range": {
+     "from": "13:00",
+     "to": "15:00"
+    },
+    "timeUncertain": false,
+    "title": "Репетиция школьной интермедии",
+    "kind": "rehearsal",
+    "place": "Новая сцена - фойе",
+    "tech": "Звук",
+    "lines": [],
+    "people": [],
+    "scope": "people",
+    "accounting": {
+     "showWeight": 0,
+     "baby": false,
+     "halfFor": [],
+     "away": false,
+     "studio": false,
+     "interlude": false,
+     "interludeType": null,
+     "intro": false
+    }
+   },
+   {
+    "id": "e15",
     "date": "2026-12-18",
     "timeText": "11:00 17:00",
     "times": [
@@ -3410,7 +3548,7 @@
     }
    },
    {
-    "id": "e15",
+    "id": "e16",
     "date": "2026-12-18",
     "timeText": "11:00 17:00",
     "times": [
@@ -3508,7 +3646,7 @@
     }
    },
    {
-    "id": "e16",
+    "id": "e17",
     "date": "2026-12-18",
     "timeText": "12:00",
     "times": [
@@ -3516,33 +3654,12 @@
     ],
     "range": null,
     "timeUncertain": false,
-    "title": "Репетиция школьного интерактива (?)",
+    "title": "Репетиция школьного интерактива - Глазецкая, Кожев",
     "kind": "rehearsal",
     "place": "Старая сцена",
     "tech": "Звук",
-    "lines": [
-     "Глазецкая, Кожев"
-    ],
-    "people": [
-     {
-      "name": "Глазецкая",
-      "times": null,
-      "from": null,
-      "role": null,
-      "uncertain": false,
-      "alts": [],
-      "note": null
-     },
-     {
-      "name": "Кожев",
-      "times": null,
-      "from": null,
-      "role": null,
-      "uncertain": false,
-      "alts": [],
-      "note": null
-     }
-    ],
+    "lines": [],
+    "people": [],
     "scope": "people",
     "accounting": {
      "showWeight": 0,
@@ -3556,7 +3673,7 @@
     }
    },
    {
-    "id": "e17",
+    "id": "e18",
     "date": "2026-12-18",
     "timeText": "13:00 – 16:00",
     "times": [
@@ -3572,7 +3689,7 @@
     "place": "Новая сцена - фойе",
     "tech": "",
     "lines": [
-     "Трунина, Чепель, Радыгин"
+     "Трунина, Чепиль, Радыгин"
     ],
     "people": [
      {
@@ -3585,7 +3702,7 @@
       "note": null
      },
      {
-      "name": "Чепель",
+      "name": "Чепиль",
       "times": null,
       "from": null,
       "role": null,
@@ -3616,7 +3733,73 @@
     }
    },
    {
-    "id": "e18",
+    "id": "e19",
+    "date": "2026-12-18",
+    "timeText": "15:00",
+    "times": [
+     "15:00"
+    ],
+    "range": null,
+    "timeUncertain": false,
+    "title": "Репетиция спектакля «Умка»",
+    "kind": "rehearsal",
+    "place": "Старая сцена",
+    "tech": "Звук, свет",
+    "lines": [
+     "Сигитова, Разуваева, Самойлов, Галустянц"
+    ],
+    "people": [
+     {
+      "name": "Сигитова",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Разуваева",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Самойлов",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     },
+     {
+      "name": "Галустянц",
+      "times": null,
+      "from": null,
+      "role": null,
+      "uncertain": false,
+      "alts": [],
+      "note": null
+     }
+    ],
+    "scope": "people",
+    "accounting": {
+     "showWeight": 0,
+     "baby": false,
+     "halfFor": [],
+     "away": false,
+     "studio": false,
+     "interlude": false,
+     "interludeType": null,
+     "intro": false
+    }
+   },
+   {
+    "id": "e20",
     "date": "2026-12-18",
     "timeText": "18:00",
     "times": [
@@ -3690,7 +3873,7 @@
     }
    },
    {
-    "id": "e18-interlude",
+    "id": "e21",
     "date": "2026-12-18",
     "timeText": "18:00",
     "times": [
@@ -3703,7 +3886,7 @@
     "place": "Старая сцена",
     "tech": "Звук, свет",
     "lines": [
-     "18:00 — Дед Мороз – Кожев; Снегурочка – Беканова; Чепель, Мартюшева"
+     "18:00 — Дед Мороз – Кожев; Снегурочка – Беканова; Чепиль, Мартюшева"
     ],
     "people": [
      {
@@ -3729,7 +3912,7 @@
       "note": null
      },
      {
-      "name": "Чепель",
+      "name": "Чепиль",
       "times": [
        "18:00"
       ],
@@ -3764,7 +3947,7 @@
     }
    },
    {
-    "id": "e19",
+    "id": "e22",
     "date": "2026-12-19",
     "timeText": "11:00 13:00 15:00",
     "times": [
@@ -3848,7 +4031,7 @@
     }
    },
    {
-    "id": "e20",
+    "id": "e23",
     "date": "2026-12-19",
     "timeText": "11:00 13:00 15:00",
     "times": [
@@ -3863,7 +4046,7 @@
     "place": "Старая сцена",
     "tech": "Звук, свет",
     "lines": [
-     "11:00, 13:00, 15:00 — Дед Мороз – Кожев; Снегурочка – Глазецкая; Чепель, Носов"
+     "11:00, 13:00, 15:00 — Дед Мороз – Кожев; Снегурочка – Глазецкая; Чепиль, Носов"
     ],
     "people": [
      {
@@ -3893,7 +4076,7 @@
       "note": null
      },
      {
-      "name": "Чепель",
+      "name": "Чепиль",
       "times": [
        "11:00",
        "13:00",
@@ -3932,7 +4115,7 @@
     }
    },
    {
-    "id": "e21",
+    "id": "e24",
     "date": "2026-12-19",
     "timeText": "11:00 13:00 15:00",
     "times": [
@@ -4016,7 +4199,7 @@
     }
    },
    {
-    "id": "e22",
+    "id": "e25",
     "date": "2026-12-19",
     "timeText": "11:00 13:00 15:00",
     "times": [
@@ -4074,7 +4257,7 @@
     }
    },
    {
-    "id": "e23",
+    "id": "e26",
     "date": "2026-12-19",
     "timeText": "17:30",
     "times": [
@@ -4148,7 +4331,7 @@
     }
    },
    {
-    "id": "e24",
+    "id": "e27",
     "date": "2026-12-19",
     "timeText": "17:30",
     "times": [
@@ -4211,7 +4394,7 @@
     }
    },
    {
-    "id": "e25",
+    "id": "e28",
     "date": "2026-12-20",
     "timeText": "11:00 13:00 15:00 17:00",
     "times": [
@@ -4310,7 +4493,7 @@
     }
    },
    {
-    "id": "e26",
+    "id": "e29",
     "date": "2026-12-20",
     "timeText": "11:00 13:00 15:00 17:00",
     "times": [
@@ -4326,7 +4509,7 @@
     "place": "Старая сцена",
     "tech": "Звук, свет",
     "lines": [
-     "11:00, 13:00, 15:00, 17:00 — Дед Мороз – Лоскутов; Снегурочка – Беканова (11:00 и 13:00), Глазецкая (15:00 и 17:00); Чепель, Мартюшева"
+     "11:00, 13:00, 15:00, 17:00 — Дед Мороз – Лоскутов; Снегурочка – Беканова (11:00 и 13:00), Глазецкая (15:00 и 17:00); Чепиль, Мартюшева"
     ],
     "people": [
      {
@@ -4368,7 +4551,7 @@
       "note": null
      },
      {
-      "name": "Чепель",
+      "name": "Чепиль",
       "times": [
        "11:00",
        "13:00",
@@ -4409,7 +4592,7 @@
     }
    },
    {
-    "id": "e27",
+    "id": "e30",
     "date": "2026-12-20",
     "timeText": "11:00 13:00 15:00 17:00",
     "times": [
@@ -4512,7 +4695,7 @@
     }
    },
    {
-    "id": "e28",
+    "id": "e31",
     "date": "2026-12-20",
     "timeText": "11:00 13:00 15:00 17:00",
     "times": [
